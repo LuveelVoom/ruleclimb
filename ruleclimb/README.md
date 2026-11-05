@@ -110,7 +110,7 @@ Soups that never settle used to be just "bad". Now, with `growth 1` (default):
   emitted ≥ `gun_ships` copies of one ship. Each new emitter report is re-run without ship deletion: a gun's
   population keeps growing (reported), while a larger moving object whose front part is the ship does not
   (reported as probably not a gun; such objects also inflate ship counts in the census).
-These are logged as `# NEW SOUP BEHAVIOUR ...` with the whole soup as RLE (open it in Golly), archived by
+These are logged as `# NEW SOUP BEHAVIOUR ...` with the whole soup as RLE, archived by
 (period, growth) / (ship velocity), listed by `census`, and earn explore credit (3 per new growth period, 10 per
 new gun ship type, times `reward growth` / `reward gun`). In explore they are recorded for every fully evaluated
 rule, feasible or not (rules with common puffers are usually over `max_bad`). Census/climb results are unchanged.
@@ -140,7 +140,7 @@ nothing and stays off the border — a bounded region that keeps changing (aperi
 ## Probe: catalysts, signals, fossils
 `probe RULE` runs a census (collecting the final ash), then three active searches. In explore, `probe 1` does the
 same for every feasible child. New items go to the log/archive like other discoveries, each with an RLE of the
-setup to open in Golly.
+setup.
 - **Catalysts.** Library = the most common real ships (pseudo-objects removed) and still lifes. Every ship is fired
   at every still life in each of its orientations, along every lane that comes within 2 cells (one ship phase is
   enough, since a still life is time-invariant). A collision counts only if the still life is disturbed (the region
