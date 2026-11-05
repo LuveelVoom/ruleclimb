@@ -1,0 +1,142 @@
+#N rarefind B3-qr4k5cek6c/S23-a4er56aek
+#C 10000 soups, seed 1; rare = seen in at most 50 soups
+#C census f=0.0000 bad=0.015 cost=0.817M feasible B3-qr4k5cek6c/S23-a4er56eak
+#C (x,y) = top-left corner of each object, x right, y down from the top-left of the pattern
+#C ===== Rare ships (and all oblique ships): 2 =====
+#C (0,0) (4,2)c/15 oblique ship, 10 cells, in 36 of 10000 soups
+#C (28,0) (4,2)c/31 oblique ship, 9 cells, in 87 of 10000 soups
+#C ===== Rare oscillators (p3+): 3 =====
+#C (0,53) p42 oscillator, 11 cells, in 1 of 10000 soups
+#C (29,53) p6 oscillator, 7 cells, in 1 of 10000 soups
+#C (59,53) p27 oscillator, 20 cells, in 8 of 10000 soups
+#C ===== Catalysts (ship + still life, still life restored): 51 =====
+#C (0,112) eater: c/4 orthogonal ship (p4) (7 cells) + still life (11 cells) -> still life restored (26 setups)
+#C (30,112) eater: c/4 orthogonal ship (p4) (7 cells) + still life (7 cells) -> still life restored (22 setups)
+#C (61,112) eater: c/4 orthogonal ship (p4) (7 cells) + still life (11 cells) -> still life restored (22 setups)
+#C (92,112) eater: c/4 orthogonal ship (p4) (7 cells) + still life (13 cells) -> still life restored (22 setups)
+#C (124,112) eater: c/4 orthogonal ship (p4) (7 cells) + still life (8 cells) -> still life restored (18 setups)
+#C (155,112) eater: (4,2)c/31 oblique ship (11 cells) + still life (11 cells) -> still life restored (16 setups)
+#C (184,112) eater: (4,2)c/31 oblique ship (11 cells) + still life (11 cells) -> still life restored (14 setups)
+#C (214,112) eater: c/4 orthogonal ship (p4) (7 cells) + still life (9 cells) -> still life restored (12 setups)
+#C (244,112) eater: (4,2)c/31 oblique ship (11 cells) + still life (7 cells) -> still life restored (11 setups)
+#C (274,112) catalysed reaction: (4,2)c/31 oblique ship (11 cells) + still life (13 cells) -> still life restored + p42 oscillator (9 cells) (10 setups)
+#C (316,112) eater: (4,2)c/31 oblique ship (11 cells) + still life (13 cells) -> still life restored (10 setups)
+#C (345,112) eater: (4,2)c/31 oblique ship (11 cells) + still life (8 cells) -> still life restored (9 setups)
+#C (375,112) eater: c/4 orthogonal ship (p4) (7 cells) + still life (6 cells) -> still life restored (8 setups)
+#C (404,112) eater: c/4 orthogonal ship (p4) (7 cells) + still life (6 cells) -> still life restored (8 setups)
+#C (435,112) eater: c/4 diagonal ship (p4) (5 cells) + still life (7 cells) -> still life restored (8 setups)
+#C (471,112) catalysed reaction: (4,2)c/31 oblique ship (11 cells) + still life (7 cells) -> still life restored + p42 oscillator (9 cells) (6 setups)
+#C (512,112) catalysed reaction: (4,2)c/31 oblique ship (11 cells) + still life (11 cells) -> still life restored + p42 oscillator (9 cells) (6 setups)
+#C (553,112) eater: (4,2)c/31 oblique ship (11 cells) + still life (9 cells) -> still life restored (6 setups)
+#C (582,112) eater: c/4 diagonal ship (p4) (5 cells) + still life (11 cells) -> still life restored (6 setups)
+#C (0,156) catalysed reaction: (4,2)c/31 oblique ship (11 cells) + still life (9 cells) -> still life restored + p42 oscillator (9 cells) (4 setups)
+#C (40,156) catalysed reaction: (4,2)c/31 oblique ship (11 cells) + still life (6 cells) -> still life restored + p42 oscillator (9 cells) (4 setups)
+#C (81,156) catalysed reaction: (4,2)c/31 oblique ship (11 cells) + still life (8 cells) -> still life restored + p42 oscillator (9 cells) (4 setups)
+#C (123,156) eater: (4,2)c/31 oblique ship (11 cells) + still life (6 cells) -> still life restored (4 setups)
+#C (152,156) eater: (4,2)c/31 oblique ship (11 cells) + still life (6 cells) -> still life restored (4 setups)
+#C (182,156) eater: c/4 orthogonal ship (p4) (7 cells) + still life (14 cells) -> still life restored (4 setups)
+#C (212,156) eater: c/4 orthogonal ship (p4) (7 cells) + still life (6 cells) -> still life restored (4 setups)
+#C (241,156) eater: c/4 orthogonal ship (p4) (7 cells) + still life (8 cells) -> still life restored (4 setups)
+#C (271,156) eater: c/4 diagonal ship (p4) (5 cells) + still life (6 cells) -> still life restored (4 setups)
+#C (305,156) eater: c/4 diagonal ship (p4) (5 cells) + still life (6 cells) -> still life restored (4 setups)
+#C (341,156) eater: c/4 diagonal ship (p4) (5 cells) + still life (8 cells) -> still life restored (4 setups)
+#C (377,156) eater: c/4 diagonal ship (p4) (5 cells) + still life (9 cells) -> still life restored (4 setups)
+#C (411,156) eater: c/4 diagonal ship (p4) (5 cells) + still life (11 cells) -> still life restored (4 setups)
+#C (447,156) eater: c/4 diagonal ship (p4) (5 cells) + still life (13 cells) -> still life restored (4 setups)
+#C (483,156) catalysed reaction: (4,2)c/31 oblique ship (11 cells) + still life (4 cells) -> still life restored + p42 oscillator (9 cells) (2 setups)
+#C (523,156) catalysed reaction: (4,2)c/31 oblique ship (11 cells) + still life (6 cells) -> still life restored + p42 oscillator (9 cells) (2 setups)
+#C (564,156) eater: (4,2)c/31 oblique ship (11 cells) + still life (14 cells) -> still life restored (2 setups)
+#C (593,156) eater: c/4 orthogonal ship (p4) (7 cells) + still life (4 cells) -> still life restored (2 setups)
+#C (0,201) eater: c/4 orthogonal ship (p4) (7 cells) + still life (6 cells) -> still life restored (2 setups)
+#C (30,201) eater: c/4 orthogonal ship (p4) (7 cells) + still life (6 cells) -> still life restored (2 setups)
+#C (58,201) eater: c/4 orthogonal ship (p4) (7 cells) + still life (12 cells) -> still life restored (2 setups)
+#C (91,201) eater: c/4 diagonal ship (p4) (5 cells) + still life (6 cells) -> still life restored (2 setups)
+#C (126,201) eater: c/4 diagonal ship (p4) (5 cells) + still life (12 cells) -> still life restored (2 setups)
+#C (164,201) pass-through: (4,2)c/31 oblique ship (11 cells) + still life (4 cells) -> still life restored + (4,2)c/31 oblique ship (17 cells) (1 setups)
+#C (193,201) pass-through: (4,2)c/31 oblique ship (11 cells) + still life (8 cells) -> still life restored + (4,2)c/31 oblique ship (15 cells) (1 setups)
+#C (223,201) pass-through: (4,2)c/31 oblique ship (11 cells) + still life (9 cells) -> still life restored + (4,2)c/31 oblique ship (15 cells) (1 setups)
+#C (254,201) pass-through: (4,2)c/31 oblique ship (11 cells) + still life (7 cells) -> still life restored + (4,2)c/31 oblique ship (9 cells) (1 setups)
+#C (285,201) pass-through: (4,2)c/31 oblique ship (11 cells) + still life (11 cells) -> still life restored + (4,2)c/31 oblique ship (9 cells) (1 setups)
+#C (317,201) pass-through: (4,2)c/31 oblique ship (11 cells) + still life (11 cells) -> still life restored + (4,2)c/31 oblique ship (9 cells) (1 setups)
+#C (349,201) pass-through: (4,2)c/31 oblique ship (11 cells) + still life (13 cells) -> still life restored + (4,2)c/31 oblique ship (12 cells) (1 setups)
+#C (380,201) eater: (4,2)c/31 oblique ship (11 cells) + still life (6 cells) -> still life restored (1 setups)
+#C (409,201) eater: (4,2)c/31 oblique ship (11 cells) + still life (12 cells) -> still life restored (1 setups)
+#C ===== Rare large objects in the ash: 12 =====
+#C (0,271) p42 oscillator (18 cells) in the ash, first in soup seed 12694881430362682034; in 1 of 10000 soups
+#C (29,271) still life (18 cells) in the ash, first in soup seed 8320366678324503841; in 1 of 10000 soups
+#C (58,271) still life (16 cells) in the ash, first in soup seed 11102235849962770727; in 1 of 10000 soups
+#C (88,271) p2 oscillator (14 cells) in the ash, first in soup seed 4312345027523742429; in 1 of 10000 soups
+#C (116,271) still life (14 cells) in the ash, first in soup seed 9885561206412126424; in 1 of 10000 soups
+#C (144,271) still life (13 cells) in the ash, first in soup seed 2117086625272324264; in 1 of 10000 soups
+#C (172,271) still life (14 cells) in the ash, first in soup seed 12348674554374223287; in 2 of 10000 soups
+#C (202,271) still life (14 cells) in the ash, first in soup seed 10531828911957942923; in 2 of 10000 soups
+#C (230,271) still life (14 cells) in the ash, first in soup seed 1995318395269044972; in 2 of 10000 soups
+#C (259,271) still life (13 cells) in the ash, first in soup seed 1266971539742598162; in 2 of 10000 soups
+#C (287,271) still life (14 cells) in the ash, first in soup seed 12359592906233811635; in 3 of 10000 soups
+#C (318,271) p27 oscillator (24 cells) in the ash, first in soup seed 9949250444974308867; in 8 of 10000 soups
+#C ===== Replicators (most controllable first; they fill space when run): 2 =====
+#C (0,330) replicator: 6 cells, 2 copies at gen 22, up to 4 copies by gen 59, controllability 1.00 (found in 1 seeds/soups)
+#C (27,330) replicator: 12 cells, 2 copies at gen 22, up to 4 copies by gen 56, controllability 1.00 (found in 1 seeds/soups)
+#C ===== Soups with puffers, rakes, guns or never-settling regions (RLE = the soup): 4 =====
+#C (0,383) persistent bounded active region (~32 cells; never settles: aperiodic, or a period > 60); in 2 of 10000 soups; soup seed 8977605881938805030 (the soup is below; run it in Golly)
+#C (40,383) persistent bounded active region (~256 cells; never settles: aperiodic, or a period > 60); in 11 of 10000 soups; soup seed 8900226826227995136 (the soup is below; run it in Golly)
+#C (80,383) persistent bounded active region (~64 cells; never settles: aperiodic, or a period > 60); in 12 of 10000 soups; soup seed 18366076168880997565 (the soup is below; run it in Golly)
+#C (120,383) persistent bounded active region (~128 cells; never settles: aperiodic, or a period > 60); in 35 of 10000 soups; soup seed 16242836318811581865 (the soup is below; run it in Golly)
+x = 597, y = 399, rule = B3-qr4k5cek6c/S23-a4er56aek
+3o28bo$o27bob2o$o2bo24bo3bo$b3o25b3o$2bo49$2b3o28bo28bo$bo2bo24b3o2bo
+26b3o$o3bo25bo2bo26bobobo$bo57b3ob3o$60bobobo$61b3o$62bo4$3o49$4b2o29b
+2o29b2o29b2o28b2obo27b2o28b2o27b2o29b2o26b2o40b2o27b2obo27b2o29b2o24bo
+bo33b2o39b2o41b2o25bobo$5bo28bobo27b3o29bo2bo28b3o28bo26b3o29bo28bobo
+27bo39bo2bo27b3o28bo27bo2bo25b2o33bobo38bo43bo26b2o$2b3o29bo30b3o28b3o
+28b2o27b3o28b3o27b3o27bo26b3o40b3o27b2o29bo28b2o27bo36bo39b3o39b3o25bo
+$3b3o27b2o29bo30b3o59b3o26bo31bo27b2o27b3o38b3o59b2o93b2o37b3o41bo$3bo
+bo58b2o32bo58bobo26b2o29b2o56bo2bo40bo192bobo40b2o$97b2o177b2o40b2o2$
+443b2o144b2o$125bo279bo37bobo80b3o58b3o$31bo92b3o249bo27b3o38bo39b3o
+38bobo59b3o$bo28b3o29bo61b3o88bo73b3o83b3o26b3o38b2o38bobo36bo3bo58bo$
+3o27b3o28b3o29bo120b3o72bobo55b3o25b3o105bo3bo36bo62b2o$3o58b3o28b3o
+119b3o29b3o38bo3bo55bobo133bo43bo$92b3o62b3o26b3o57bobo38bo57bo3bo136b
+o39b2o27b3o$157bobo26bobo55bo3bo41bo27b3o24bo139b2o68bobo$155bo3bo24bo
+3bo55bo44b2o27bobo27bo204bo3bo$155bo28bo62bo68bo3bo26b2o204bo$158bo28b
+o58b2o68bo239bo$157b2o27b2o131bo235b2o$318b2o25$2o40bo41bo40b2o29b2o
+27bobo27bo29bo25bobo31bobo33bobo33bobo31bobo33bobo34bo39b2o40bobo26bo$
+bo39bobo39bobo40bo27bo2bo27b3o26bobo27bobo25b2o32b2o34b2o34b2o32b2o34b
+2o33bobo37bo2bo39b3o25bobo$3o37bobo39bobo40bo28b2o30bo26bobo27bobo26bo
+33bo35bo35bo33bo35bo35bo39b2o41bo27bo$bo39bo39bobo41b2o58bobo26bo27bob
+o321bobo$2o80bo103bo56bo323bo$185b3o378b3o$185bobo378bobo$54b3o39b3o
+180b2o32b2o36b2o32b2o32b2o34b2o39b3o38b3o$13b3o38bobo39bobo180bo33bo2b
+o32b3o33bo33bo35bo40bobo38bobo54bo$13bobo36bo3bo37bo3bo114bo66bo34b2o
+32bob2o31b3o33b3o33b3o35bo3bo36bo3bo53b3o$11bo3bo36bo41bo117b3o27bo36b
+2o104bo33b3o33b3o36bo40bo57b3o$11bo43bo41bo56b3o55b3o26b3o141b2o32bobo
+32bo2bo39bo40bo$14bo39b2o40b2o27b3o26bobo26bo57b3o211b2o39b2o39b2o$13b
+2o110bobo24bo3bo25b3o$123bo3bo24bo29b3o$123bo31bo410b3o$126bo27b2o410b
+obo$125b2o437bo3bo$564bo$567bo$566b2o25$2o30bo25b2o31bobo32bobo38bo27b
+ob2o26bobobo29b2o29bo31bobo27bo30b2o30b2o$obo28bobo24bobo31b2o33b2o37b
+obo26b3o27b5o29bo30b3o29b3o27b3o27bobo29bobo$b2o28bobo25b2o31bo34bo39b
+o29b2o28bo29bobo28bob2o28bob2o26bob2obo26b2o30b2o$32bo28b2o194b2o29b2o
+b2o27b2obo26b2obobo56b2o$61bobo290bo56bobo$62b2o347b2o2$99b2o33b2o$4bo
+94bobo32bobo$3b3o25bo68b2o33b2o$3b3o24b3o104b2o$30b3o32bo71bobo242b3o$
+64b3o71b2o26b3o26b3o27b3o28b3o28b3o29b3o60bobo$64b3o99bobo26bobo27bobo
+28bobo28bobo29bobo58bo3bo$164bo3bo24bo3bo25bo3bo26bo3bo26bo3bo27bo3bo
+58bo30b3o$164bo28bo29bo30bo30bo31bo65bo27bobo$167bo28bo29bo30bo30bo31b
+o30b3o28b2o25bo3bo$166b2o27b2o28b2o29b2o29b2o30b2o30bobo55bo$349bo3bo
+58bo$349bo61b2o$352bo$351b2o49$b2o28b2o26b2ob2o26b2o25b2o25b2o27b2ob2o
+26b2o26bo26b2o27b2ob2o30bo$o2bo26bo2bo24bob2obo26b2o24bo2bo24bo2bo24bo
+b2obo24bo2bo25bobo25bo29bobo29b2ob2o$2o28b4o24b4o28b2o25b3o25b3o24bob
+2o26b3o26bobo26b3o24bobobobo29bo$bo2bo24b4o26bobo26b2o54b3o26bob2o26b
+3o24b2ob2o24b3o25b2o3b2o25bo7bo$4bo24bo2b2o25b2o27b2o27b3o24bob2o54bo
+2bo25bobo25bo2bo56bo7bo$b3o26b2obo54b2o26bo2bo82b2o27bobo26b2o56bobo5b
+obo$b3o84b2o27b2o113bo86bo7bo$319bo7bo$2bo320bo$2bo318b2ob2o$2bo320bo
+49$bo27bo$bo26b3o$obo24b2ob2o$bo26b3o$bo27bo49$4obobobobob3o25b2o2bo6b
+ob2o24bo4bo3bo3bo30bo2b2ob2ob3o$o3b2o2b7o25b2obo4b2o2b4o24bobo3b4o3bob
+o24b2ob2o2bo3bob3o$bo2b3ob2o2b2obo26b2obobobobo3bo24b3o3bo3b6o24bo3b3o
+bob2ob2o$b2o2bob3o4b2o26bo2b3ob4ob2o27b8obobo26bo3b5obob3o$ob2obo2b7o
+25bob2obob3o5bo24b4ob4obob2o29bob3ob2o2bo$obobob2o5bo27bo2bo4bob2ob2o
+24bobobob2o3b2obo25bo4b7ob3o$2b5obo5bo26b2obobo2b5obo24bobobobo2bob2o
+28b3o2b3obob2o$3ob2obob4obo28b2ob3o2bob2o25b2o2bo2bo3b2ob2o24b2ob3o2b
+3o3b2o$2ob4ob5ob2o24b2o2b2o4bobobo27bobo3b3o2b3o26b3obobobob2obo$2b8o
+4bo30bo2b4obo26b2o2b8o3bo27bobo2bo5bo$2o6bob4o27b5ob4obob2o24bob2o2b7o
+27bobob2ob2o2bo$obobob5ob2o26bo5b3o2b3o29bob3o2b4obo26bob2obo2b2obo$3o
+2b2obobo2bo27bobo2bob3o2bo28b3o6b3obo24b6o7b2o$ob2o3b2o3bo2bo25bo4b3ob
+4obo26bob3o2bobo2bo25b3o7bo2b2o$o10b2obo27b3obo2bobob2o25b2o4b2ob2ob2o
+bo26bo2b4obob3o$2ob2ob6obo26bo2b2o3bobob2o26b3obo2bob2obobo25b2ob3ob2o
+b2obobo!
