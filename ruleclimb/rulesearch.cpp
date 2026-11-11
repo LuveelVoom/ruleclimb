@@ -285,8 +285,8 @@ struct Cfg {
     string logFile="discoveries.txt", archiveFile="archive.txt", bestFile; vector<string> starts; int maxgCons=4000;
     map<string,double> reward;
     string soupSym="C1"; int gunShips=10; bool growth=true;
-    double varyMin=0.002; int varyProbe=1; int varyStrict=0; double varyDecay=1.0, varyCommonShip=0, varyCommonRate=0.1, varyConfined=1.0;
-    int probe=0, probeGrid=512, probeShips=4, probeStills=16, probeGens=600, wickK=6, wickCells=8, wickMax=400, fossilCells=12, fossilMax=12; double fossilRate=0.002; int repSeeds=1000, repSoups=200, repMax=64, repGens=192, varyRep=0, collMax=2000; double varyColl=0, varyLife=0, varyAsh=0; vector<string> repAdd; // explore: novelty-credit multipliers by kind (ship, oblique, diagonal, orthogonal, osc)
+    double varyMin=0.002; int varyProbe=1; int varyStrict=0; double varyDecay=1.0, varyCommonShip=1, varyCommonRate=0.1, varyConfined=0.2;
+    int probe=0, probeGrid=512, probeShips=4, probeStills=16, probeGens=600, wickK=6, wickCells=8, wickMax=400, fossilCells=12, fossilMax=12; double fossilRate=0.002; int repSeeds=1000, repSoups=200, repMax=64, repGens=192, varyRep=0, collMax=2000; double varyColl=0, varyLife=0, varyAsh=0; vector<string> repAdd; double collW=0; int collLanes=0, collShips=2; int varyRecur=2, varyCollClean=3, varyCatVel=1, varyFuseC=0, activeOsc=1; double varyCatCap=15, varyBad=2, probeMin=0.005; int varySoupPres=1; // explore: novelty-credit multipliers by kind (ship, oblique, diagonal, orthogonal, osc)
 } C;
 static vector<int> forcedV; // per class: -1 free, 0/1 forced
 
@@ -343,6 +343,11 @@ static void loadCfg(const string&fn,const vector<string>&overrides){
         else if(k=="probe_gens") is>>C.probeGens; else if(k=="wick_period") is>>C.wickK; else if(k=="wick_cells") is>>C.wickCells; else if(k=="wick_max") is>>C.wickMax;
         else if(k=="fossil_cells") is>>C.fossilCells; else if(k=="fossil_rate") is>>C.fossilRate; else if(k=="fossil_max") is>>C.fossilMax;
         else if(k=="growth"){ int v; is>>v; C.growth=v; }
+        else if(k=="probe_min") is>>C.probeMin; else if(k=="vary_soup_pres") is>>C.varySoupPres;
+        else if(k=="vary_cat_cap") is>>C.varyCatCap; else if(k=="vary_bad") is>>C.varyBad; else if(k=="vary_fuse_c") is>>C.varyFuseC; else if(k=="active_osc") is>>C.activeOsc;
+        else if(k=="vary_recur") is>>C.varyRecur; else if(k=="vary_coll_clean") is>>C.varyCollClean; else if(k=="vary_cat_velocity") is>>C.varyCatVel;
+        else if(k=="coll_weight") is>>C.collW; else if(k=="coll_ships") is>>C.collShips;
+        else if(k=="coll_count"){ string v; is>>v; need(v=="distinct"||v=="lanes"); C.collLanes= v=="lanes"; }
         else if(k=="reward"){ string n; double w; need((bool)(is>>n>>w)); need(n=="ship"||n=="oblique"||n=="diagonal"||n=="orthogonal"||n=="osc"||n=="growth"||n=="gun"||n=="catalyst"||n=="signal"||n=="active"); C.reward[n]=w; }
         else die("unknown config key '"+k+"'"+(ln>nfile?string(" (command line)"):" at line "+to_string(ln)));
     }
@@ -587,7 +592,27 @@ struct Engine {
             if(bk && bn>=C.gunShips){ R.gunN=min(bn,65535); gunShip.ex=keyCells(*bk); gunShip.I=cls1(gunShip.ex); gunShip.seed=seed; gunShip.count=bn; }
             // neither growing nor emitting nor at the border, yet still changing: a persistent bounded active region
             int e=t, h0=max(0,e-C.gmax/2); long mx=0,mx0=0; for(int g=h0;g<=e;g++) mx=max(mx,(long)popH[g]); for(int g=h0;g<=h0+50&&g<=e;g++) mx0=max(mx0,(long)popH[g]);
-            if(!R.growP && !R.gunN && !edgeHit && e>=C.gmax && mx<=mx0*5/4+20) R.activeN=min<long>(popH[e],65535); }
+            if(!R.growP && !R.gunN && !edgeHit && e>=C.gmax && mx<=mx0*5/4+20){
+                // active_osc 1: the whole remaining pattern may be an oscillator with period > 60 (the stability test
+                // looks at most 60 back) whose parts lie > 2 cells apart, so no single cluster was periodic in the scan
+                bool osc=false;
+                if(C.activeOsc){ Cells all; for(int y=by0;y<=by1;y++) for(int x=bx0;x<=bx1;x++) if(a[y*W+x]) all.push_back({x,y});
+                    Cells c; Info Ia; if(!all.empty()&&all.size()<=400) Ia=classifyFast(all,max(C.maxp,64));
+                    if(Ia.type==1){ // the whole region is periodic: keep only the components that interact over one period
+                        auto comps=splitComponents(all); int P=max(1,Ia.period);
+                        vector<Cells> SA; { Cells x=all; for(int g=0;g<=P;g++){ SA.push_back(x); x=stepCells(x,T); } }
+                        for(auto&cm:comps){ bool indep=true; Cells x=cm;
+                            for(int g=0;g<=P&&indep;g++){ int mx,my,Mx,My; bbox(x.empty()?cm:x,mx,my,Mx,My); mx--;my--;Mx++;My++;
+                                set<pair<int,int>> sx(x.begin(),x.end()); int n=0;
+                                for(auto&p:SA[g]) if(p.first>=mx&&p.first<=Mx&&p.second>=my&&p.second<=My){ if(!sx.count(p)){indep=false;break;} n++; }
+                                if(n!=(int)sx.size()) indep=false; x=stepCells(x,T); }
+                            if(!indep) c.insert(c.end(),cm.begin(),cm.end()); }
+                        if(c.empty()) c=all; }
+                    if(!c.empty()&&c.size()<=400){ Info I=classifyFast(c,max(C.maxp,64)); if(I.type==1){ osc=true; R.bad=0; R.settleT=min(t,65535);
+                        R.other-=c.size();   // was counted as leftover above; now an object
+                        if(collectAsh){ auto&e2=ash[keyOf(c)]; if(!e2.count){e2.ex=c;e2.I=I;e2.seed=curSeed;} e2.count++; }
+                        if(I.period>=C.minOscPeriod) note(c,I); } } }
+                if(!osc) R.activeN=min<long>(popH[e],65535); } }
     }
     // Probe runs: evolve an arbitrary pattern like a soup (escaping ships are deleted and logged in shipLog) until the
     // state repeats (period <= 60, twice) or gmax. The pattern is shifted by (offx,offy) onto the grid centre.
@@ -688,6 +713,7 @@ static vector<Engine*> engines;
 struct Eval {
     Table T; int n=0; vector<SoupOut> res; vector<double> usage; // per class
     unordered_map<string,Cand> cands, ash; double f=-1e9; vector<double> rate; double bad=0, cost=0; u64 seedEpoch=0; double dens=0, sumT=0, sumO=0;
+    int coll=-1; string collKey; // coll_weight: qualifying collisions with the target still life (-1 = not computed), for ship set collKey
 };
 static double tSim=0,tProc=0; static double nowS(){ return chrono::duration<double>(chrono::steady_clock::now().time_since_epoch()).count(); }
 static u64 soupSeed(u64 epoch,int i){ u64 s=epoch*1000003ULL+i; return splitmix(s); }
@@ -733,6 +759,7 @@ static void score(Eval&E){
     if(nt>0){ double sT=0,sO=0; for(int i=0;i<n;i++){ sT+=min((int)E.res[i].r.cnt[0],C.cap); sO+=E.res[i].r.other; } E.sumT=sT/n; E.sumO=sO/n; E.dens=sT/max(sO,1.0);
       if(C.density) f=log(sT/n+0.5/n)-C.densLambda*log(sO/n+1.0/n); } // objective density: first target per leftover non-target cell
     if(C.costW>0 && C.costRef>0) f-=C.costW*max(0.0,log(E.cost/C.costRef));
+    if(C.collW>0 && E.coll>=0) f+=C.collW*log2(1.0+E.coll);
     // feasibility penalties
     for(int t=0;t<nt;t++) if(C.tg[t].minRate>0) f-=5*max(0.0,(C.tg[t].minRate-E.rate[t])/C.tg[t].minRate);
     f-=5*max(0.0,E.bad-C.maxBad);
@@ -855,12 +882,20 @@ static void probeLibrary(const Eval&E,vector<LibObj>&ships,vector<LibObj>&stills
         auto&e=sl[o.canon]; if(!e.count) e=o; else e.count+=o.count; }
     auto pick=[](map<string,LibObj>&m,int k,long minc){ vector<LibObj> v; for(auto&kv:m) if(kv.second.count>=minc) v.push_back(kv.second);
         sort(v.begin(),v.end(),[](const LibObj&a,const LibObj&b){ return a.count!=b.count? a.count>b.count : a.canon<b.canon; }); if((int)v.size()>k) v.resize(k); return v; };
-    ships=pick(sh,C.probeShips,2); stills=pick(sl,C.probeStills,2);
+    long minc=max(2L,lround(C.probeMin*E.n)); // probe_min: rare objects flip in and out of the library between soup sets
+    ships=pick(sh,C.probeShips,minc); stills=pick(sl,C.probeStills,minc);
 }
 static string objName(const Info&I,size_t n){ return (I.type==1&&I.period==1? string("still life"): describe(I))+" ("+to_string(n)+" cells)"; }
 
 // Fire every library ship at every library still life, in every orientation of the still life and every lane
 // (one ship phase suffices: a still life is time-invariant). Keep reactions that restore the still life exactly.
+// vary_coll_clean: objects that recur in the soups (set by varietyOf); a collision outcome counts only if all its
+// products are in this set and it leaves at most vary_coll_clean non-ship objects. nullptr = no filter.
+static const set<string>* gKnown=nullptr;
+static bool cleanOutcome(const vector<string>&ids){
+    if(!gKnown) return true; int obj=0;
+    for(auto&x:ids){ if(!gKnown->count(x)) return false; if(x[0]!='Q') obj++; }
+    return obj<=C.varyCollClean; }
 static vector<ProbeHit> probeCatalysts(const Eval&E,const vector<LibObj>&ships,const vector<LibObj>&stills,set<string>*outcomes=nullptr){
     struct Setup { int si,li; Cells sl, ship; int sx,sy; };
     vector<Setup> setups;
@@ -905,8 +940,9 @@ static vector<ProbeHit> probeCatalysts(const Eval&E,const vector<LibObj>&ships,c
               Info I=G.cls1(cl); if(I.type!=1){ unknown=true; break; } prods.push_back(objName(I,cl.size())); }
           if(outcomes&&!unknown){ vector<string> ids; for(auto&cl:splitComponents(fc)) ids.push_back(canonId(normCells(cl),G.cls1(cl),E.T.t));
               for(auto&ev:log) ids.push_back(canonId(normCells(ev.c),ev.I,E.T.t)); sort(ids.begin(),ids.end()); string k; for(auto&x:ids) k+=x+"|";
+              if(cleanOutcome(ids)){
               #pragma omp critical(outcomes)
-              outcomes->insert(k); }
+              outcomes->insert(k); } }
           if(!restored||unknown) continue;
           for(auto&ev:log){ shipsOut.push_back(ev.I); prods.push_back(objName(ev.I,ev.c.size())); }
           sort(prods.begin(),prods.end());
@@ -1153,6 +1189,7 @@ static void probeShipCollisions(const Eval&E,const vector<LibObj>&ships,set<stri
           if(unknown) continue; for(auto&ev:log) ids.push_back(canonId(normCells(ev.c),ev.I,T)); sort(ids.begin(),ids.end());
           vector<string> pass={U.a,U.b}; sort(pass.begin(),pass.end()); if(ids==pass) continue; // no interaction
           string k="X"; for(auto&x:ids) k+=x+"|";
+          if(!cleanOutcome(ids)) continue;
           #pragma omp critical(outcomes)
           outcomes.insert(k); }
       G.shipLog=nullptr; }
@@ -1199,8 +1236,78 @@ static Table mutate(const Table&T,const vector<double>&usage,u64&rng,string&desc
     return M;
 }
 
+// ===================== coll_weight: ship collisions with the target still life =====================
+// Every collision ship (ship patterns among the constraints, plus the parent's coll_ships most common soup ships)
+// is fired at the first target (a still life) in each of its orientations, along every lane that comes within 2
+// cells. A collision qualifies if it interacts and the settled result is exactly one object, the target still life
+// (any position/orientation), plus any number of escaping ships. Counted as distinct outcomes (ship, product
+// placement, outgoing ships with directions) or, with coll_count lanes, as qualifying setups.
+struct CollRes { int n=0; vector<pair<string,Cells>> ex; }; // ex: one setup per distinct outcome
+static vector<Cells> collShipList(const Eval&P){
+    vector<Cells> v;
+    for(auto&Pt:C.pats) if(Pt.evo.s>=0&&(Pt.evo.dx||Pt.evo.dy)) v.push_back(normCells(Pt.evo.gens[Pt.evo.s]));
+    vector<pair<long,Cells>> sh; for(auto&kv:P.cands){ auto&c=kv.second; if(c.I.type!=2||isPseudo(c.ex,P.T.t,c.I.period)) continue; sh.push_back({c.count,normCells(c.ex)}); }
+    sort(sh.begin(),sh.end(),[](const pair<long,Cells>&a,const pair<long,Cells>&b){ return a.first!=b.first? a.first>b.first : a.second<b.second; });
+    for(int i=0;i<(int)sh.size()&&i<C.collShips;i++) v.push_back(sh[i].second);
+    return v;
+}
+static string collListKey(const vector<Cells>&v){ string k; for(auto&c:v) k+=keyOf(c)+"/"; return k; }
+static CollRes collisions(const Table&T,const vector<Cells>&cand){
+    CollRes out; if(C.tg.empty()) return out;
+    auto&TP=C.pats[C.tg[0].pat]; Cells SL0=normCells(TP.evo.gens[TP.evo.s]);
+    // ships valid in this rule, deduplicated
+    vector<pair<Cells,Info>> ships; set<string> seen;
+    for(auto&c:cand){ Info I=classify(c,T.t,256); if(I.type!=2) continue; string id=canonId(c,I,T.t); if(!seen.insert(id).second) continue; ships.push_back({c,I}); }
+    set<string> slKeys; for(int o:groupOrients()) slKeys.insert(keyOf(normCells(xform(SL0,o))));
+    struct Setup { int si; Cells sl; int sx,sy; }; vector<Setup> setups;
+    for(size_t si=0;si<ships.size();si++){
+        auto&S=ships[si]; int vx=S.second.dx,vy=S.second.dy,P=S.second.period;
+        int smx=INT_MAX,smy=INT_MAX,sMx=INT_MIN,sMy=INT_MIN; { Cells x=S.first; for(int g=0;g<P;g++){ int a,b,A,B; bbox(x,a,b,A,B); smx=min(smx,a);smy=min(smy,b);sMx=max(sMx,A);sMy=max(sMy,B); x=stepCells(x,T.t); } }
+        set<string> seenO;
+        for(int o:groupOrients()){ Cells L=normCells(xform(SL0,o)); if(!seenO.insert(keyOf(L)).second) continue;
+            int lw,lh; { int a,b,A,B; bbox(L,a,b,A,B); lw=A; lh=B; }
+            auto dist=[&](int px,int py){ int ax0=px+smx,ax1=px+sMx,ay0=py+smy,ay1=py+sMy; int dx=max(0,max(ax0-lw,-ax1)), dy=max(0,max(ay0-lh,-ay1)); return max(dx,dy); };
+            set<pair<int,int>> starts; int R=3+max(sMx-smx,sMy-smy), K=4+(max(lw,lh)+2*R)/max(1,max(abs(vx),abs(vy)));
+            for(int py=-R-sMy;py<=lh+R-smy;py++) for(int px=-R-sMx;px<=lw+R-smx;px++){
+                int kmin=INT_MAX; for(int k=-K;k<=K;k++) if(dist(px+k*vx,py+k*vy)<=2){ kmin=k; break; }
+                if(kmin==INT_MAX) continue;
+                int k0=kmin; while(dist(px+k0*vx,py+k0*vy)<5) k0--;
+                starts.insert({px+k0*vx,py+k0*vy}); }
+            for(auto&st:starts) setups.push_back({(int)si,L,st.first,st.second});
+        } }
+    vector<string> key(setups.size());
+    probeSetRule(T);
+    #pragma omp parallel
+    { Engine&G=*probeEngines[omp_get_thread_num()]; vector<ShipEvt> log; G.shipLog=&log;
+      #pragma omp for schedule(dynamic,4)
+      for(size_t q=0;q<setups.size();q++){ auto&U=setups[q]; log.clear(); auto&ship=ships[U.si].first;
+          Cells init=U.sl; for(auto&p:ship) init.push_back({p.first+U.sx,p.second+U.sy});
+          int ox,oy; int lw=0,lh=0; for(auto&p:U.sl){ lw=max(lw,p.first); lh=max(lh,p.second); }
+          bool touched=false; Cells sc; for(auto&p:ship) sc.push_back({p.first+U.sx,p.second+U.sy});
+          bool settled=G.runPattern(init,C.probeGens,ox,oy,[&](int){ if(touched) return true;
+              sc=stepCells(sc,T.t); set<pair<int,int>> ideal(U.sl.begin(),U.sl.end()); ideal.insert(sc.begin(),sc.end());
+              for(int y=-2;y<=lh+2&&!touched;y++) for(int x=-2;x<=lw+2;x++) if(G.a[(y+oy)*G.W+x+ox]!=(uint8_t)ideal.count({x,y})){ touched=true; break; }
+              return true; });
+          if(!settled||!touched) continue;
+          Cells fc; for(auto&p:G.fin) fc.push_back({p.first-ox,p.second-oy});
+          auto comps=splitComponents(fc); if(comps.size()!=1) continue;
+          Cells pc=comps[0]; sort(pc.begin(),pc.end()); if(!slKeys.count(keyOf(normCells(pc)))) continue;
+          string k=to_string(U.si)+"#"+keyOf(U.sl)+"#"+keyOf(pc);   // product placement relative to the original still life
+          vector<string> outs; for(auto&ev:log){ char b[48]; snprintf(b,48,"@%d,%d",ev.I.dx,ev.I.dy); outs.push_back(canonId(normCells(ev.c),ev.I,T.t)+b); }
+          sort(outs.begin(),outs.end()); for(auto&x:outs) k+="|"+x;
+          key[q]=k; }
+      G.shipLog=nullptr; }
+    set<string> distinct;
+    for(size_t q=0;q<setups.size();q++){ if(key[q].empty()) continue; if(C.collLanes) out.n++;
+        if(distinct.insert(key[q]).second){ Cells init=setups[q].sl; for(auto&p:ships[setups[q].si].first) init.push_back({p.first+setups[q].sx,p.second+setups[q].sy}); out.ex.push_back({key[q],init}); } }
+    if(!C.collLanes) out.n=distinct.size();
+    return out;
+}
+// (re)compute E.coll for ship list v unless already done for that list
+static void ensureColl(Eval&E,const vector<Cells>&v){ string k=collListKey(v); if(E.coll>=0&&E.collKey==k) return; E.coll=collisions(E.T,v).n; E.collKey=k; score(E); }
+
 // paired race: evaluate mutant in batches, reject early when clearly worse than parent (linearised objective)
-static bool race(Eval&M,const Eval&P,int batch){
+static bool race(Eval&M,const Eval&P,int batch,double dconst=0){
     int nt=C.tg.size(); vector<double> d;
     for(int i0=0;i0<C.N;){
         int i1=min(C.N, i0==0 ? min(32,batch) : i0+batch); evalRange(M,i0,i1);
@@ -1208,7 +1315,7 @@ static bool race(Eval&M,const Eval&P,int batch){
             auto g=[&](const SoupRes&r,bool par){ double s=0;
                 if(C.density) return min((int)r.cnt[0],C.cap)/(P.sumT+1e-3) - C.densLambda*r.other/(P.sumO+1e-3); if(!r.bad) for(int t=0;t<nt;t++) s+=C.tg[t].w*min((int)r.cnt[t],C.cap)/(P.rate[t]+1e-3);
                 s-=5*(r.bad?1:0)*(P.bad>C.maxBad?1:0.2); if(C.costW>0&&C.costRef>0) s-=C.costW*r.cost/1e6/max(P.cost,1e-9); return s; };
-            d.push_back(g(M.res[i].r,false)-g(P.res[i].r,true));
+            d.push_back(g(M.res[i].r,false)-g(P.res[i].r,true)+dconst);
         }
         i0=i1; if(i1>=C.N) break;
         { double cs=0,bd=0; for(int i=0;i<i1;i++){ cs+=M.res[i].r.cost; bd+=M.res[i].r.bad?1:0; } cs/=i1*1e6; bd/=i1;
@@ -1230,6 +1337,7 @@ static void printEval(const char*tag,const Eval&E){ printf("%s",evalLine(tag,E).
 static string evalLine(const char*tag,const Eval&E){
     string o; char b[256]; snprintf(b,256,"%s f=%.4f",tag,E.f); o+=b; for(size_t t=0;t<C.tg.size();t++){ snprintf(b,256,E.rate[t]>=0.01||E.rate[t]==0?" %s=%.3f":" %s=%.2e",C.tg[t].name.c_str(),E.rate[t]); o+=b; }
     if(C.density){ snprintf(b,256," density=%.5f (T/soup %.3f, other pop/soup %.1f)",E.dens,E.sumT,E.sumO); o+=b; }
+    if(C.collW>0&&E.coll>=0){ snprintf(b,256," coll=%d",E.coll); o+=b; }
     snprintf(b,256," bad=%.3f cost=%.3fM %s ",E.bad,E.cost,feasible(E)?"feasible":"INFEASIBLE"); o+=b; return o+ruleString(E.T)+"\n"; }
 
 // ===================== modes =====================
@@ -1261,19 +1369,23 @@ static Table startRule(int i){ return project(parseRule(C.starts.empty()? C.refR
 static void modeClimb(int iters){
     u64 rng=C.seed*7919+17, epoch=C.seed*1000+1; Eval cur; fullEval(cur,startRule(0),epoch);
     if(C.costW>0&&C.costRef<=0){ C.costRef=cur.cost; score(cur); printf("cost_ref set to start cost %.3fM\n",C.costRef); }
+    if(C.collW>0) ensureColl(cur,collShipList(cur));
     printEval("start",cur); recordFinds(cur,processCands(cur),"start"); recordSoupEvents(cur,"start");
     Eval best=cur; vector<double> hist(max(1,C.lahc),cur.f); long evals=0, early=0;
     double tStart=nowS();
     for(int it=1;it<=iters&&!stopFlag;it++){
         if(it%50==0){ printf("[it %d: %ld evals, %ld rejected early, current f %.4f, best f %.4f; time %.0fs: sim %.0fs, objects %.0fs]\n",it,evals,early,cur.f,best.f,nowS()-tStart,tSim,tProc); fflush(stdout); }
-        if(C.reseed>0&&it%C.reseed==0){ epoch++; Table T=cur.T; fullEval(cur,T,epoch); fill(hist.begin(),hist.end(),cur.f); printEval(("reseed@"+to_string(it)).c_str(),cur); }
+        if(C.reseed>0&&it%C.reseed==0){ epoch++; Table T=cur.T; fullEval(cur,T,epoch); if(C.collW>0) ensureColl(cur,collShipList(cur)); fill(hist.begin(),hist.end(),cur.f); printEval(("reseed@"+to_string(it)).c_str(),cur); }
         string desc; Table MT=mutate(cur.T,usageOf(cur),rng,desc);
         Eval M; beginEval(M,MT,epoch); evals++;
-        if(!race(M,cur,max(32,C.N/8))){ early++; continue; }
+        double dconst=0; vector<Cells> cl;
+        if(C.collW>0){ cl=collShipList(cur); ensureColl(cur,cl); M.coll=collisions(MT,cl).n; M.collKey=collListKey(cl); dconst=C.collW*(log2(1.0+M.coll)-log2(1.0+cur.coll)); }
+        if(!race(M,cur,max(32,C.N/8),dconst)){ early++; continue; }
         finishEval(M); score(M);
         double h=hist[it%hist.size()];
         if(M.f>=cur.f||M.f>=h){
             bool improved=M.f>cur.f; cur=std::move(M); hist[it%hist.size()]=cur.f;
+            if(C.collW>0){ ensureColl(cur,collShipList(cur)); hist[it%hist.size()]=cur.f; } // ship list follows the new parent's soups
             if(improved){ printEval(("it "+to_string(it)+" ["+desc+"]").c_str(),cur); }
             if(feasible(cur)) recordFinds(cur,processCands(cur),"climb it "+to_string(it));
             recordSoupEvents(cur,"climb it "+to_string(it));
@@ -1290,18 +1402,22 @@ struct Member { Eval E; double credit=0; int visits=0; vector<string> finds; };
 // behaviours count fully and one-off flukes little. Behaviours: ship velocities (oblique worth more), oscillator
 // periods >= min_osc_period, extra shapes of them, still-life diversity, puffer/gun/active-region soups, and (with
 // the probe) catalyst kinds, signals and fuses. Returns the score; 'why' gets a breakdown.
-struct Variety { double score=0, ships=0, oscs=0, shapes=0, stills=0, soup=0, cat=0, sig=0, ca=0, rep=0, coll=0, life=0, ash=0; int nShip=0,nOsc=0,nColl=0,nAsh=0; double lifeT=0; bool confined=false; };
+struct Variety { double score=0, ships=0, oscs=0, shapes=0, stills=0, soup=0, cat=0, sig=0, ca=0, rep=0, coll=0, life=0, ash=0; int nShip=0,nOsc=0,nColl=0,nAsh=0; double lifeT=0, badMult=1; bool confined=false; };
 static Variety varietyOf(const Eval&E,bool probe,const string&ctx,bool log){
     Variety V; double need=max(1.0,C.varyMin*E.n); auto pres=[&](double c){ return min(1.0,c/need); };
     map<string,pair<double,int>> beh; // behaviour -> (count, shapes)
-    for(auto&F:processCands(E)) if(F.I.type==2||F.I.period>=C.minOscPeriod){ auto&b=beh[descOf(F.id)]; b.first+=F.count; b.second++; }
+    // vary_recur N: a behaviour counts only through shapes seen N+ times (an oscillator period made only of one-off
+    // shapes is random geometry); extra shapes earn the shape bonus only if they recur. 0 = count every shape.
+    map<string,double> best1; // behaviour -> count of its most common shape
+    for(auto&F:processCands(E)) if(F.I.type==2||F.I.period>=C.minOscPeriod){ string d=descOf(F.id); best1[d]=max(best1[d],(double)F.count);
+        if(C.varyRecur>0&&F.count<C.varyRecur){ beh[d]; continue; } auto&b=beh[d]; b.first+=F.count; b.second++; }
     for(size_t t=0;t<C.tg.size();t++){ auto&T=C.tg[t]; Info I; I.type=(T.dx||T.dy)?2:1; I.period=T.period; I.dx=T.dx; I.dy=T.dy;
-        Cells c=C.pats[T.pat].evo.gens[C.pats[T.pat].evo.s]; auto&b=beh[descOf(canonId(c,I,E.T.t))]; b.first+=E.rate[t]*E.n; b.second++; }
+        Cells c=C.pats[T.pat].evo.gens[C.pats[T.pat].evo.s]; string d=descOf(canonId(c,I,E.T.t)); auto&b=beh[d]; b.first+=E.rate[t]*E.n; b.second++; best1[d]=max(best1[d],E.rate[t]*E.n); }
     // vary_strict N: an oscillator period seen in fewer than N soups scores nothing (one-off periods are mostly random
     // geometry: signals in walled boxes, chaotic agar fragments). vary_decay d: the k-th best period, with its shape
     // bonus, is worth d^k.
     vector<pair<double,double>> oscTerms; // (period term, shape bonus), only with vary_decay
-    for(auto&kv:beh){ const string&d=kv.first; double p=pres(kv.second.first); int P=atoi(d.c_str()+1); double shp;
+    for(auto&kv:beh){ const string&d=kv.first; if(kv.second.second==0) continue; double p=pres(kv.second.first); int P=atoi(d.c_str()+1); double shp;
         if(d[0]=='Q'){ int ax=0,ay=0; sscanf(d.c_str(),"Q%*d(%d,%d)",&ax,&ay); double w= (ax&&ay&&ax!=ay)? 6 : 3;
             if(C.varyCommonShip>0) w*=1+C.varyCommonShip*min(1.0,kv.second.first/(C.varyCommonRate*E.n)); // vary_common_ship m r
             V.ships+=w*p; if(p>=1) V.nShip++; }
@@ -1312,16 +1428,36 @@ static Variety varietyOf(const Eval&E,bool probe,const string&ctx,bool log){
         shp=0.2*min(5,kv.second.second-1)*p; V.shapes+=shp; }
     sort(oscTerms.rbegin(),oscTerms.rend()); { double w=1; for(auto&t:oscTerms){ V.oscs+=w*t.first; V.shapes+=w*t.second; w*=C.varyDecay; } }
     { set<string> sl; for(auto&kv:E.ash) if(kv.second.I.type==1&&kv.second.I.period==1&&kv.second.count>=need) sl.insert(canonId(normCells(kv.second.ex),kv.second.I,E.T.t)); V.stills=0.5*log2(1.0+sl.size()); }
-    { map<string,double> sb; for(auto&e:soupEvents(E)){ string k=e.id.substr(0,1)+(e.id[0]=='G'? e.id.substr(1,e.id.find(':')-1):""); sb[k]=max(sb[k],e.credit/ (e.id[0]=='U'?10.0:e.id[0]=='G'?3.0:2.0)); }
-      int ng=0; for(auto&kv:sb){ char c=kv.first[0]; if(c=='G'){ if(ng++<5) V.soup+=2; } else if(c=='U') V.soup+=4; else if(c=='A') V.soup+=2; }
+    { map<string,double> sb, sp; for(auto&e:soupEvents(E)){ string k=e.id.substr(0,1)+(e.id[0]=='G'? e.id.substr(1,e.id.find(':')-1):""); sb[k]=max(sb[k],e.credit/ (e.id[0]=='U'?10.0:e.id[0]=='G'?3.0:2.0)); sp[k]+=e.count; }
+      // vary_soup_pres 1: a soup behaviour counts by presence like ships and oscillators (one fluke soup is not enough)
+      vector<double> gp; for(auto&kv:sb){ char c=kv.first[0]; double p= C.varySoupPres? pres(sp[kv.first]) : 1;
+          if(c=='G') gp.push_back(p); else if(c=='U') V.soup+=4*p; else if(c=='A') V.soup+=2*p; }
+      sort(gp.rbegin(),gp.rend()); for(size_t i=0;i<gp.size()&&i<5;i++) V.soup+=2*gp[i];
       bool moves=false; for(auto&kv:beh) if(kv.first[0]=='Q') moves=true; for(auto&kv:sb) if(kv.first[0]=='G'||kv.first[0]=='U') moves=true; V.confined=!moves; }
     if(probe){ vector<LibObj> ships,stills; probeLibrary(E,ships,stills);
+        set<string> known; if(C.varyCollClean>0){ map<string,long> n;
+            for(auto&kv:E.ash) if(kv.second.I.type==1) n[canonId(normCells(kv.second.ex),kv.second.I,E.T.t)]+=kv.second.count;
+            for(auto&kv:E.cands) if(kv.second.I.type==2) n[canonId(normCells(kv.second.ex),kv.second.I,E.T.t)]+=kv.second.count;
+            for(auto&kv:n) if(kv.second>=2) known.insert(kv.first);
+            for(auto&o:ships) known.insert(o.canon); for(auto&o:stills) known.insert(o.canon); gKnown=&known; }
         set<string> outc; auto cat=probeCatalysts(E,ships,stills,C.varyColl>0?&outc:nullptr); set<string> kinds;
-        if(C.varyColl>0){ probeShipCollisions(E,ships,outc); V.nColl=outc.size(); V.coll=C.varyColl*log2(1.0+V.nColl); } // vary_collisions: synthesis potential
+        if(C.varyColl>0){ probeShipCollisions(E,ships,outc); V.nColl=outc.size(); V.coll=C.varyColl*log2(1.0+V.nColl);
+            if(getenv("VARY_DUMP")){ FILE*df=fopen(getenv("VARY_DUMP"),"w"); if(df){ for(auto&k:outc) fprintf(df,"%s\n",k.c_str()); fclose(df); } } }
+        gKnown=nullptr; // vary_collisions: synthesis potential
+        // vary_cat_velocity 1: kinds keyed by ship velocity (in, and out for converters), not by ship shape/period, so
+        // one ship family with many tagalong variants counts once; a converter to the same velocity is a variant change.
+        auto vel=[](const string&s){ size_t e=s.find(" ship"); return e==string::npos? s : s.substr(0,e); };
         for(auto&h:cat){ string k=h.id.substr(1,h.id.find('_')-1); string ship=h.id.substr(h.id.find('_')+1); ship=ship.substr(0,ship.find(':'));
+            if(C.varyCatVel){ string t=h.text; size_t c1=t.find(": "); string catTxt=t.substr(0,c1), inV=vel(t.substr(c1+2));
+                if(k.rfind("converter",0)==0){ string outV=vel(catTxt.substr(13)); k= outV==inV? "variant" : "converter>"+outV; }
+                if(k.rfind("splitter",0)==0) k="splitter";
+                if(k=="eater"||k=="catalysed_reaction"){ kinds.insert(k+"|any"); continue; } // nearly every ship has these: once per rule
+                kinds.insert(k+"|"+inV); continue; }
             if(k.rfind("reflector",0)==0) k="reflector"; if(k.rfind("converter",0)==0) k="converter"; if(k.rfind("splitter",0)==0) k="splitter"; kinds.insert(k+"|"+ship); }
-        for(auto&k:kinds){ string c=k.substr(0,k.find('|')); V.cat+= c=="reflector"?5: c=="converter"||c=="splitter"?2: c=="catalysed"?0.5:1; }
-        auto sig=probeWicks(E,nullptr); set<string> sg,fu,ca; for(auto&h:sig){ string d=descOf(h.id); (d[1]=='s'?sg:d[1]=='1'?ca:fu).insert(d); }
+        for(auto&k:kinds){ string c=k.substr(0,k.find('|')); V.cat+= c.rfind("reflector",0)==0?5: c.rfind("converter",0)==0||c=="splitter"?2: c=="catalysed_reaction"||c=="catalysed"||c=="variant"?0.5:1; }
+        if(C.varyCatCap>0) V.cat=min(V.cat,C.varyCatCap); // vary_cat_cap
+        auto sig=probeWicks(E,nullptr); set<string> sg,fu,ca; for(auto&h:sig){ string d=descOf(h.id); if(d[1]=='f'&&!C.varyFuseC&&d.find("_c/1_")!=string::npos) continue; // vary_fuse_c 0: light-speed fuses (a wick burning at c) are everywhere
+            (d[1]=='s'?sg:d[1]=='1'?ca:fu).insert(d); }
         V.sig=4*sg.size()+min<size_t>(3,fu.size()); V.ca= ca.empty()? 0 : 4+min<size_t>(2,ca.size()-1); // one behaviour: a 1D CA wick usually shows several speeds
         vector<ProbeHit> rp; if(C.varyRep) rp=probeReplicators(E); if(!rp.empty()){ set<long> kinds; for(auto&h:rp) kinds.insert(h.sig); // phases of one replicator share R and copy count
             V.rep=2+5*rp[0].score+min<size_t>(1,kinds.size()-1); } // best one counts by controllability
@@ -1334,6 +1470,7 @@ static Variety varietyOf(const Eval&E,bool probe,const string&ctx,bool log){
         for(auto&kv:E.ash){ auto&c=kv.second; if(c.count<2||c.I.type!=1) continue; if(isPseudo(c.ex,E.T.t,max(1,c.I.period))) continue; V.nAsh++; }
         V.ash=C.varyAsh*log2(1.0+V.nAsh); }
     V.score=V.ships+V.oscs+V.shapes+V.stills+V.soup+V.cat+V.sig+V.ca+V.rep+V.coll+V.life+V.ash;
+    V.badMult= C.varyBad>0? max(0.0,1-C.varyBad*E.bad) : 1; V.score*=V.badMult; // vary_bad w: exploding / unsettled / too slow soups
     if(V.rep>0) V.confined=false; // a replicator spreads
     if(V.confined&&C.varyConfined!=1.0) V.score*=C.varyConfined; // vary_confined f: no ship and no growth at all, everything stays in its box
     return V;
@@ -1341,6 +1478,7 @@ static Variety varietyOf(const Eval&E,bool probe,const string&ctx,bool log){
 static string varietyLine(const Variety&V){ char b[300]; snprintf(b,256,"variety %.2f [ships %.1f (%d), oscillators %.1f (%d), shapes %.1f, still lifes %.1f, soup %.1f, catalysts %.1f, signals %.1f, 1D CA %.1f, replicators %.1f]",
     V.score,V.ships,V.nShip,V.oscs,V.nOsc,V.shapes,V.stills,V.soup,V.cat,V.sig,V.ca,V.rep); string r=b;
     if(C.varyColl>0||C.varyLife>0||C.varyAsh>0){ char e[200]; snprintf(e,200," {collisions %.1f (%d outcomes), lifespan %.1f (median %.0f gens), ash %.1f (%d species)}",V.coll,V.nColl,V.life,V.lifeT,V.ash,V.nAsh); r+=e; }
+    if(V.badMult<1) r+=" (bad soups: x"+to_string(V.badMult).substr(0,4)+")";
     if(V.confined&&C.varyConfined!=1.0) r+=" (confined: x"+to_string(C.varyConfined).substr(0,4)+")"; return r; }
 // vary: late-acceptance hill climb on the variety score (constraints as usual; targets/min_rate/max_bad/max_cost
 // only as feasibility). No racing: a mutant is dropped after the first 1/8 of the soups if it is clearly too bad.
@@ -1437,6 +1575,11 @@ int main(int argc,char**argv){
     if(mode=="check"){ vector<string> r; for(int i=3;i<argc;i++) r.push_back(argv[i]); modeCheck(r); }
     else if(mode=="census"){ if(argc<4) die("census RULE [N] [SEED]"); modeCensus(argv[3],argc>4?atoi(argv[4]):C.N,argc>5?strtoull(argv[5],0,10):1); }
     else if(mode=="vary"){ modeVary(argc>3?atoi(argv[3]):300); }
+    else if(mode=="coll"){ if(argc<4) die("coll RULE [N] [SEED]"); if(C.collW<=0) C.collW=1; Table T=parseRule(argv[3]); if(!satisfies(T)) printf("warning: rule violates constraints\n");
+        if(argc>4) C.N=atoi(argv[4]); Eval E; fullEval(E,T,argc>5?strtoull(argv[5],0,10):1); auto v=collShipList(E);
+        int lanes0=C.collLanes; C.collLanes=1; auto L=collisions(T,v); C.collLanes=0; auto D=collisions(T,v); C.collLanes=lanes0;
+        printf("%zu collision ships, %d qualifying lanes, %d distinct outcomes\n",v.size(),L.n,D.n);
+        for(auto&e:D.ex){ string k=e.first; size_t b=k.find('|'); printf("# %s\n%s",b==string::npos?"no ships out":k.substr(b+1).c_str(),toRLE(e.second,ruleString(T)).c_str()); } }
     else if(mode=="probe"){ if(argc<4) die("probe RULE [N] [SEED]"); modeProbe(argv[3],argc>4?atoi(argv[4]):C.N,argc>5?strtoull(argv[5],0,10):1); }
     else if(mode=="dump"){ if(argc<5) die("dump RULE SEED"); modeDump(argv[3],strtoull(argv[4],0,10)); }
     else if(mode=="climb"){ modeClimb(argc>3?atoi(argv[3]):1000); }

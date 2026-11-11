@@ -13,6 +13,7 @@ new objects while keeping targets common (`explore`).
     ./rulesearch CONFIG explore ITERS [POPCAP]
     ./rulesearch CONFIG dump RULE SEED        # soup as RLE
     ./rulesearch CONFIG probe RULE [N] [SEED] # census finds, catalysts, signals/1D CA/fuses on wicks, fossils (see below)
+    ./rulesearch CONFIG coll RULE [N] [SEED]  # coll_weight collisions of RULE: counts and one RLE per distinct outcome
     ./rulesearch CONFIG vary ITERS            # hill-climb on the variety score (most different interesting things)
     ./rulesearch CONFIG climb 500 seed=3 soups=400 soup=16,16,0.4   # key=value overrides config lines
     OMP_NUM_THREADS=n sets threads; results do not depend on thread count.
@@ -71,14 +72,24 @@ as usual (a second Ctrl-C quits at once). Example configs are in `examples/`.
 | `mutation_uniform u` | mix u of uniform picks into the usage-weighted choice of transitions to mutate (default 0 = off). Rarely-firing transitions (e.g. B8) are otherwise almost never tried |
 | `objective rate\|density` `density_lambda λ` | `rate` (default): Σ w·log(rate). `density`: log(T/soup) − λ·log(other/soup) for the first target, other = leftover population of everything else (λ default 1; 0 = pure rate) |
 | `vary_strict N` `vary_decay d` | vary: an oscillator period seen in fewer than N soups scores 0 (default 0 = off); the k-th best oscillator period, with its shape bonus, counts d^k (default 1 = off). Against rules whose many periods are random geometry; see Variety below |
-| `vary_common_ship m [r]` | vary: a ship velocity seen r times per soup or more (default 0.1) counts (1+m)× its weight, linearly less below r (default m 0 = off) |
-| `vary_confined f` | vary: a rule with no ship at all and no puffer/rake/gun soup (nothing ever leaves its box) has its whole score multiplied by f (default 1 = off; 0.5 used on the random sample) |
+| `vary_common_ship m [r]` | vary: a ship velocity seen r times per soup or more (default 0.1) counts (1+m)× its weight, linearly less below r (default m 1; 0 = off) |
+| `vary_confined f` | vary: a rule with no ship at all and no puffer/rake/gun soup (nothing ever leaves its box) has its whole score multiplied by f (default 0.2; 1 = off) |
 | `vary_collisions w` | vary: synthesis potential, w·log2(1 + distinct clean collision outcomes): library ships fired at still lifes (from the catalyst probe) and the most common ship against itself and the second most common, every near-contact meeting; an outcome = the multiset of settled objects and outgoing ships (default 0 = off; 1 used) |
 | `vary_lifespan w` | vary: edge of chaos, w · (share of good soups) · ramp(median settle time: 30 gens → 0, 480 → 1, log scale) (default 0 = off; 3 used) |
 | `vary_ash w` | vary: long tail of the ash census, w·log2(1 + still-life/oscillator species seen at least twice, pseudo-objects excluded) (default 0 = off; 2 used) |
+| `vary_recur N` | vary: a ship velocity or oscillator period counts only through shapes seen N+ times, and only recurring shapes earn the shape bonus (default 2; 0 = old behaviour). Rules whose oscillators are one-off geometry (every shape seen once, e.g. 17 periods in B3458/S568) no longer score per period |
+| `vary_coll_clean K` | vary: a collision outcome (`vary_collisions`) counts only if every product is a recurring object (ash species or soup ship seen 2+ times, or a probe library object) and it leaves at most K non-ship objects (default 3; 0 = old behaviour). Chaotic rules otherwise score thousands of one-off debris piles |
+| `vary_cat_velocity 0\|1` | vary: catalyst kinds keyed by ship velocity instead of ship shape; a converter to a ship of the same velocity counts as a variant change (0.5) (default 1; 0 = old keys) |
+| `vary_cat_cap c` | vary: catalyst term capped at c (default 15; 0 = no cap). With `vary_cat_velocity 1`, eaters and catalysed reactions count once per rule (nearly every ship has them) |
+| `vary_bad w` | vary: score × max(0, 1 − w·bad), bad = share of exploded / unsettled / too-slow soups (default 2; 0 = off) |
+| `vary_fuse_c 0\|1` | vary: count light-speed (c/1) fuses along wicks (default 0: they occur in almost every rule) |
+| `active_osc 0\|1` | a soup that never settled but stays bounded is checked as a whole for an oscillator up to `maxp` (period > 60 escapes the soup stability test, and its parts may lie > 2 cells apart); the interacting components are recorded as one oscillator and the soup counts as settled (default 1; 0 = old: persistent active region, counted bad) |
+| `vary_soup_pres 0\|1` | vary: soup behaviours (linear-growth periods, guns, active regions) count by presence like ships and oscillators instead of fully from one soup (default 1) |
+| `probe_min r` | probe library: ships and still lifes must be seen r·soups times (default 0.005, at least 2; 0 = old: 2). Rare objects flipping in and out of the library were the largest source of score noise between soup sets |
 | `collision_max N` | at most N ship-ship collision runs per rule (2000) |
 | `vary_replicators 0\|1` | vary: also search for replicators and score the best one 2 + 5·controllability, +1 for a further kind; default 0 (it adds ~8 CPU-s per chaotic rule) |
 | `replicator_seeds N` `replicator_soups N` `replicator_max N` `replicator_gens G` `replicator_add RLE` | replicator probe: random 3×3–6×6 seeds (1000) and census soups (200) searched for candidates, at most 64 tested alone for G gens (192); `replicator_add` always tests the given pattern |
+| `coll_weight W` `coll_count distinct\|lanes` `coll_ships K` | climb: add `W·log2(1+N)`, N = ship collisions with the first target (a still life) whose settled result is exactly that still life (any position/orientation) plus any escaping ships. Ships fired: every ship among the `pattern` constraints plus the parent's K (2) most common soup ships; every SL orientation and lane within 2 cells. N counts distinct outcomes (ship, product placement, outgoing ships) or, with `lanes`, qualifying setups. The difference enters racing as a constant, so mutants trading target rate for collisions are not dropped early (default W 0 = off) |
 | `gun_ships N` | a soup that never settles and emitted ≥ N copies of one ship is reported as a gun candidate (10) |
 
 ## Algorithm
