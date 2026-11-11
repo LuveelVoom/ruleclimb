@@ -1,0 +1,17 @@
+3 collision ships, 18 qualifying lanes, 4 distinct outcomes
+# no ships out
+x = 12, y = 19, rule = B3ain4-knytz5ceaiq6aik7e/S2-a3-q4nqz5nj6ik
+10b2o$9bobo$10bo6$5bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo
+5bo$3b2ob2o$5bo!
+# no ships out
+x = 16, y = 20, rule = B3ain4-knytz5ceaiq6aik7e/S2-a3-q4nqz5nj6ik
+3o$b3o$2bo7$10bo$8b2ob2o$7bo5bo$6bo7bo$6bo7bo$5bo9bo$6bo7bo$6bo7bo$7bo
+5bo$8b2ob2o$10bo!
+# Q4(1,1):030003003301@1,1
+x = 16, y = 19, rule = B3ain4-knytz5ceaiq6aik7e/S2-a3-q4nqz5nj6ik
+3o$b3o$2bo6$10bo$8b2ob2o$7bo5bo$6bo7bo$6bo7bo$5bo9bo$6bo7bo$6bo7bo$7bo
+5bo$8b2ob2o$10bo!
+# Q4(1,1):030003003301@-1,1
+x = 15, y = 20, rule = B3ain4-knytz5ceaiq6aik7e/S2-a3-q4nqz5nj6ik
+11b3o$12b3o$13bo7$5bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo
+5bo$3b2ob2o$5bo!

@@ -92,6 +92,15 @@ simulation without ship deletion: the ship climbs 8 rows per 68 gens, reflects a
 All reflections, conversions and other reactions of this rule: results/variety_rule_probe.txt (probe of 4000
 soups); its census of 20000 soups: results/variety_rule_census.txt.
 
+## 24-cell still life space, boat ship, SL collisions (2026-11-11)
+See sl24/README.md. Best SL rate with the c/4 boat ship required: 1.5/soup (B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik);
+`coll_weight` found rules where 8 distinct ship collisions leave the SL intact (or moved) plus ships.
+
+## Variety scoring revised against forum rules (2026-11-11)
+See forum_variety/README.md. Reply counts are barely predictable from soup behaviour (~2% of variance). Scoring
+v1 → v4 removes one-off oscillators, debris-pile collisions, per-shape catalyst kinds, confined rules, bad-soup
+rules, fluke soup behaviours and rare library objects; top rules now all have several soup-common ships.
+
 ## Checks
 
 1. All knightships in "Common small knightships" were also checked with the original engine.

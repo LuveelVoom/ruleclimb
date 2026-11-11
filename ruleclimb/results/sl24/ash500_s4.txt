@@ -1,0 +1,9 @@
+rule B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik soups 500 unclassified clusters 5
+1515 388 ('spaceship', 4, '2bo$b2o$2o!')
+1012 362 ('still life', 1, '5bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo5bo$3b2ob2o$5bo!')
+655 282 ('oscillator', 2, 'b2o$2o!')
+580 287 ('oscillator', 2, '3o!')
+553 259 ('still life', 1, '2o$2o!')
+246 155 ('spaceship', 4, '2bo$b3o$2o!')
+15 13 ('oscillator', 2, '4bo$3b2o$2obo$2o!')
+14 13 ('oscillator', 2, '4bo$2ob2o$2obo!')

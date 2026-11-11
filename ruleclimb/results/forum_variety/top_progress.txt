@@ -1,0 +1,28 @@
+[      24/564] top: 42.96 B45678/S1234
+[      51/564] top: 55.12 B45678/S123567
+--- restarted with vary_confined 0.2 ---
+[51/564] top: 38.42 B3/S238
+[100/564] top: 42.56 B36ce7c/S23-y
+[150/564] top: 51.65 B3acijk/S23-a4
+[203/564] top: 67.76 B2ce3ai/S1c24-i567e
+[250/564] top: 84.19 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[301/564] top: 84.19 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[352/564] top: 84.19 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[402/564] top: 84.19 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[452/564] top: 84.19 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[500/564] top: 84.19 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[552/564] top: 84.19 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[564/564] top: 84.19 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+--- v3 scoring (common ships, catalyst cap, c/1 fuses off, bad-soup multiplier, high-period oscillators) ---
+[51/564] top: 34.23 B38/S23
+[100/564] top: 45.96 B38/S2-i34q
+[151/564] top: 55.82 B2e3ai4ar/S23-a4a
+[200/564] top: 77.91 B2ce3ai/S1c24-i567e
+[251/564] top: 80.27 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[302/564] top: 80.27 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[350/564] top: 80.27 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[400/564] top: 80.27 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[450/564] top: 80.27 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[500/564] top: 80.27 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[552/564] top: 80.27 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn
+[564/564] top: 80.27 B2e3aeiy4ce5i6c7e/S2-n3-a4artz5aeny6cn

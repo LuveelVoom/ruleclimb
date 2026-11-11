@@ -1,0 +1,129 @@
+start f=-1.7661 seed=0.170 bad=0.000 cost=0.067M feasible B3ai4-iytz5ceaiq6ak7c/S2-a3-q4nz5e6ik
+it 1 [+S4q -B6k ] f=-1.7603 seed=0.171 bad=0.000 cost=0.040M feasible B3ai4-iytz5ceaiq6a7c/S2-a3-q4nqz5e6ik
+it 3 [+B5j +B5k -S6i ] f=-1.6451 seed=0.192 bad=0.000 cost=0.054M feasible B3ai4-iytz5-nry6a7c/S2-a3-q4nqz5e6k
+it 4 [-B6a +S4k -S6k ] f=-1.2344 seed=0.290 bad=0.000 cost=0.053M feasible B3ai4-iytz5-nry7c/S2-a3-q4knqz5e
+it 11 [+B5r ] f=-1.1616 seed=0.312 bad=0.000 cost=0.058M feasible B3ai4-iytz5-ny7c/S2-a3-q4knqz5e
+# NEW BEHAVIOUR c/2 orthogonal ship (p24), 34 cells, 2 in 1000 soups (climb it 14)
+# first seen in soup seed 15490031386577478790
+x = 14, y = 21, rule = B2i3ai4-iytz5-ny6n7c/S2-a3-q4knqz5e
+3bo3$9b3o$8bo3bo$8bo4bo$8bo4bo$o8bo3bo$o9b3o4$o9b3o$o8bo3bo$8bo4bo$8bo
+4bo$8bo3bo$9b3o3$3bo!
+# new shape c/2 orthogonal ship (p2), 9 cells, 1 in 1000 soups (climb it 14)
+# first seen in soup seed 1761993860535442905
+x = 5, y = 4, rule = B2i3ai4-iytz5-ny6n7c/S2-a3-q4knqz5e
+b3o$o3bo$o3bo$bobo!
+# NEW BEHAVIOUR c/2 orthogonal ship (p32), 13 cells, 1 in 1000 soups (climb it 14)
+# first seen in soup seed 10379913304799145870
+x = 9, y = 6, rule = B2i3ai4-iytz5-ny6n7c/S2-a3-q4knqz5e
+o$6b3o$4b2o2bo$3bo4bo$3bo3bo$3bo2bo!
+it 15 [-S4q +B5y ] f=-1.1178 seed=0.326 bad=0.001 cost=0.121M feasible B2i3ai4-iytz5-n6n7c/S2-a3-q4knz5e
+it 18 [+S5i ] f=-0.6125 seed=0.541 bad=0.000 cost=0.065M feasible B2i3ai4-iytz5-n6n7c/S2-a3-q4knz5ei
+it 20 [-B7c ] f=-0.6071 seed=0.672 bad=0.028 cost=1.552M INFEASIBLE B2i3ai4-iytz5-n6n/S2-a3-q4knz5ei
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 21)
+# first seen in soup seed 16145404815793663106
+x = 8, y = 5, rule = B2i3ai4-iytz56n/S2-a3-q4nz5ei
+4b3o$bo2bo$o2b2o2bo$o4bo$3o!
+it 24 [+S4r -S4z +S6a ] f=-0.4652 seed=0.627 bad=0.000 cost=0.095M feasible B2i3ai4-iytz56n/S2-a3-q4nr5ei6a
+# NEW BEHAVIOUR c/8 orthogonal ship (p8), 10 cells, 2 in 1000 soups (climb it 24)
+# first seen in soup seed 9612236218704444549
+x = 3, y = 7, rule = B2i3ai4-iytz56n/S2-a3-q4nr5ei6a
+2bo$2o$o$obo$o$2o$2bo!
+it 28 [+S5j +B6i ] f=-0.3285 seed=0.719 bad=0.001 cost=0.169M feasible B2i3ai4-iytz56in/S2-a3-q4nr5eij6a
+it 38 [+B2n ] f=-0.2269 seed=0.796 bad=0.002 cost=0.340M feasible B2in3ai4-iytz56in/S2-a3-q4nr5eikj6a
+[it 50: 49 evals, 35 rejected early, current f -0.2269, best f -0.2269; time 1s: sim 1s, objects 0s]
+it 56 [-B5r ] f=-0.2614 seed=0.769 bad=0.000 cost=0.253M feasible B2in3ai4-iytz5-r6in/S2-a3-q4nr5ikj6a
+it 65 [+S4y ] f=-0.1948 seed=0.822 bad=0.004 cost=0.413M feasible B2in3ai4-iytz5-r6in/S2-a3-q4nry5ikj6a
+# NEW BEHAVIOUR c/101 diagonal ship (p202), 9 cells, 1 in 1000 soups (climb it 65)
+# first seen in soup seed 17805786866042650523
+x = 4, y = 6, rule = B2in3ai4-iytz5-r6in/S2-a3-q4nry5ikj6a
+bo$o$o2bo$obo$obo$bo!
+it 77 [+B4i -S5j ] f=-0.2758 seed=0.758 bad=0.002 cost=0.404M feasible B2in3ai4-ytz5-r6in7c/S2-a3-q4nr5ik6a
+# new shape c/4 diagonal ship (p4), 11 cells, 1 in 1000 soups (climb it 77)
+# first seen in soup seed 1761993860535442905
+x = 7, y = 3, rule = B2in3ai4-ytz5-r6in7c/S2-a3-q4nr5ik6a
+b2ob2o$2o4bo$o2b3o!
+# new shape c/4 diagonal ship (p4), 11 cells, 1 in 1000 soups (climb it 77)
+# first seen in soup seed 8126951442248921568
+x = 6, y = 5, rule = B2in3ai4-ytz5-r6in7c/S2-a3-q4nr5ik6a
+3b3o$5bo$bobobo$obo$2o!
+# new shape c/4 diagonal ship (p4), 12 cells, 1 in 1000 soups (climb it 77)
+# first seen in soup seed 6878082761348510005
+x = 8, y = 5, rule = B2in3ai4-ytz5-r6in7c/S2-a3-q4nr5ik6a
+2b2o$3o$bo3b2o$7bo$4b3o!
+# new shape c/2 orthogonal ship (p8), 12 cells, 1 in 1000 soups (climb it 99)
+# first seen in soup seed 10448488759775011639
+x = 5, y = 5, rule = B2in3ai4-iytz5-r6in7c/S2-a3-q4nr5ik6ak
+b2o$obobo$o3bo$obobo$b2o!
+[it 100: 99 evals, 78 rejected early, current f -0.4292, best f -0.1948; time 4s: sim 4s, objects 0s]
+it 107 [-B6i ] f=-0.1485 seed=0.861 bad=0.004 cost=0.662M feasible B2in3ai4-iytz5-r6n7c/S2-a3-q4nr5ik6ak
+# NEW BEHAVIOUR p7 oscillator, 9 cells, 4 in 1000 soups (climb it 107)
+# first seen in soup seed 12855576040257268587
+x = 3, y = 6, rule = B2in3ai4-iytz5-r6n7c/S2-a3-q4nr5ik6ak
+bo$3o$bo2$b2o$b2o!
+[it 150: 149 evals, 125 rejected early, current f -0.2824, best f -0.1485; time 6s: sim 6s, objects 0s]
+it 154 [-B5i ] f=-0.2692 seed=0.763 bad=0.001 cost=0.080M feasible B2i3ai4-iytz5-ir6n7c/S2-a3-q4nr5ik6aik
+# new shape c/4 diagonal ship (p4), 10 cells, 1 in 1000 soups (climb it 154)
+# first seen in soup seed 17833395860658900586
+x = 6, y = 6, rule = B2i3ai4-iytz5-ir6n7c/S2-a3-q4nr5ik6aik
+2bo$b2o$2o$5bo$4b2o$3b2o!
+# NEW BEHAVIOUR p29 oscillator, 10 cells, 61 in 1000 soups (climb it 159)
+# first seen in soup seed 8809989384372445140
+x = 5, y = 6, rule = B2i3ai4-iytz5-ir6kn7c/S2-a3-q4nr5i6aik
+b3o$o3bo3$o3bo$b3o!
+it 170 [+S4q +S5e ] f=-0.1924 seed=0.824 bad=0.000 cost=0.212M feasible B2i3ai4-iytz5-ir6kn7c/S2-a3-q4nqr5ei6aik
+# NEW BEHAVIOUR p52 oscillator, 18 cells, 195 in 1000 soups (climb it 170)
+# first seen in soup seed 10754244485433182499
+x = 6, y = 6, rule = B2i3ai4-iytz5-ir6kn7c/S2-a3-q4nqr5ei6aik
+b2o$ob3o$2o2bo$bo2b2o$b3obo$3b2o!
+it 171 [-B2i ] f=0.2799 seed=1.322 bad=0.015 cost=1.027M feasible B3ai4-iytz5-ir6kn7c/S2-a3-q4nqr5ei6aik
+[it 200: 199 evals, 171 rejected early, current f 0.2799, best f 0.2799; time 7s: sim 7s, objects 0s]
+reseed@200 f=0.2708 seed=1.310 bad=0.015 cost=1.050M feasible B3ai4-iytz5-ir6kn7c/S2-a3-q4nqr5ei6aik
+[it 250: 249 evals, 220 rejected early, current f 0.2708, best f 0.2799; time 9s: sim 9s, objects 0s]
+it 260 [+S4y +S5k ] f=0.2731 seed=1.313 bad=0.000 cost=0.232M feasible B3ai4-iytz5-ir6kn7c/S2-a3-q4nqry5eik6aik
+[it 300: 299 evals, 269 rejected early, current f 0.2731, best f 0.2799; time 10s: sim 10s, objects 0s]
+[it 350: 349 evals, 319 rejected early, current f 0.2731, best f 0.2799; time 11s: sim 11s, objects 0s]
+[it 400: 399 evals, 368 rejected early, current f 0.2731, best f 0.2799; time 12s: sim 12s, objects 0s]
+reseed@400 f=0.2776 seed=1.319 bad=0.000 cost=0.208M feasible B3ai4-iytz5-ir6kn7c/S2-a3-q4nqry5eik6aik
+it 413 [+B7e ] f=0.4616 seed=1.634 bad=0.026 cost=1.384M INFEASIBLE B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik
+[it 450: 449 evals, 414 rejected early, current f 0.2776, best f 0.2799; time 14s: sim 14s, objects 0s]
+it 463 [+B7e ] f=0.4616 seed=1.634 bad=0.026 cost=1.384M INFEASIBLE B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik
+[it 500: 499 evals, 462 rejected early, current f 0.3185, best f 0.3185; time 16s: sim 16s, objects 0s]
+[it 550: 549 evals, 512 rejected early, current f 0.3185, best f 0.3185; time 17s: sim 17s, objects 0s]
+[it 600: 599 evals, 561 rejected early, current f 0.3185, best f 0.3185; time 18s: sim 18s, objects 0s]
+reseed@600 f=0.3507 seed=1.419 bad=0.002 cost=0.651M feasible B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5ik6aik
+[it 650: 649 evals, 610 rejected early, current f 0.3507, best f 0.3185; time 19s: sim 19s, objects 0s]
+[it 700: 699 evals, 659 rejected early, current f 0.3507, best f 0.3185; time 21s: sim 21s, objects 0s]
+[it 750: 749 evals, 708 rejected early, current f 0.3507, best f 0.3185; time 22s: sim 22s, objects 0s]
+[it 800: 799 evals, 758 rejected early, current f 0.3507, best f 0.3185; time 23s: sim 23s, objects 0s]
+reseed@800 f=0.3199 seed=1.376 bad=0.003 cost=0.581M feasible B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5ik6aik
+[it 850: 849 evals, 807 rejected early, current f 0.3199, best f 0.3185; time 24s: sim 24s, objects 0s]
+[it 900: 899 evals, 854 rejected early, current f 0.3199, best f 0.3185; time 26s: sim 26s, objects 0s]
+it 900 [+S5e ] f=0.4574 seed=1.579 bad=0.020 cost=1.363M feasible B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik
+# new shape c/4 diagonal ship (p4), 12 cells, 1 in 1000 soups (climb it 900)
+# first seen in soup seed 6093817678427983034
+x = 5, y = 6, rule = B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik
+3bo$2b2o$b2o$2obo$bob2o$3bo!
+[it 950: 949 evals, 903 rejected early, current f 0.4574, best f 0.4574; time 28s: sim 27s, objects 0s]
+[it 1000: 999 evals, 953 rejected early, current f 0.4574, best f 0.4574; time 29s: sim 28s, objects 0s]
+reseed@1000 f=0.3855 seed=1.499 bad=0.024 cost=1.422M INFEASIBLE B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik
+it 1012 [-B5q ] f=0.4028 seed=1.495 bad=0.006 cost=0.692M feasible B3ai4-iytz5-iqr6kn7/S2-a3-q4nqry5eik6aik
+[it 1050: 1049 evals, 1000 rejected early, current f 0.3855, best f 0.4574; time 31s: sim 30s, objects 0s]
+[it 1100: 1099 evals, 1049 rejected early, current f 0.3855, best f 0.4574; time 32s: sim 32s, objects 0s]
+[it 1150: 1149 evals, 1099 rejected early, current f 0.3855, best f 0.4574; time 33s: sim 33s, objects 0s]
+[it 1200: 1199 evals, 1148 rejected early, current f 0.3855, best f 0.4574; time 34s: sim 34s, objects 0s]
+reseed@1200 f=0.1994 seed=1.524 bad=0.032 cost=1.550M INFEASIBLE B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik
+[it 1250: 1249 evals, 1198 rejected early, current f 0.1994, best f 0.4574; time 36s: sim 36s, objects 0s]
+[it 1300: 1299 evals, 1248 rejected early, current f 0.1994, best f 0.4574; time 37s: sim 37s, objects 0s]
+it 1333 [-B5q ] f=0.4048 seed=1.498 bad=0.003 cost=0.545M feasible B3ai4-iytz5-iqr6kn7/S2-a3-q4nqry5eik6aik
+# new shape c/4 diagonal ship (p4), 13 cells, 1 in 1000 soups (climb it 1333)
+# first seen in soup seed 12381853835768691756
+x = 5, y = 6, rule = B3ai4-iytz5-iqr6kn7/S2-a3-q4nqry5eik6aik
+2bo$bobo$b2obo$obobo$bo2bo$2o!
+it 1344 [+B5q ] f=0.3112 seed=1.364 bad=0.003 cost=0.721M feasible B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5ik6aik
+[it 1350: 1349 evals, 1295 rejected early, current f 0.3112, best f 0.4574; time 39s: sim 39s, objects 0s]
+it 1391 [+B5q ] f=0.3112 seed=1.364 bad=0.003 cost=0.721M feasible B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5ik6aik
+[it 1400: 1399 evals, 1343 rejected early, current f 0.3112, best f 0.4574; time 41s: sim 40s, objects 0s]
+reseed@1400 f=0.3688 seed=1.445 bad=0.000 cost=0.684M feasible B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5ik6aik
+[it 1450: 1449 evals, 1393 rejected early, current f 0.3688, best f 0.4574; time 42s: sim 42s, objects 0s]
+[it 1500: 1499 evals, 1441 rejected early, current f 0.3688, best f 0.4574; time 43s: sim 43s, objects 0s]
+best f=0.4574 seed=1.579 bad=0.020 cost=1.363M feasible B3ai4-iytz5-ir6kn7/S2-a3-q4nqry5eik6aik

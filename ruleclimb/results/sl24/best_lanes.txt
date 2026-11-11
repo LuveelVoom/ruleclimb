@@ -1,0 +1,3 @@
+# climb: best rule
+# f=4.2175 seed=0.969 coll=18 bad=0.005 cost=0.637M feasible B3ain4-knytz5ceaiq6aik7e/S2-a3-q4nqz5nj6ik
+B3ain4-knytz5ceaiq6aik7e/S2-a3-q4nqz5nj6ik

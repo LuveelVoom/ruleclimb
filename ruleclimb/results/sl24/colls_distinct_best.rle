@@ -1,0 +1,33 @@
+3 collision ships, 16 qualifying lanes, 8 distinct outcomes
+# no ships out
+x = 11, y = 19, rule = B2n3ain4-iknt5-knjq6akn/S2-a3-q4nqz5eknj6i
+8b2o$7bobo$8bo6$5bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo5bo
+$3b2ob2o$5bo!
+# Q4(2,0):03000400ba09@0,-2
+x = 13, y = 19, rule = B2n3ain4-iknt5-knjq6akn/S2-a3-q4nqz5eknj6i
+11b2o$10bobo$11bo6$5bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo
+5bo$3b2ob2o$5bo!
+# Q4(2,0):03000400ba09@2,0
+x = 19, y = 13, rule = B2n3ain4-iknt5-knjq6akn/S2-a3-q4nqz5eknj6i
+17b2o$16bobo$5bo11bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo5b
+o$3b2ob2o$5bo!
+# no ships out
+x = 19, y = 16, rule = B2n3ain4-iknt5-knjq6akn/S2-a3-q4nqz5eknj6i
+17bo$16b3o$17b2o$18bo2$5bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo
+$2bo5bo$3b2ob2o$5bo!
+# Q4(2,0):03000400ba09@0,2
+x = 19, y = 14, rule = B2n3ain4-iknt5-knjq6akn/S2-a3-q4nqz5eknj6i
+17bo$16b3o$17b2o$5bo12bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$
+2bo5bo$3b2ob2o$5bo!
+# Q4(1,1):030003003301@-1,-1|Q4(2,0):03000400ba09@0,-2|Q4(2,0):03000400ba09@0,2|Q4(2,0):03000400ba09@2,0|Q4(2,0):03000400ba09@2,0
+x = 19, y = 13, rule = B2n3ain4-iknt5-knjq6akn/S2-a3-q4nqz5eknj6i
+5bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo5bo$3b2ob2o9bo$5bo
+10b3o$17b2o$18bo!
+# Q4(1,1):030003003301@-1,1|Q4(2,0):03000400ba09@0,-2|Q4(2,0):03000400ba09@0,2|Q4(2,0):03000400ba09@2,0|Q4(2,0):03000400ba09@2,0
+x = 20, y = 12, rule = B2n3ain4-iknt5-knjq6akn/S2-a3-q4nqz5eknj6i
+18bo$5bo11b3o$3b2ob2o10b2o$2bo5bo10bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo
+5bo$3b2ob2o$5bo!
+# Q4(2,0):03000400ba09@0,-2
+x = 20, y = 15, rule = B2n3ain4-iknt5-knjq6akn/S2-a3-q4nqz5eknj6i
+5bo$3b2ob2o$2bo5bo$bo7bo$bo7bo$o9bo$bo7bo$bo7bo$2bo5bo$3b2ob2o$5bo$18b
+o$17b3o$18b2o$19bo!

@@ -1,0 +1,81 @@
+start f=-1.5896 seed=0.203 bad=0.000 cost=0.075M feasible B3ai4-iytz5ceaiq6ak7c/S2-a3-q4nz5e6ik
+it 3 [+B5y ] f=-1.3984 seed=0.246 bad=0.000 cost=0.084M feasible B3ai4-iytz5-knjr6ak7c/S2-a3-q4nz5e6ik
+# new shape c/2 orthogonal ship (p4), 14 cells, 2 in 1000 soups (climb it 3)
+# first seen in soup seed 10602101108992722343
+x = 5, y = 7, rule = B3ai4-iytz5-knjr6ak7c/S2-a3-q4nz5e6ik
+3o$o2bo$o$2bo$3bo$2b3o$b3o!
+it 4 [+S4r ] f=-1.1087 seed=0.329 bad=0.000 cost=0.122M feasible B3ai4-iytz5-knjr6ak7c/S2-a3-q4nrz5e6ik
+it 5 [-S6k ] f=-0.9808 seed=0.374 bad=0.000 cost=0.153M feasible B3ai4-iytz5-knjr6ak7c/S2-a3-q4nrz5e6i
+it 9 [+S5q +B6i ] f=-0.1803 seed=0.834 bad=0.002 cost=0.300M feasible B3ai4-iytz5-knjr6aik7c/S2-a3-q4nrz5eq6i
+# NEW BEHAVIOUR p90 oscillator, 10 cells, 1 in 1000 soups (climb it 33)
+# first seen in soup seed 17258702699047889987
+x = 8, y = 12, rule = B3ai4-iytz5-knjr6ak7c/S2-a3-q4nrz5eq6ai
+6bo$5b3o$6bo7$bo$3o$bo!
+# NEW BEHAVIOUR 2c/5 orthogonal ship (p50), 16 cells, 15 in 1000 soups (climb it 41)
+# first seen in soup seed 12914634735693640715
+x = 6, y = 9, rule = B3ai4-iytz5-knjr7c/S2-a3-q4nrz5eq6ai
+2bo$bobo$o2bo$2o$o2bobo$bo3bo$2bo2bo$2bo$4bo!
+it 44 [+S5j ] f=-0.2944 seed=0.744 bad=0.000 cost=0.122M feasible B3ai4-ytz5-knjr7c/S2-a3-q4nrz5ejq6ai
+# new shape c/2 orthogonal ship (p2), 11 cells, 1 in 1000 soups (climb it 44)
+# first seen in soup seed 5967883165058397126
+x = 5, y = 6, rule = B3ai4-ytz5-knjr7c/S2-a3-q4nrz5ejq6ai
+b2o$2o$o$obobo$bobo$3bo!
+[it 50: 49 evals, 40 rejected early, current f -0.3653, best f -0.1803; time 1s: sim 1s, objects 0s]
+it 50 [+B2i +S6k ] f=-0.3216 seed=0.724 bad=0.001 cost=0.115M feasible B2i3ai4-ytz5-knjr7c/S2-a3-q4nrz5ejq6-cn
+# NEW BEHAVIOUR p88 oscillator, 10 cells, 1 in 1000 soups (climb it 50)
+# first seen in soup seed 5548846134675118614
+x = 5, y = 6, rule = B2i3ai4-ytz5-knjr7c/S2-a3-q4nrz5ejq6-cn
+bo2bo$4bo$o3bo$o2bo$obo$bo!
+it 51 [-B7c ] f=-0.2357 seed=0.789 bad=0.000 cost=0.328M feasible B2i3ai4-ytz5-knjr/S2-a3-q4nrz5ejq6-cn
+# new shape c/2 orthogonal ship (p8), 12 cells, 9 in 1000 soups (climb it 51)
+# first seen in soup seed 4873899041663005641
+x = 4, y = 5, rule = B2i3ai4-ytz5-knjr/S2-a3-q4nrz5ejq6-cn
+b2o$2obo$o2bo$2obo$b2o!
+# new shape c/4 diagonal ship (p4), 11 cells, 1 in 1000 soups (climb it 51)
+# first seen in soup seed 476428293683476339
+x = 5, y = 7, rule = B2i3ai4-ytz5-knjr/S2-a3-q4nrz5ejq6-cn
+3b2o$2b2o$2bo2$obo$2bo$3o!
+it 56 [-B5i +B5j -S6e ] f=-0.1779 seed=0.836 bad=0.000 cost=0.173M feasible B2i3ai4-ytz5-iknr/S2-a3-q4nrz5ejq6aik
+# NEW BEHAVIOUR c/4 orthogonal ship (p4), 10 cells, 1 in 1000 soups (climb it 56)
+# first seen in soup seed 1557098135429675818
+x = 8, y = 3, rule = B2i3ai4-ytz5-iknr/S2-a3-q4nrz5ejq6aik
+bo5bo$3ob3o$bo5bo!
+it 58 [+B4y ] f=0.1098 seed=1.115 bad=0.017 cost=1.081M feasible B2i3ai4-tz5-iknr/S2-a3-q4nrz5ejq6aik
+[it 100: 99 evals, 86 rejected early, current f 0.1098, best f 0.1098; time 3s: sim 3s, objects 0s]
+[it 150: 149 evals, 135 rejected early, current f 0.1098, best f 0.1098; time 5s: sim 5s, objects 0s]
+[it 200: 199 evals, 185 rejected early, current f 0.1098, best f 0.1098; time 6s: sim 6s, objects 0s]
+reseed@200 f=0.1062 seed=1.111 bad=0.020 cost=1.126M feasible B2i3ai4-tz5-iknr/S2-a3-q4nrz5ejq6aik
+[it 250: 249 evals, 234 rejected early, current f 0.1062, best f 0.1098; time 7s: sim 7s, objects 0s]
+[it 300: 299 evals, 284 rejected early, current f 0.1062, best f 0.1098; time 9s: sim 9s, objects 0s]
+[it 350: 349 evals, 334 rejected early, current f 0.1062, best f 0.1098; time 10s: sim 10s, objects 0s]
+[it 400: 399 evals, 384 rejected early, current f 0.1062, best f 0.1098; time 11s: sim 11s, objects 0s]
+reseed@400 f=0.1204 seed=1.127 bad=0.016 cost=1.117M feasible B2i3ai4-tz5-iknr/S2-a3-q4nrz5ejq6aik
+[it 450: 449 evals, 434 rejected early, current f 0.1204, best f 0.1098; time 13s: sim 13s, objects 0s]
+[it 500: 499 evals, 484 rejected early, current f 0.1204, best f 0.1098; time 14s: sim 14s, objects 0s]
+[it 550: 549 evals, 534 rejected early, current f 0.1204, best f 0.1098; time 15s: sim 15s, objects 0s]
+[it 600: 599 evals, 584 rejected early, current f 0.1204, best f 0.1098; time 16s: sim 16s, objects 0s]
+reseed@600 f=0.1282 seed=1.153 bad=0.023 cost=1.220M INFEASIBLE B2i3ai4-tz5-iknr/S2-a3-q4nrz5ejq6aik
+[it 650: 649 evals, 634 rejected early, current f 0.1282, best f 0.1098; time 18s: sim 18s, objects 0s]
+[it 700: 699 evals, 684 rejected early, current f 0.1282, best f 0.1098; time 19s: sim 19s, objects 0s]
+[it 750: 749 evals, 734 rejected early, current f 0.1282, best f 0.1098; time 20s: sim 20s, objects 0s]
+[it 800: 799 evals, 784 rejected early, current f 0.1282, best f 0.1098; time 22s: sim 21s, objects 0s]
+reseed@800 f=0.1613 seed=1.174 bad=0.019 cost=1.145M feasible B2i3ai4-tz5-iknr/S2-a3-q4nrz5ejq6aik
+[it 850: 849 evals, 833 rejected early, current f 0.1613, best f 0.1098; time 23s: sim 23s, objects 0s]
+[it 900: 899 evals, 883 rejected early, current f 0.1613, best f 0.1098; time 25s: sim 24s, objects 0s]
+[it 950: 949 evals, 933 rejected early, current f 0.1613, best f 0.1098; time 26s: sim 26s, objects 0s]
+[it 1000: 999 evals, 983 rejected early, current f 0.1613, best f 0.1098; time 27s: sim 27s, objects 0s]
+reseed@1000 f=0.1258 seed=1.133 bad=0.018 cost=1.124M feasible B2i3ai4-tz5-iknr/S2-a3-q4nrz5ejq6aik
+[it 1050: 1049 evals, 1033 rejected early, current f 0.1258, best f 0.1098; time 29s: sim 29s, objects 0s]
+[it 1100: 1099 evals, 1083 rejected early, current f 0.1258, best f 0.1098; time 30s: sim 30s, objects 0s]
+[it 1150: 1149 evals, 1133 rejected early, current f 0.1258, best f 0.1098; time 32s: sim 31s, objects 0s]
+[it 1200: 1199 evals, 1183 rejected early, current f 0.1258, best f 0.1098; time 33s: sim 33s, objects 0s]
+reseed@1200 f=0.1258 seed=1.133 bad=0.014 cost=1.065M feasible B2i3ai4-tz5-iknr/S2-a3-q4nrz5ejq6aik
+[it 1250: 1249 evals, 1233 rejected early, current f 0.1258, best f 0.1098; time 34s: sim 34s, objects 0s]
+[it 1300: 1299 evals, 1283 rejected early, current f 0.1258, best f 0.1098; time 36s: sim 36s, objects 0s]
+[it 1350: 1349 evals, 1333 rejected early, current f 0.1258, best f 0.1098; time 37s: sim 37s, objects 0s]
+[it 1400: 1399 evals, 1383 rejected early, current f 0.1258, best f 0.1098; time 39s: sim 38s, objects 0s]
+reseed@1400 f=0.1398 seed=1.149 bad=0.019 cost=1.123M feasible B2i3ai4-tz5-iknr/S2-a3-q4nrz5ejq6aik
+[it 1450: 1449 evals, 1433 rejected early, current f 0.1398, best f 0.1098; time 40s: sim 40s, objects 0s]
+it 1493 [+B5i -B4k ] f=0.1655 seed=1.179 bad=0.002 cost=0.675M feasible B2i3ai4-ktz5-knr/S2-a3-q4nrz5ejq6aik
+[it 1500: 1499 evals, 1482 rejected early, current f 0.1655, best f 0.1655; time 42s: sim 42s, objects 0s]
+best f=0.1655 seed=1.179 bad=0.002 cost=0.675M feasible B2i3ai4-ktz5-knr/S2-a3-q4nrz5ejq6aik

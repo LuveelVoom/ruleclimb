@@ -1,0 +1,177 @@
+start f=-1.5418 seed=0.213 bad=0.000 cost=0.055M feasible B3ai4-iytz5ceaiq6ak7c/S2-a3-q4nz5e6ik
+it 2 [+B2n ] f=-1.5279 seed=0.216 bad=0.000 cost=0.059M feasible B2n3ai4-iytz5ceaiq6ak7c/S2-a3-q4nz5e6ik
+it 7 [+B3n +B5n ] f=-0.9238 seed=0.396 bad=0.000 cost=0.231M feasible B2n3ain4-iytz5-kjry6ak7c/S2-a3-q4nz5e6ik
+# NEW BEHAVIOUR 3c/31 orthogonal ship (p62), 14 cells, 30 in 1000 soups (climb it 20)
+# first seen in soup seed 2219748435687944193
+x = 9, y = 6, rule = B2n3ai4-iytz5-kjry6ak7c/S2-a3-q4knz5eq6ik
+3bo$3bo3bo$3bo2b3o$7bo$3o$3o!
+# NEW BEHAVIOUR p10 oscillator, 7 cells, 7 in 1000 soups (climb it 27)
+# first seen in soup seed 14985178769508335346
+x = 3, y = 4, rule = B2n3ai4-ytz5-kjry6aik7c/S2-a3-q4knz5eq6ik
+bo$3o$2bo$2o!
+# new shape c/4 diagonal ship (p4), 10 cells, 1 in 1000 soups (climb it 27)
+# first seen in soup seed 17116567388693956564
+x = 6, y = 6, rule = B2n3ai4-ytz5-kjry6aik7c/S2-a3-q4knz5eq6ik
+3b2o$3bobo$4bo$2o$obo$bo!
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 27)
+# first seen in soup seed 8825541873001150074
+x = 6, y = 9, rule = B2n3ai4-ytz5-kjry6aik7c/S2-a3-q4knz5eq6ik
+3o$o2bo$o$2bo2$2b3o$2bo2bo$2bo$4bo!
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 27)
+# first seen in soup seed 6155731316232986402
+x = 7, y = 9, rule = B2n3ai4-ytz5-kjry6aik7c/S2-a3-q4knz5eq6ik
+3o$o2bo$o$2bo2$4b3o$3bo2bo$6bo$4bo!
+it 28 [+B2i +B5k ] f=-1.1426 seed=0.318 bad=0.011 cost=0.778M feasible B2in3ai4-ytz5-jry6aik7c/S2-a3-q4knz5eq6ik
+# new shape c/2 orthogonal ship (p4), 14 cells, 5 in 1000 soups (climb it 28)
+# first seen in soup seed 10304814379244949525
+x = 7, y = 8, rule = B2in3ai4-ytz5-jry6aik7c/S2-a3-q4knz5eq6ik
+4bo$6bo$3bo2bo$4b3o$2bo$o$o2bo$3o!
+# new shape c/2 orthogonal ship (p4), 14 cells, 2 in 1000 soups (climb it 28)
+# first seen in soup seed 1043066662875380966
+x = 4, y = 7, rule = B2in3ai4-ytz5-jry6aik7c/S2-a3-q4knz5eq6ik
+b3o$o2bo$3bo$bo$2bo$b3o$3o!
+# NEW BEHAVIOUR p17 oscillator, 18 cells, 1 in 1000 soups (climb it 28)
+# first seen in soup seed 14685394800482625015
+x = 5, y = 10, rule = B2in3ai4-ytz5-jry6aik7c/S2-a3-q4knz5eq6ik
+2bo$bobo$obobo$bobo$2bo$2bo$bobo$obobo$bobo$2bo!
+# NEW BEHAVIOUR p20 oscillator, 11 cells, 1 in 1000 soups (climb it 28)
+# first seen in soup seed 6212839651256645262
+x = 6, y = 6, rule = B2in3ai4-ytz5-jry6aik7c/S2-a3-q4knz5eq6ik
+5bo2$obobo$2obobo$o3bo$2bo!
+# new shape c/2 orthogonal ship (p4), 17 cells, 1 in 1000 soups (climb it 28)
+# first seen in soup seed 12415250828642684034
+x = 4, y = 8, rule = B2in3ai4-ytz5-jry6aik7c/S2-a3-q4knz5eq6ik
+bo$3o$b3o$4o$o2bo$o$o2bo$2bo!
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 28)
+# first seen in soup seed 17485265624863478090
+x = 8, y = 8, rule = B2in3ai4-ytz5-jry6aik7c/S2-a3-q4knz5eq6ik
+2bo$o$o2bo$3o$6bo$4bo$4bo2bo$4b3o!
+it 33 [-S3k +S5j +B5y ] f=-0.7963 seed=0.450 bad=0.006 cost=0.707M feasible B2in3ai4-ytz5-jr6aik7c/S2-a3-kq4knz5ejq6ik
+# NEW BEHAVIOUR c/2 orthogonal ship (p6), 11 cells, 3 in 1000 soups (climb it 33)
+# first seen in soup seed 610224608613745165
+x = 5, y = 6, rule = B2in3ai4-ytz5-jr6aik7c/S2-a3-kq4knz5ejq6ik
+2bo$bobo$2obo$3b2o$2b2o$2bo!
+# new shape c/4 diagonal ship (p4), 10 cells, 2 in 1000 soups (climb it 33)
+# first seen in soup seed 15437569587312236376
+x = 7, y = 7, rule = B2in3ai4-ytz5-jr6aik7c/S2-a3-kq4knz5ejq6ik
+b2o$obo$bo2$5b2o$4bobo$5bo!
+it 34 [+S6e ] f=-0.7093 seed=0.491 bad=0.000 cost=0.283M feasible B2in3ai4-ytz5-jr6aik7c/S2-a3-kq4knz5ejq6eik
+# NEW BEHAVIOUR 4c/17 orthogonal ship (p34), 8 cells, 23 in 1000 soups (climb it 36)
+# first seen in soup seed 2912474226169914612
+x = 4, y = 5, rule = B2in3ai4-yt5-jr6aik7c/S2-a3-kq4knz5ejq6eik
+bo$obo$o$o2bo$b2o!
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 36)
+# first seen in soup seed 2497073467639199405
+x = 6, y = 8, rule = B2in3ai4-yt5-jr6aik7c/S2-a3-kq4knz5ejq6eik
+3b3o$2bo2bo$5bo$3bo$3o$o2bo$o$2bo!
+[it 50: 49 evals, 36 rejected early, current f -0.8208, best f -0.7093; time 3s: sim 3s, objects 0s]
+it 51 [-B5n -B7c ] f=-0.5575 seed=0.598 bad=0.029 cost=1.090M INFEASIBLE B2in3ai4-yt5-njr6aik/S2-a3-kq4knz5eq6eik
+it 69 [+B6n ] f=-0.2705 seed=0.762 bad=0.017 cost=1.034M feasible B2in3ai4-yt5-njr6-ce/S2-a3-kq4knz5eq6eik
+# new shape c/2 orthogonal ship (p4), 14 cells, 4 in 1000 soups (climb it 90)
+# first seen in soup seed 13547005799939450790
+x = 5, y = 7, rule = B2in3ai4-yt5-njr6-ce/S2-a3-kq4knz5eq6ek
+b3o$bo2bo$bo$3bo$2bo$b3o$3o!
+[it 100: 99 evals, 82 rejected early, current f -0.9210, best f -0.2705; time 6s: sim 6s, objects 0s]
+it 109 [+B5n ] f=-0.5776 seed=0.589 bad=0.030 cost=1.189M INFEASIBLE B2i3ai4-yt5-jry6-ce/S2-a3-q4knz5eq6ek
+it 114 [+S5k ] f=-0.4463 seed=0.639 bad=0.001 cost=0.296M feasible B2i3ai4-yt5-njry6-ce/S2-a3-q4knz5ekq6ek
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 114)
+# first seen in soup seed 17997831518272146772
+x = 10, y = 6, rule = B2i3ai4-yt5-njry6-ce/S2-a3-q4knz5ekq6ek
+8bo$6bo$bo4bo2bo$3bo2b3o$o2bo$b3o!
+it 115 [+B7e ] f=-0.2383 seed=0.787 bad=0.017 cost=0.914M feasible B2i3ai4-yt5-njry6-ce7e/S2-a3-q4knz5ekq6ek
+# NEW BEHAVIOUR p36 oscillator, 10 cells, 33 in 1000 soups (climb it 115)
+# first seen in soup seed 13394229440086225513
+x = 3, y = 7, rule = B2i3ai4-yt5-njry6-ce7e/S2-a3-q4knz5ekq6ek
+2bo$b2o$obo$3o$2bo2$bo!
+# NEW SOUP BEHAVIOUR linear growth +2 cells per 32 gens (puffer, rake or gun), 1 in 1000 soups (climb it 115)
+# soup seed 5539654571013906025 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i3ai4-yt5-njry6-ce7e/S2-a3-q4knz5ekq6ek
+o2b2obobob2o$2b2obo5bobobo$5bob6o2bo$2ob2o3b2obob3o$o2bo7b5o$2o4b3obob
+o$2o3bo2b2o3bobo$3b3obo4bob2o$b4obo2bo2b2obo$2o2b3ob2o3b3o$obo2b2o2bo
+2b2obo$2obobo2bobobo$b2obobo3b2o2bo$bobo5bobob2o$3o2bob2obo3b2o$2b2o3b
+o2b2obobo!
+it 116 [-S4k ] f=-0.1278 seed=0.879 bad=0.002 cost=0.400M feasible B2i3ai4-yt5-njry6-ce7e/S2-a3-q4nz5ekq6ek
+# NEW BEHAVIOUR 11c/53 orthogonal ship (p53), 27 cells, 1 in 1000 soups (climb it 116)
+# first seen in soup seed 13989138715092859695
+x = 15, y = 7, rule = B2i3ai4-yt5-njry6-ce7e/S2-a3-q4nz5ekq6ek
+3bo$2b3o6b3o$bobo7bobo$ob2obo8bo$bobo7bobo$2b3o6b3o$3bo!
+it 134 [-S4q ] f=-0.1278 seed=0.879 bad=0.002 cost=0.400M feasible B2i3ai4-yt5-njry6-ce7e/S2-a3-q4nz5ekq6ek
+[it 150: 149 evals, 124 rejected early, current f -0.2157, best f -0.1278; time 8s: sim 8s, objects 0s]
+it 156 [-S5q ] f=-0.0070 seed=0.992 bad=0.000 cost=0.105M feasible B2i3ai4-yt5-njry6-ce7e/S2-a3-q4nz5ek6eik
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 156)
+# first seen in soup seed 885028988149944001
+x = 9, y = 5, rule = B2i3ai4-yt5-njry6-ce7e/S2-a3-q4nz5ek6eik
+7bo$3o3b3o$o2bob3o$o$2bo!
+[it 200: 199 evals, 173 rejected early, current f -0.0070, best f -0.0070; time 9s: sim 9s, objects 0s]
+reseed@200 f=0.0344 seed=1.034 bad=0.000 cost=0.102M feasible B2i3ai4-yt5-njry6-ce7e/S2-a3-q4nz5ek6eik
+it 207 [+B5y ] f=0.1098 seed=1.115 bad=0.000 cost=0.302M feasible B2i3ai4-yt5-njr6-ce7e/S2-a3-q4nz5ek6eik
+# NEW SOUP BEHAVIOUR linear growth +21 cells per 47 gens (puffer, rake or gun), 5 in 1000 soups (climb it 207)
+# soup seed 11251656352077991727 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i3ai4-yt5-njr6-ce7e/S2-a3-q4nz5ek6eik
+bobob4o3bobo$2obobob2o3bobo$ob3obob2o2bobo$2bob2ob9o$b2o4b2o2bob2o$bob
+o5b3obobo$obo2bobo2bobo$o3bo2b3o2bob2o$2ob2o3b3ob3o$o3bobo5b4o$obob2ob
+2obo$3obo8b2o$2ob2ob4obo3bo$bob10o2bo$5ob3ob2ob2o$2bo4b2o2bob2o!
+it 240 [+B5n ] f=0.2662 seed=1.304 bad=0.011 cost=0.677M feasible B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+# new shape c/2 orthogonal ship (p4), 15 cells, 1 in 1000 soups (climb it 240)
+# first seen in soup seed 2555665289096933479
+x = 3, y = 10, rule = B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+o$2o$3o$bo$o2$o$2o$3o$bo!
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 240)
+# first seen in soup seed 16176961182717128488
+x = 7, y = 6, rule = B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+3o$o$o2bobo$bo2b3o$5b2o$6bo!
+# NEW BEHAVIOUR c/7 diagonal ship (p7), 8 cells, 1 in 1000 soups (climb it 240)
+# first seen in soup seed 5971014276357332408
+x = 5, y = 5, rule = B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+2b2o$4bo$o2bo$obo$bo!
+# NEW SOUP BEHAVIOUR linear growth +1 cells per 95 gens (puffer, rake or gun), 1 in 1000 soups (climb it 240)
+# soup seed 1899725181625337218 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+bo2b2obobobo3bo$3o6bo2b3o$o2bo4bobo3b2o$bob2obobo5bo$3o2b4ob2ob3o$obob
+ob3o3bo$8bobobo$5b2ob4o2bo$2bo2bob2obobo2bo$b3o2bobob2o2bo$3bobo2b2o2b
+4o$3b3o3b3o$obobobo2b2o3bo$bob2obo2bo5bo$3b2ob3obo2b3o$ob2obobo2b5o!
+[it 250: 249 evals, 221 rejected early, current f 0.2662, best f 0.2662; time 11s: sim 10s, objects 0s]
+it 288 [-B6i ] f=0.2723 seed=1.312 bad=0.013 cost=0.812M feasible B2i3ai4-yt5-jr6akn7e/S2-a3-q4nz5ek6eik
+# NEW BEHAVIOUR c/2 orthogonal ship (p16), 13 cells, 3 in 1000 soups (climb it 288)
+# first seen in soup seed 16016667674481370709
+x = 10, y = 7, rule = B2i3ai4-yt5-jr6akn7e/S2-a3-q4nz5ek6eik
+6bo$5bobo$5bo2bo$o5bobo$8b2o$7b2o$7bo!
+[it 300: 299 evals, 270 rejected early, current f 0.2723, best f 0.2723; time 12s: sim 12s, objects 0s]
+[it 350: 349 evals, 320 rejected early, current f 0.2723, best f 0.2723; time 14s: sim 14s, objects 0s]
+[it 400: 399 evals, 369 rejected early, current f 0.2662, best f 0.2723; time 15s: sim 15s, objects 0s]
+reseed@400 f=0.3038 seed=1.354 bad=0.002 cost=0.541M feasible B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+[it 450: 449 evals, 418 rejected early, current f 0.3038, best f 0.2723; time 17s: sim 17s, objects 0s]
+[it 500: 499 evals, 467 rejected early, current f 0.3038, best f 0.2723; time 19s: sim 18s, objects 0s]
+[it 550: 549 evals, 514 rejected early, current f 0.3038, best f 0.2723; time 20s: sim 20s, objects 0s]
+[it 600: 599 evals, 562 rejected early, current f 0.3038, best f 0.2723; time 21s: sim 21s, objects 0s]
+reseed@600 f=0.2135 seed=1.237 bad=0.009 cost=0.695M feasible B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+it 610 [-B6i ] f=0.3067 seed=1.358 bad=0.014 cost=0.918M feasible B2i3ai4-yt5-jr6akn7e/S2-a3-q4nz5ek6eik
+[it 650: 649 evals, 610 rejected early, current f 0.3067, best f 0.3067; time 23s: sim 23s, objects 0s]
+[it 700: 699 evals, 660 rejected early, current f 0.3067, best f 0.3067; time 24s: sim 24s, objects 0s]
+[it 750: 749 evals, 709 rejected early, current f 0.2135, best f 0.3067; time 25s: sim 25s, objects 0s]
+[it 800: 799 evals, 758 rejected early, current f 0.2135, best f 0.3067; time 26s: sim 26s, objects 0s]
+reseed@800 f=0.2469 seed=1.279 bad=0.005 cost=0.687M feasible B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+[it 850: 849 evals, 807 rejected early, current f 0.2469, best f 0.3067; time 27s: sim 27s, objects 0s]
+[it 900: 899 evals, 856 rejected early, current f 0.2469, best f 0.3067; time 29s: sim 28s, objects 0s]
+[it 950: 949 evals, 905 rejected early, current f 0.2469, best f 0.3067; time 30s: sim 30s, objects 0s]
+it 958 [-B6i ] f=0.2616 seed=1.298 bad=0.015 cost=0.891M feasible B2i3ai4-yt5-jr6akn7e/S2-a3-q4nz5ek6eik
+[it 1000: 999 evals, 951 rejected early, current f 0.2469, best f 0.3067; time 32s: sim 32s, objects 0s]
+reseed@1000 f=0.2776 seed=1.319 bad=0.002 cost=0.620M feasible B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+[it 1050: 1049 evals, 1001 rejected early, current f 0.2776, best f 0.3067; time 34s: sim 34s, objects 0s]
+[it 1100: 1099 evals, 1049 rejected early, current f 0.2776, best f 0.3067; time 35s: sim 35s, objects 0s]
+[it 1150: 1149 evals, 1099 rejected early, current f 0.2776, best f 0.3067; time 37s: sim 37s, objects 0s]
+[it 1200: 1199 evals, 1147 rejected early, current f 0.2776, best f 0.3067; time 39s: sim 38s, objects 0s]
+reseed@1200 f=0.2677 seed=1.306 bad=0.005 cost=0.701M feasible B2i3ai4-yt5-jr6-ce7e/S2-a3-q4nz5ek6eik
+[it 1250: 1249 evals, 1191 rejected early, current f 0.2677, best f 0.3067; time 40s: sim 40s, objects 0s]
+[it 1300: 1299 evals, 1239 rejected early, current f 0.2677, best f 0.3067; time 42s: sim 42s, objects 0s]
+it 1304 [-B6i ] f=0.2716 seed=1.311 bad=0.010 cost=0.762M feasible B2i3ai4-yt5-jr6akn7e/S2-a3-q4nz5ek6eik
+# new shape c/2 orthogonal ship (p4), 14 cells, 1 in 1000 soups (climb it 1304)
+# first seen in soup seed 14952894235937220119
+x = 8, y = 4, rule = B2i3ai4-yt5-jr6akn7e/S2-a3-q4nz5ek6eik
+2bob3o$o4b3o$o2bo2bo$3o!
+[it 1350: 1349 evals, 1285 rejected early, current f 0.2716, best f 0.3067; time 44s: sim 44s, objects 0s]
+[it 1400: 1399 evals, 1335 rejected early, current f 0.2716, best f 0.3067; time 45s: sim 44s, objects 0s]
+reseed@1400 f=0.2761 seed=1.317 bad=0.010 cost=0.730M feasible B2i3ai4-yt5-jr6akn7e/S2-a3-q4nz5ek6eik
+[it 1450: 1449 evals, 1383 rejected early, current f 0.2761, best f 0.3067; time 46s: sim 46s, objects 0s]
+[it 1500: 1499 evals, 1433 rejected early, current f 0.2761, best f 0.3067; time 47s: sim 47s, objects 0s]
+best f=0.3067 seed=1.358 bad=0.014 cost=0.918M feasible B2i3ai4-yt5-jr6akn7e/S2-a3-q4nz5ek6eik
