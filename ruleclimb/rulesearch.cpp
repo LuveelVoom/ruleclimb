@@ -286,7 +286,7 @@ struct Cfg {
     map<string,double> reward;
     string soupSym="C1"; int gunShips=10; bool growth=true;
     double varyMin=0.002; int varyProbe=1; int varyStrict=0; double varyDecay=1.0, varyCommonShip=1, varyCommonRate=0.1, varyConfined=0.2;
-    int probe=0, probeGrid=512, probeShips=4, probeStills=16, probeGens=600, wickK=6, wickCells=8, wickMax=400, fossilCells=12, fossilMax=12; double fossilRate=0.002; int repSeeds=1000, repSoups=200, repMax=64, repGens=192, varyRep=0, collMax=2000; double varyColl=0, varyLife=0, varyAsh=0; vector<string> repAdd; double collW=0; int collLanes=0, collShips=2; int varyRecur=2, varyCollClean=3, varyCatVel=1, varyFuseC=0, activeOsc=1; double varyCatCap=15, varyBad=2, probeMin=0.005; int varySoupPres=1; // explore: novelty-credit multipliers by kind (ship, oblique, diagonal, orthogonal, osc)
+    int probe=0, probeGrid=512, probeShips=4, probeStills=16, probeGens=600, wickK=6, wickCells=8, wickMax=400, fossilCells=12, fossilMax=12; double fossilRate=0.002; int repSeeds=1000, repSoups=200, repMax=64, repGens=192, varyRep=0, collMax=2000; double varyColl=0, varyLife=0, varyAsh=0; vector<string> repAdd; double collW=0; int collLanes=0, collShips=2; int varyRecur=2, varyCollClean=3, varyCatVel=1, varyFuseC=0, activeOsc=1; double varyCatCap=15, varyBad=2, probeMin=0.005, varyWick=0.2, varySignal=8; int varySoupPres=1; // explore: novelty-credit multipliers by kind (ship, oblique, diagonal, orthogonal, osc)
 } C;
 static vector<int> forcedV; // per class: -1 free, 0/1 forced
 
@@ -343,7 +343,7 @@ static void loadCfg(const string&fn,const vector<string>&overrides){
         else if(k=="probe_gens") is>>C.probeGens; else if(k=="wick_period") is>>C.wickK; else if(k=="wick_cells") is>>C.wickCells; else if(k=="wick_max") is>>C.wickMax;
         else if(k=="fossil_cells") is>>C.fossilCells; else if(k=="fossil_rate") is>>C.fossilRate; else if(k=="fossil_max") is>>C.fossilMax;
         else if(k=="growth"){ int v; is>>v; C.growth=v; }
-        else if(k=="probe_min") is>>C.probeMin; else if(k=="vary_soup_pres") is>>C.varySoupPres;
+        else if(k=="vary_wick") is>>C.varyWick; else if(k=="vary_signal") is>>C.varySignal; else if(k=="probe_min") is>>C.probeMin; else if(k=="vary_soup_pres") is>>C.varySoupPres;
         else if(k=="vary_cat_cap") is>>C.varyCatCap; else if(k=="vary_bad") is>>C.varyBad; else if(k=="vary_fuse_c") is>>C.varyFuseC; else if(k=="active_osc") is>>C.activeOsc;
         else if(k=="vary_recur") is>>C.varyRecur; else if(k=="vary_coll_clean") is>>C.varyCollClean; else if(k=="vary_cat_velocity") is>>C.varyCatVel;
         else if(k=="coll_weight") is>>C.collW; else if(k=="coll_ships") is>>C.collShips;
@@ -1458,7 +1458,9 @@ static Variety varietyOf(const Eval&E,bool probe,const string&ctx,bool log){
         if(C.varyCatCap>0) V.cat=min(V.cat,C.varyCatCap); // vary_cat_cap
         auto sig=probeWicks(E,nullptr); set<string> sg,fu,ca; for(auto&h:sig){ string d=descOf(h.id); if(d[1]=='f'&&!C.varyFuseC&&d.find("_c/1_")!=string::npos) continue; // vary_fuse_c 0: light-speed fuses (a wick burning at c) are everywhere
             (d[1]=='s'?sg:d[1]=='1'?ca:fu).insert(d); }
-        V.sig=4*sg.size()+min<size_t>(3,fu.size()); V.ca= ca.empty()? 0 : 4+min<size_t>(2,ca.size()-1); // one behaviour: a 1D CA wick usually shows several speeds
+        // vary_signal: a signal leaves its wick intact behind it, so it is reusable (a wire) and worth a lot;
+        // vary_wick: fuses and 1D CA destroy or change the wick (one-use) and count little
+        V.sig=C.varySignal*sg.size()+C.varyWick*min<size_t>(3,fu.size()); V.ca= ca.empty()? 0 : C.varyWick*(4+min<size_t>(2,ca.size()-1)); // a 1D CA wick usually shows several speeds
         vector<ProbeHit> rp; if(C.varyRep) rp=probeReplicators(E); if(!rp.empty()){ set<long> kinds; for(auto&h:rp) kinds.insert(h.sig); // phases of one replicator share R and copy count
             V.rep=2+5*rp[0].score+min<size_t>(1,kinds.size()-1); } // best one counts by controllability
         if(log){ recordProbe(E,cat,"catalyst",ctx,false); recordProbe(E,sig,"wick",ctx,false); recordProbe(E,rp,"replicator",ctx,false); } }
