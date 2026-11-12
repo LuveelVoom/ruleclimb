@@ -1,0 +1,186 @@
+census f=0.0000 bad=0.000 cost=0.091M feasible B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+# NEW BEHAVIOUR c/2 orthogonal ship (p4), 7 cells, 1009 in 1000 soups (census)
+# first seen in soup seed 16708038712250072612
+x = 3, y = 4, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+bo$3o$b2o$2bo!
+# NEW BEHAVIOUR p5 oscillator, 4 cells, 504 in 1000 soups (census)
+# first seen in soup seed 1608724266275917527
+x = 3, y = 3, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+bo$obo$bo!
+# NEW BEHAVIOUR c/4 diagonal ship (p4), 5 cells, 504 in 1000 soups (census)
+# first seen in soup seed 16242836318811581865
+x = 3, y = 3, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+2o$b2o$2bo!
+# NEW BEHAVIOUR p3 oscillator, 8 cells, 257 in 1000 soups (census)
+# first seen in soup seed 16708038712250072612
+x = 3, y = 4, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+3o$bo$bo$3o!
+# NEW BEHAVIOUR c/5 orthogonal ship (p5), 6 cells, 93 in 1000 soups (census)
+# first seen in soup seed 3990392759626940238
+x = 3, y = 5, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+bo$obo$bo$bo$bo!
+# NEW BEHAVIOUR p38 oscillator, 10 cells, 12 in 1000 soups (census)
+# first seen in soup seed 10962828582031759897
+x = 3, y = 6, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+bo2$3o$3o$obo$bo!
+# NEW BEHAVIOUR p9 oscillator, 17 cells, 9 in 1000 soups (census)
+# first seen in soup seed 6580291800882487809
+x = 7, y = 7, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+3bo$2bobo$b2ob2o$o2bo2bo$b2ob2o$2bobo$3bo!
+# NEW BEHAVIOUR p4 oscillator, 25 cells, 2 in 1000 soups (census)
+# first seen in soup seed 2434195841356590783
+x = 9, y = 9, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+4bo$3bobo$2bo3bo$bob3obo$o2b3o2bo$bob3obo$2bo3bo$3bobo$4bo!
+# NEW BEHAVIOUR c/2 orthogonal ship (p2), 8 cells, 2 in 1000 soups (census)
+# first seen in soup seed 11988050360658190561
+x = 3, y = 5, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+bo$obo$2bo$b2o$2o!
+# NEW BEHAVIOUR p90 oscillator, 44 cells, 1 in 1000 soups (census)
+# first seen in soup seed 17105008375456410401
+x = 36, y = 25, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+22bo$21bobo$20b2ob2o$19bo2bo2bo$20b2ob2o$21bobo$2o20bo8b2o$2o29b2o4$
+25bo$14bo10bo$13bobo9bo8bo$14bo18bobo$34bo6$22b3o$23bo$23bo$22b3o!
+probe library: 3 ships, 2 still lifes
+  ship    1009  c/2 orthogonal ship (p4) (7 cells)
+  ship     504  c/4 diagonal ship (p4) (5 cells)
+  ship      93  c/5 orthogonal ship (p5) (8 cells)
+  still    157  still life (4 cells)
+  still    118  still life (6 cells)
+# NEW catalyst: pass-through: c/4 diagonal ship (p4) (5 cells) + still life (4 cells) -> still life restored + c/4 diagonal ship (p4) (5 cells), 2 setups (probe)
+x = 3, y = 9, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+2o$b2o$2bo5$b2o$b2o!
+# catalyst: pass-through: c/4 diagonal ship (p4) (5 cells) + still life (6 cells) -> still life restored + c/4 diagonal ship (p4) (5 cells), 4 setups (probe)
+x = 3, y = 10, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+2o$b2o$2bo5$b2o$obo$2o!
+# NEW catalyst: eater: c/4 diagonal ship (p4) (5 cells) + still life (4 cells) -> still life restored, 5 setups (probe)
+x = 3, y = 9, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+2o$b2o$2bo5$2o$2o!
+# catalyst: eater: c/4 diagonal ship (p4) (5 cells) + still life (6 cells) -> still life restored, 11 setups (probe)
+x = 4, y = 10, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+b2o$2b2o$3bo5$b2o$obo$2o!
+# NEW catalyst: eater: c/2 orthogonal ship (p4) (7 cells) + still life (4 cells) -> still life restored, 6 setups (probe)
+x = 8, y = 13, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+bo$3bo$o2bo$b3o8$6b2o$6b2o!
+# catalyst: eater: c/2 orthogonal ship (p4) (7 cells) + still life (6 cells) -> still life restored, 10 setups (probe)
+x = 9, y = 13, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+bo$3bo$o2bo$b3o7$7b2o$6bobo$6b2o!
+# NEW catalyst: eater: c/5 orthogonal ship (p5) (8 cells) + still life (4 cells) -> still life restored, 4 setups (probe)
+x = 6, y = 11, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+4b2o$4b2o6$bo$3o$bo$3o!
+# catalyst: eater: c/5 orthogonal ship (p5) (8 cells) + still life (6 cells) -> still life restored, 8 setups (probe)
+x = 7, y = 12, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+5b2o$4bobo$4b2o6$bo$3o$bo$3o!
+# NEW wick: fuse at 2c/3 along a orthogonal wick (both ways), 5 setups (probe)
+x = 246, y = 2, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$2obo2b2obo2b2obo2b2obo2b2obo2b
+2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo
+2b2obo2b2obo2b2obo3bobo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2ob
+o2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b
+2obo!
+# NEW wick: fuse at 4c/7 along a orthogonal wick (both ways), 3 setups (probe)
+x = 205, y = 2, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obobo$2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2ob
+ob2obob2obob2obob2obob2obobo2bob2obob2obob2obob2obob2obob2obob2obob2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obo!
+# NEW wick: fuse at 5c/8 along a orthogonal wick (both ways), 2 setups (probe)
+x = 246, y = 2, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo2b2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$2obo2b2obo2b2obo2b2obo2b2obo2b
+2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo
+2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2o
+bo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b
+2obo!
+# wick: fuse at 5c/8 along a orthogonal wick (both ways), 5 setups (probe)
+x = 205, y = 2, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+2obob2obob2obob2obob2obob2obo2bobob2obob2obob2obob2obob2obob2obob2obob
+2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obobo$2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obo!
+# NEW wick: fuse at c/1 along a orthogonal wick (both ways), 18 setups (probe)
+x = 205, y = 3, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+99bo$bob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2o
+bob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2o
+bob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2o
+$obo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo
+2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo
+2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 8 setups (probe)
+x = 123, y = 2, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo2b2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$o2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 12 setups (probe)
+x = 246, y = 3, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+122bo$2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob
+2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2b
+ob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o
+2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o$2obo2b2obo2b2obo2b2obo2b2ob
+o2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b
+2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo
+2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2o
+bo2b2obo!
+# wick: fuse at c/1 along a orthogonal wick (one way), 2 setups (probe)
+x = 246, y = 2, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo2b2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$2obo2b2obo2b2obo2b2obo2b2obo2b
+2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo
+2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2o
+bo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b
+2obo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 6 setups (probe)
+x = 164, y = 2, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b
+2o2b2o2bo3b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o
+2b2o2b2o2b2o2b2o2b2o2b2o$2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b
+2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o
+2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 8 setups (probe)
+x = 82, y = 3, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+39bo$bobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobo$obobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobobobobobobobo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 6 setups (probe)
+x = 205, y = 3, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+100bo$obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+o$2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 1 setups (probe)
+x = 205, y = 3, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3bo$ob2obob2obob2obob2obob2obob2obob2obob2obob2o
+bob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obobo2bob2obob2o
+bob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2o
+bob2obob2obob2obob2o$2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o!
+# NEW wick: fuse at c/2 along a orthogonal wick (both ways), 3 setups (probe)
+x = 123, y = 2, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o2bob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# NEW fossil: p90 oscillator (63 cells) in the ash, first in soup seed 17105008375456410401, 1 in 1000 soups (probe)
+x = 36, y = 26, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+22bo$20b5o$20b5o$19b3ob3o$20b5o$20b5o$2o20bo8b2o$2o29b2o4$25bo$13b3o9b
+o$13bobo9bo7b3o$13b3o17bobo$33b3o5$23bo2$22b3o$22b3o2$23bo!
+# fossil: p4 oscillator (29 cells) in the ash, first in soup seed 2434195841356590783, 2 in 1000 soups (probe)
+x = 7, y = 7, rule = B2in3aiy4-nqrz5-nj7/S2-an3-e4knqytz5ei6cek7e8
+3bo$b5o$b5o$7o$b5o$b5o$3bo!
+probe: 8 catalytic reactions, 9 wicks tested -> 13 signals/fuses, 2 fossils, 0 replicators; 2.5s

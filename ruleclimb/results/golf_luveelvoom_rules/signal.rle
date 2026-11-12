@@ -1,0 +1,7 @@
+#C Reusable c diagonal signal (one way, down-right) along a chain of blocks; the block at (10,10) misses one cell.
+x = 60, y = 60, rule = B2i34ceknjy5kr/S2-i34ejqz7e
+2o$2o$2b2o$2b2o$4b2o$4b2o$6b2o$6b2o$8b2o$8b2o$10b2o$10bo$12b2o$12b2o$
+14b2o$14b2o$16b2o$16b2o$18b2o$18b2o$20b2o$20b2o$22b2o$22b2o$24b2o$24b
+2o$26b2o$26b2o$28b2o$28b2o$30b2o$30b2o$32b2o$32b2o$34b2o$34b2o$36b2o$
+36b2o$38b2o$38b2o$40b2o$40b2o$42b2o$42b2o$44b2o$44b2o$46b2o$46b2o$48b
+2o$48b2o$50b2o$50b2o$52b2o$52b2o$54b2o$54b2o$56b2o$56b2o$58b2o$58b2o!

@@ -1,0 +1,172 @@
+census f=0.0000 bad=0.000 cost=0.122M feasible B34ceknjy5k/S2-i34ejqz7e
+# NEW BEHAVIOUR c/5 orthogonal ship (p5), 4 cells, 921 in 1000 soups (census)
+# first seen in soup seed 8670195579664215622
+x = 2, y = 3, rule = B34ceknjy5k/S2-i34ejqz7e
+o$2o$o!
+# NEW BEHAVIOUR c/4 diagonal ship (p4), 5 cells, 229 in 1000 soups (census)
+# first seen in soup seed 16569280729344520590
+x = 3, y = 3, rule = B34ceknjy5k/S2-i34ejqz7e
+b2o$2o$2bo!
+# NEW BEHAVIOUR c/6 diagonal ship (p6), 6 cells, 71 in 1000 soups (census)
+# first seen in soup seed 18205332915853061377
+x = 3, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+bo$3o$2bo$2bo!
+# NEW BEHAVIOUR 2c/5 orthogonal ship (p10), 8 cells, 25 in 1000 soups (census)
+# first seen in soup seed 7553162130029949669
+x = 4, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+obo$o$o2bo$b3o!
+# NEW BEHAVIOUR p4 oscillator, 8 cells, 12 in 1000 soups (census)
+# first seen in soup seed 1599374818599409603
+x = 3, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$obo$obo$2o!
+# NEW BEHAVIOUR p92 oscillator, 9 cells, 3 in 1000 soups (census)
+# first seen in soup seed 10184443223589161890
+x = 6, y = 5, rule = B34ceknjy5k/S2-i34ejqz7e
+3b2o$bo3bo$4bo$ob2o$bo!
+# NEW BEHAVIOUR p52 oscillator, 13 cells, 2 in 1000 soups (census)
+# first seen in soup seed 13389190298078414574
+x = 7, y = 5, rule = B34ceknjy5k/S2-i34ejqz7e
+3ob3o$o5bo$o5bo$bo3bo$3bo!
+probe library: 4 ships, 7 still lifes
+  ship     921  c/5 orthogonal ship (p5) (7 cells)
+  ship     229  c/4 diagonal ship (p4) (5 cells)
+  ship      71  c/6 diagonal ship (p6) (6 cells)
+  ship      25  2c/5 orthogonal ship (p10) (8 cells)
+  still   1325  still life (4 cells)
+  still    492  still life (6 cells)
+  still    192  still life (8 cells)
+  still     91  still life (5 cells)
+  still     86  still life (6 cells)
+  still     23  still life (8 cells)
+  still     15  still life (5 cells)
+# NEW catalyst: catalysed reaction: 2c/5 orthogonal ship (p10) (8 cells) + still life (4 cells) -> still life restored + still life (6 cells), 4 setups (probe)
+x = 17, y = 8, rule = B34ceknjy5k/S2-i34ejqz7e
+3o$3bo$o2bo$2b2o3$15b2o$15b2o!
+# NEW catalyst: eater: 2c/5 orthogonal ship (p10) (8 cells) + still life (4 cells) -> still life restored, 4 setups (probe)
+x = 17, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+3o$3bo$o2bo11b2o$2b2o11b2o!
+# catalyst: eater: 2c/5 orthogonal ship (p10) (8 cells) + still life (6 cells) -> still life restored, 2 setups (probe)
+x = 18, y = 6, rule = B34ceknjy5k/S2-i34ejqz7e
+16b2o$15bobo$3o12b2o$3bo$o2bo$2b2o!
+# NEW catalyst: eater: c/4 diagonal ship (p4) (5 cells) + still life (6 cells) -> still life restored, 2 setups (probe)
+x = 9, y = 11, rule = B34ceknjy5k/S2-i34ejqz7e
+b2o$obo$2o6$6b2o$6bobo$6bo!
+# NEW catalyst: eater: c/6 diagonal ship (p6) (6 cells) + still life (6 cells) -> still life restored, 2 setups (probe)
+x = 11, y = 12, rule = B34ceknjy5k/S2-i34ejqz7e
+o$o$3o$bo6$8b2o$7bo2bo$8b2o!
+# NEW wick: fuse at 3c/4 along a orthogonal wick (both ways), 3 setups (probe)
+x = 123, y = 3, rule = B34ceknjy5k/S2-i34ejqz7e
+60bo$ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# NEW wick: fuse at 4c/5 along a orthogonal wick (one way), 5 setups (probe)
+x = 205, y = 3, rule = B34ceknjy5k/S2-i34ejqz7e
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o2b3o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o!
+# NEW wick: fuse at c/1 along a diagonal wick (both ways), 5 setups (probe)
+x = 41, y = 41, rule = B34ceknjy5k/S2-i34ejqz7e
+o$bo$2bo$3bo$4bo$5bo$6bo$7bo$8bo$9bo$10bo$11bo$12bo$13bo$14bo$15bo$16b
+o$17bo$18bo2$20bo$21bo$22bo$23bo$24bo$25bo$26bo$27bo$28bo$29bo$30bo$
+31bo$32bo$33bo$34bo$35bo$36bo$37bo$38bo$39bo$40bo!
+# wick: fuse at c/1 along a diagonal wick (both ways), 1 setups (probe)
+x = 123, y = 123, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$2bo$2bo$3b2o$5bo$5bo$6b2o$8bo$8bo$9b2o$11bo$11bo$12b2o$14bo$14bo$
+15b2o$17bo$17bo$18b2o$20bo$20bo$21b2o$23bo$23bo$24b2o$26bo$26bo$27b2o$
+29bo$29bo$30b2o$32bo$32bo$33b2o$35bo$35bo$36b2o$38bo$38bo$39b2o$41bo$
+41bo$42b2o$44bo$44bo$45b2o$47bo$47bo$48b2o$50bo$50bo$51b2o$53bo$53bo$
+54b2o$56bo$56bo$57b2o$59bo$59bo$60b2o$62bo$60bobo$63b2o$65bo$65bo$66b
+2o$68bo$68bo$69b2o$71bo$71bo$72b2o$74bo$74bo$75b2o$77bo$77bo$78b2o$80b
+o$80bo$81b2o$83bo$83bo$84b2o$86bo$86bo$87b2o$89bo$89bo$90b2o$92bo$92bo
+$93b2o$95bo$95bo$96b2o$98bo$98bo$99b2o$101bo$101bo$102b2o$104bo$104bo$
+105b2o$107bo$107bo$108b2o$110bo$110bo$111b2o$113bo$113bo$114b2o$116bo$
+116bo$117b2o$119bo$119bo$120b2o$122bo$122bo!
+# wick: fuse at c/1 along a diagonal wick (both ways), 9 setups (probe)
+x = 164, y = 164, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$bo$b3o$3bo$4b2o$5bo$5b3o$7bo$8b2o$9bo$9b3o$11bo$12b2o$13bo$13b3o$
+15bo$16b2o$17bo$17b3o$19bo$20b2o$21bo$21b3o$23bo$24b2o$25bo$25b3o$27bo
+$28b2o$29bo$29b3o$31bo$32b2o$33bo$33b3o$35bo$36b2o$37bo$37b3o$39bo$40b
+2o$41bo$41b3o$43bo$44b2o$45bo$45b3o$47bo$48b2o$49bo$49b3o$51bo$52b2o$
+53bo$53b3o$55bo$56b2o$57bo$57b3o$59bo$60b2o$61bo$61b3o$63bo$64b2o$65bo
+$65b3o$67bo$68b2o$69bo$69b3o$71bo$72b2o$73bo$73b3o$75bo$76b2o$77bo$77b
+3o2$80b2o$81bo$81b3o$83bo$84b2o$85bo$85b3o$87bo$88b2o$89bo$89b3o$91bo$
+92b2o$93bo$93b3o$95bo$96b2o$97bo$97b3o$99bo$100b2o$101bo$101b3o$103bo$
+104b2o$105bo$105b3o$107bo$108b2o$109bo$109b3o$111bo$112b2o$113bo$113b
+3o$115bo$116b2o$117bo$117b3o$119bo$120b2o$121bo$121b3o$123bo$124b2o$
+125bo$125b3o$127bo$128b2o$129bo$129b3o$131bo$132b2o$133bo$133b3o$135bo
+$136b2o$137bo$137b3o$139bo$140b2o$141bo$141b3o$143bo$144b2o$145bo$145b
+3o$147bo$148b2o$149bo$149b3o$151bo$152b2o$153bo$153b3o$155bo$156b2o$
+157bo$157b3o$159bo$160b2o$161bo$161b3o$163bo!
+# wick: fuse at c/1 along a diagonal wick (both ways), 10 setups (probe)
+x = 164, y = 164, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$obo$bobo$2b2o$4b2o$4bobo$5bobo$6b2o$8b2o$8bobo$9bobo$10b2o$12b2o$
+12bobo$13bobo$14b2o$16b2o$16bobo$17bobo$18b2o$20b2o$20bobo$21bobo$22b
+2o$24b2o$24bobo$25bobo$26b2o$28b2o$28bobo$29bobo$30b2o$32b2o$32bobo$
+33bobo$34b2o$36b2o$36bobo$37bobo$38b2o$40b2o$40bobo$41bobo$42b2o$44b2o
+$44bobo$45bobo$46b2o$48b2o$48bobo$49bobo$50b2o$52b2o$52bobo$53bobo$54b
+2o$56b2o$56bobo$57bobo$58b2o$60b2o$60bobo$61bobo$62b2o$64b2o$64bobo$
+65bobo$66b2o$68b2o$68bobo$69bobo$70b2o$72b2o$72bobo$73bobo$74b2o$76b2o
+$76bobo$77bobo$78b2obo$80b2o$80bobo$81bobo$82b2o$84b2o$84bobo$85bobo$
+86b2o$88b2o$88bobo$89bobo$90b2o$92b2o$92bobo$93bobo$94b2o$96b2o$96bobo
+$97bobo$98b2o$100b2o$100bobo$101bobo$102b2o$104b2o$104bobo$105bobo$
+106b2o$108b2o$108bobo$109bobo$110b2o$112b2o$112bobo$113bobo$114b2o$
+116b2o$116bobo$117bobo$118b2o$120b2o$120bobo$121bobo$122b2o$124b2o$
+124bobo$125bobo$126b2o$128b2o$128bobo$129bobo$130b2o$132b2o$132bobo$
+133bobo$134b2o$136b2o$136bobo$137bobo$138b2o$140b2o$140bobo$141bobo$
+142b2o$144b2o$144bobo$145bobo$146b2o$148b2o$148bobo$149bobo$150b2o$
+152b2o$152bobo$153bobo$154b2o$156b2o$156bobo$157bobo$158b2o$160b2o$
+160bobo$161bobo$162b2o!
+# wick: fuse at c/1 along a diagonal wick (both ways), 4 setups (probe)
+x = 123, y = 123, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$obo$b2o$3b2o$3bobo$4b2o$6b2o$6bobo$7b2o$9b2o$9bobo$10b2o$12b2o$12bo
+bo$13b2o$15b2o$15bobo$16b2o$18b2o$18bobo$19b2o$21b2o$21bobo$22b2o$24b
+2o$24bobo$25b2o$27b2o$27bobo$28b2o$30b2o$30bobo$31b2o$33b2o$33bobo$34b
+2o$36b2o$36bobo$37b2o$39b2o$39bobo$40b2o$42b2o$42bobo$43b2o$45b2o$45bo
+bo$46b2o$48b2o$48bobo$49b2o$51b2o$51bobo$52b2o$54b2o$54bobo$55b2o$57b
+2o$57bobo$58b2o2bo$60b2o$60bobo$61b2o$63b2o$63bobo$64b2o$66b2o$66bobo$
+67b2o$69b2o$69bobo$70b2o$72b2o$72bobo$73b2o$75b2o$75bobo$76b2o$78b2o$
+78bobo$79b2o$81b2o$81bobo$82b2o$84b2o$84bobo$85b2o$87b2o$87bobo$88b2o$
+90b2o$90bobo$91b2o$93b2o$93bobo$94b2o$96b2o$96bobo$97b2o$99b2o$99bobo$
+100b2o$102b2o$102bobo$103b2o$105b2o$105bobo$106b2o$108b2o$108bobo$109b
+2o$111b2o$111bobo$112b2o$114b2o$114bobo$115b2o$117b2o$117bobo$118b2o$
+120b2o$120bobo$121b2o!
+# wick: fuse at c/1 along a diagonal wick (both ways), 16 setups (probe)
+x = 82, y = 82, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$2o$2b2o$2b2o$4b2o$4b2o$6b2o$6b2o$8b2o$8b2o$10b2o$10b2o$12b2o$12b2o$
+14b2o$14b2o$16b2o$16b2o$18b2o$18b2o$20b2o$20b2o$22b2o$22b2o$24b2o$24b
+2o$26b2o$26b2o$28b2o$28b2o$30b2o$30b2o$32b2o$32b2o$34b2o$34b2o$36b2o$
+36b2o$38b2o$38bo$40b2o$40b2o$42b2o$42b2o$44b2o$44b2o$46b2o$46b2o$48b2o
+$48b2o$50b2o$50b2o$52b2o$52b2o$54b2o$54b2o$56b2o$56b2o$58b2o$58b2o$60b
+2o$60b2o$62b2o$62b2o$64b2o$64b2o$66b2o$66b2o$68b2o$68b2o$70b2o$70b2o$
+72b2o$72b2o$74b2o$74b2o$76b2o$76b2o$78b2o$78b2o$80b2o$80b2o!
+# NEW wick: fuse at c/1 along a orthogonal wick (both ways), 4 setups (probe)
+x = 123, y = 2, rule = B34ceknjy5k/S2-i34ejqz7e
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob5ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 12 setups (probe)
+x = 123, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+59bo$bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo$123o$o2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo!
+# NEW wick: fuse at c/2 along a orthogonal wick (both ways), 4 setups (probe)
+x = 123, y = 2, rule = B34ceknjy5k/S2-i34ejqz7e
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo2b2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# NEW fossil: p52 oscillator (28 cells) in the ash, first in soup seed 4420845730852583532, 2 in 1000 soups (probe)
+x = 17, y = 7, rule = B34ceknjy5k/S2-i34ejqz7e
+4bobo3bobo2$4bo2bobo2bo$bo5bobo5bo$obo11bobo$obo3b2ob2o3bobo$6b2ob2o!
+# NEW fossil: still life (14 cells) in the ash, first in soup seed 18167594939573356968, 1 in 1000 soups (probe)
+x = 5, y = 6, rule = B34ceknjy5k/S2-i34ejqz7e
+b2o$bobo$2obo$bob2o$bobo$2b2o!
+probe: 5 catalytic reactions, 10 wicks tested -> 11 signals/fuses, 2 fossils, 0 replicators; 2.7s

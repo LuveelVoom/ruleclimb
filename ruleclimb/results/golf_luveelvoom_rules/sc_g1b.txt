@@ -1,0 +1,1 @@
+start variety 63.41 [ships 25.1 (5), oscillators 12.0 (5), shapes 0.2, still lifes 2.5, soup 0.0, catalysts 2.0, signals 0.2, 1D CA 0.0, replicators 0.0] {collisions 7.1 (138 outcomes), lifespan 2.6 (median 335 gens), ash 12.4 (73 species)} (bad soups: x0.99)

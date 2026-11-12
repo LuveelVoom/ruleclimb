@@ -1,0 +1,3 @@
+# vary: most varied rule, variety 45.92 [ships 15.0 (3), oscillators 12.7 (4), shapes 0.4, still lifes 0.0, soup 2.0, catalysts 0.0, signals 0.0, 1D CA 0.0, replicators 0.0] {collisions 3.2 (8 outcomes), lifespan 0.8 (median 61 gens), ash 12.2 (68 species)} (bad soups: x0.99)
+# f=0.0000 bad=0.004 cost=0.053M feasible B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8

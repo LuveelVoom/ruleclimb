@@ -1,0 +1,1021 @@
+# NEW catalyst: catalysed reaction: 2c/5 orthogonal ship (p10) (8 cells) + still life (4 cells) -> still life restored + still life (6 cells), 4 setups (start)
+x = 8, y = 17, rule = B34ceknjy5k/S2-i34ejqz7e
+obo$o$o2bo$b3o12$6b2o$6b2o!
+# NEW catalyst: eater: 2c/5 orthogonal ship (p10) (8 cells) + still life (4 cells) -> still life restored, 4 setups (start)
+x = 4, y = 17, rule = B34ceknjy5k/S2-i34ejqz7e
+obo$o$o2bo$b3o12$2b2o$2b2o!
+# catalyst: eater: 2c/5 orthogonal ship (p10) (8 cells) + still life (6 cells) -> still life restored, 2 setups (start)
+x = 6, y = 18, rule = B34ceknjy5k/S2-i34ejqz7e
+2bobo$2bo$2bo2bo$3b3o12$b2o$obo$2o!
+# NEW catalyst: eater: c/4 diagonal ship (p4) (5 cells) + still life (6 cells) -> still life restored, 2 setups (start)
+x = 11, y = 9, rule = B34ceknjy5k/S2-i34ejqz7e
+bo$2bo$3o4$9b2o$8bobo$8b2o!
+# NEW catalyst: eater: c/6 diagonal ship (p6) (6 cells) + still life (6 cells) -> still life restored, 2 setups (start)
+x = 11, y = 13, rule = B34ceknjy5k/S2-i34ejqz7e
+bo$obo$obo$bo6$9bo$8b3o$10bo$10bo!
+# NEW wick: fuse at 3c/4 along a orthogonal wick (both ways), 3 setups (start)
+x = 123, y = 3, rule = B34ceknjy5k/S2-i34ejqz7e
+60bo$ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# NEW wick: fuse at 4c/5 along a orthogonal wick (one way), 5 setups (start)
+x = 205, y = 3, rule = B34ceknjy5k/S2-i34ejqz7e
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o2b3o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o!
+# NEW wick: fuse at c/1 along a diagonal wick (both ways), 5 setups (start)
+x = 41, y = 41, rule = B34ceknjy5k/S2-i34ejqz7e
+o$bo$2bo$3bo$4bo$5bo$6bo$7bo$8bo$9bo$10bo$11bo$12bo$13bo$14bo$15bo$16b
+o$17bo$18bo2$20bo$21bo$22bo$23bo$24bo$25bo$26bo$27bo$28bo$29bo$30bo$
+31bo$32bo$33bo$34bo$35bo$36bo$37bo$38bo$39bo$40bo!
+# wick: fuse at c/1 along a diagonal wick (both ways), 1 setups (start)
+x = 123, y = 123, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$2bo$2bo$3b2o$5bo$5bo$6b2o$8bo$8bo$9b2o$11bo$11bo$12b2o$14bo$14bo$
+15b2o$17bo$17bo$18b2o$20bo$20bo$21b2o$23bo$23bo$24b2o$26bo$26bo$27b2o$
+29bo$29bo$30b2o$32bo$32bo$33b2o$35bo$35bo$36b2o$38bo$38bo$39b2o$41bo$
+41bo$42b2o$44bo$44bo$45b2o$47bo$47bo$48b2o$50bo$50bo$51b2o$53bo$53bo$
+54b2o$56bo$56bo$57b2o$59bo$59bo$60b2o$62bo$60bobo$63b2o$65bo$65bo$66b
+2o$68bo$68bo$69b2o$71bo$71bo$72b2o$74bo$74bo$75b2o$77bo$77bo$78b2o$80b
+o$80bo$81b2o$83bo$83bo$84b2o$86bo$86bo$87b2o$89bo$89bo$90b2o$92bo$92bo
+$93b2o$95bo$95bo$96b2o$98bo$98bo$99b2o$101bo$101bo$102b2o$104bo$104bo$
+105b2o$107bo$107bo$108b2o$110bo$110bo$111b2o$113bo$113bo$114b2o$116bo$
+116bo$117b2o$119bo$119bo$120b2o$122bo$122bo!
+# wick: fuse at c/1 along a diagonal wick (both ways), 9 setups (start)
+x = 164, y = 164, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$bo$b3o$3bo$4b2o$5bo$5b3o$7bo$8b2o$9bo$9b3o$11bo$12b2o$13bo$13b3o$
+15bo$16b2o$17bo$17b3o$19bo$20b2o$21bo$21b3o$23bo$24b2o$25bo$25b3o$27bo
+$28b2o$29bo$29b3o$31bo$32b2o$33bo$33b3o$35bo$36b2o$37bo$37b3o$39bo$40b
+2o$41bo$41b3o$43bo$44b2o$45bo$45b3o$47bo$48b2o$49bo$49b3o$51bo$52b2o$
+53bo$53b3o$55bo$56b2o$57bo$57b3o$59bo$60b2o$61bo$61b3o$63bo$64b2o$65bo
+$65b3o$67bo$68b2o$69bo$69b3o$71bo$72b2o$73bo$73b3o$75bo$76b2o$77bo$77b
+3o2$80b2o$81bo$81b3o$83bo$84b2o$85bo$85b3o$87bo$88b2o$89bo$89b3o$91bo$
+92b2o$93bo$93b3o$95bo$96b2o$97bo$97b3o$99bo$100b2o$101bo$101b3o$103bo$
+104b2o$105bo$105b3o$107bo$108b2o$109bo$109b3o$111bo$112b2o$113bo$113b
+3o$115bo$116b2o$117bo$117b3o$119bo$120b2o$121bo$121b3o$123bo$124b2o$
+125bo$125b3o$127bo$128b2o$129bo$129b3o$131bo$132b2o$133bo$133b3o$135bo
+$136b2o$137bo$137b3o$139bo$140b2o$141bo$141b3o$143bo$144b2o$145bo$145b
+3o$147bo$148b2o$149bo$149b3o$151bo$152b2o$153bo$153b3o$155bo$156b2o$
+157bo$157b3o$159bo$160b2o$161bo$161b3o$163bo!
+# wick: fuse at c/1 along a diagonal wick (both ways), 10 setups (start)
+x = 164, y = 164, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$obo$bobo$2b2o$4b2o$4bobo$5bobo$6b2o$8b2o$8bobo$9bobo$10b2o$12b2o$
+12bobo$13bobo$14b2o$16b2o$16bobo$17bobo$18b2o$20b2o$20bobo$21bobo$22b
+2o$24b2o$24bobo$25bobo$26b2o$28b2o$28bobo$29bobo$30b2o$32b2o$32bobo$
+33bobo$34b2o$36b2o$36bobo$37bobo$38b2o$40b2o$40bobo$41bobo$42b2o$44b2o
+$44bobo$45bobo$46b2o$48b2o$48bobo$49bobo$50b2o$52b2o$52bobo$53bobo$54b
+2o$56b2o$56bobo$57bobo$58b2o$60b2o$60bobo$61bobo$62b2o$64b2o$64bobo$
+65bobo$66b2o$68b2o$68bobo$69bobo$70b2o$72b2o$72bobo$73bobo$74b2o$76b2o
+$76bobo$77bobo$78b2obo$80b2o$80bobo$81bobo$82b2o$84b2o$84bobo$85bobo$
+86b2o$88b2o$88bobo$89bobo$90b2o$92b2o$92bobo$93bobo$94b2o$96b2o$96bobo
+$97bobo$98b2o$100b2o$100bobo$101bobo$102b2o$104b2o$104bobo$105bobo$
+106b2o$108b2o$108bobo$109bobo$110b2o$112b2o$112bobo$113bobo$114b2o$
+116b2o$116bobo$117bobo$118b2o$120b2o$120bobo$121bobo$122b2o$124b2o$
+124bobo$125bobo$126b2o$128b2o$128bobo$129bobo$130b2o$132b2o$132bobo$
+133bobo$134b2o$136b2o$136bobo$137bobo$138b2o$140b2o$140bobo$141bobo$
+142b2o$144b2o$144bobo$145bobo$146b2o$148b2o$148bobo$149bobo$150b2o$
+152b2o$152bobo$153bobo$154b2o$156b2o$156bobo$157bobo$158b2o$160b2o$
+160bobo$161bobo$162b2o!
+# wick: fuse at c/1 along a diagonal wick (both ways), 4 setups (start)
+x = 123, y = 123, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$obo$b2o$3b2o$3bobo$4b2o$6b2o$6bobo$7b2o$9b2o$9bobo$10b2o$12b2o$12bo
+bo$13b2o$15b2o$15bobo$16b2o$18b2o$18bobo$19b2o$21b2o$21bobo$22b2o$24b
+2o$24bobo$25b2o$27b2o$27bobo$28b2o$30b2o$30bobo$31b2o$33b2o$33bobo$34b
+2o$36b2o$36bobo$37b2o$39b2o$39bobo$40b2o$42b2o$42bobo$43b2o$45b2o$45bo
+bo$46b2o$48b2o$48bobo$49b2o$51b2o$51bobo$52b2o$54b2o$54bobo$55b2o$57b
+2o$57bobo$58b2o2bo$60b2o$60bobo$61b2o$63b2o$63bobo$64b2o$66b2o$66bobo$
+67b2o$69b2o$69bobo$70b2o$72b2o$72bobo$73b2o$75b2o$75bobo$76b2o$78b2o$
+78bobo$79b2o$81b2o$81bobo$82b2o$84b2o$84bobo$85b2o$87b2o$87bobo$88b2o$
+90b2o$90bobo$91b2o$93b2o$93bobo$94b2o$96b2o$96bobo$97b2o$99b2o$99bobo$
+100b2o$102b2o$102bobo$103b2o$105b2o$105bobo$106b2o$108b2o$108bobo$109b
+2o$111b2o$111bobo$112b2o$114b2o$114bobo$115b2o$117b2o$117bobo$118b2o$
+120b2o$120bobo$121b2o!
+# wick: fuse at c/1 along a diagonal wick (both ways), 16 setups (start)
+x = 82, y = 82, rule = B34ceknjy5k/S2-i34ejqz7e
+2o$2o$2b2o$2b2o$4b2o$4b2o$6b2o$6b2o$8b2o$8b2o$10b2o$10b2o$12b2o$12b2o$
+14b2o$14b2o$16b2o$16b2o$18b2o$18b2o$20b2o$20b2o$22b2o$22b2o$24b2o$24b
+2o$26b2o$26b2o$28b2o$28b2o$30b2o$30b2o$32b2o$32b2o$34b2o$34b2o$36b2o$
+36b2o$38b2o$38bo$40b2o$40b2o$42b2o$42b2o$44b2o$44b2o$46b2o$46b2o$48b2o
+$48b2o$50b2o$50b2o$52b2o$52b2o$54b2o$54b2o$56b2o$56b2o$58b2o$58b2o$60b
+2o$60b2o$62b2o$62b2o$64b2o$64b2o$66b2o$66b2o$68b2o$68b2o$70b2o$70b2o$
+72b2o$72b2o$74b2o$74b2o$76b2o$76b2o$78b2o$78b2o$80b2o$80b2o!
+# NEW wick: fuse at c/1 along a orthogonal wick (both ways), 4 setups (start)
+x = 123, y = 2, rule = B34ceknjy5k/S2-i34ejqz7e
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob5ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 12 setups (start)
+x = 123, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+59bo$bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo$123o$o2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo!
+# NEW wick: fuse at c/2 along a orthogonal wick (both ways), 4 setups (start)
+x = 123, y = 2, rule = B34ceknjy5k/S2-i34ejqz7e
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo2b2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# NEW BEHAVIOUR c/5 orthogonal ship (p5), 4 cells, 873 in 1000 soups (start)
+# first seen in soup seed 17509394045228792963
+x = 2, y = 3, rule = B34ceknjy5k/S2-i34ejqz7e
+o$2o$o!
+# NEW BEHAVIOUR c/4 diagonal ship (p4), 5 cells, 240 in 1000 soups (start)
+# first seen in soup seed 8379734903006934401
+x = 3, y = 3, rule = B34ceknjy5k/S2-i34ejqz7e
+b2o$2o$2bo!
+# NEW BEHAVIOUR c/6 diagonal ship (p6), 6 cells, 67 in 1000 soups (start)
+# first seen in soup seed 1639939989275119529
+x = 3, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+bo$3o$2bo$2bo!
+# NEW BEHAVIOUR p4 oscillator, 8 cells, 26 in 1000 soups (start)
+# first seen in soup seed 10933823926961970901
+x = 3, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+b2o$obo$obo$b2o!
+# NEW BEHAVIOUR 2c/5 orthogonal ship (p10), 8 cells, 24 in 1000 soups (start)
+# first seen in soup seed 10613338996860418236
+x = 4, y = 4, rule = B34ceknjy5k/S2-i34ejqz7e
+obo$o$o2bo$b3o!
+# NEW BEHAVIOUR p52 oscillator, 13 cells, 2 in 1000 soups (start)
+# first seen in soup seed 1037677873528909866
+x = 7, y = 5, rule = B34ceknjy5k/S2-i34ejqz7e
+3bo$bo3bo$o5bo$o5bo$3ob3o!
+# NEW BEHAVIOUR p6 oscillator, 8 cells, 2 in 1000 soups (start)
+# first seen in soup seed 17761891709946286369
+x = 6, y = 6, rule = B34ceknjy5k/S2-i34ejqz7e
+bo$obo$2bo$3b2o$5bo$4bo!
+start variety 53.49 [ships 20.7 (4), oscillators 8.1 (3), shapes 0.2, still lifes 1.8, soup 0.0, catalysts 1.5, signals 3.0, 1D CA 0.0, replicators 0.0] {collisions 6.6 (97 outcomes), lifespan 1.8 (median 158 gens), ash 9.7 (28 species)}
+       f=0.0000 bad=0.000 cost=0.118M feasible B34ceknjy5k/S2-i34ejqz7e
+# NEW wick: fuse at 5c/8 along a orthogonal wick (one way), 4 setups (vary it 1 [-S7e ])
+x = 205, y = 3, rule = B34ceknjy5k/S2-i34ejqz
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b3o2b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o!
+# NEW BEHAVIOUR p92 oscillator, 9 cells, 4 in 1000 soups (vary it 1 [-S7e ])
+# first seen in soup seed 3451122473882267178
+x = 6, y = 5, rule = B34ceknjy5k/S2-i34ejqz
+3b2o$bo3bo$4bo$ob2o$bo!
+# NEW wick: fuse at 2c/3 along a orthogonal wick (both ways), 2 setups (vary it 3 [+S5c ])
+x = 205, y = 3, rule = B34ceknjy5k/S2-i34ejqz5c7e
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b3o2b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o!
+# wick: fuse at c/1 along a orthogonal wick (one way), 8 setups (vary it 3 [+S5c ])
+x = 205, y = 4, rule = B34ceknjy5k/S2-i34ejqz5c7e
+99bo$3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o!
+# NEW BEHAVIOUR 3c/52 orthogonal ship (p52), 10 cells, 10 in 1000 soups (vary it 3 [+S5c ])
+# first seen in soup seed 7908159011731845751
+x = 4, y = 5, rule = B34ceknjy5k/S2-i34ejqz5c7e
+b2o$2o$o2bo$2o$b2o!
+# new shape c/4 diagonal ship (p4), 8 cells, 1 in 1000 soups (vary it 3 [+S5c ])
+# first seen in soup seed 12914639374578300264
+x = 3, y = 6, rule = B34ceknjy5k/S2-i34ejqz5c7e
+bo$b2o$obo2$o$2o!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~128 cells; never settles: aperiodic, or a period > 60), 15 in 1000 soups (vary it 3 [+S5c ])
+# soup seed 17055169390622428369 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B34ceknjy5k/S2-i34ejqz5c7e
+b2ob2o2bob3o$4b2o2b3obo2bo$o3bo2bo5b2o$b2obo2b3o3bo$bo3bob2ob4o$bobob
+2o2b4o2bo$obo2b2o2b2obo$bo5bobo2bo2bo$bo4bo4bo2bo$o2bob2obo2b2ob2o$4o
+2b4ob3obo$2b3ob6o2b2o$obo3bob4o2bo$4ob2ob2ob5o$b2o5b5o2bo$2o2bob2o3bo
+2bo!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~256 cells; never settles: aperiodic, or a period > 60), 11 in 1000 soups (vary it 3 [+S5c ])
+# soup seed 10320598738854154541 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B34ceknjy5k/S2-i34ejqz5c7e
+b3o3b2o3bobo$bo3b2o2b2o2b3o$o4b4ob2ob3o$2b3obob3ob4o$2obob2o2b2o3bo$bo
+bo2bo3b2o3bo$2o3b3o2b2ob3o$3ob7o3b2o$2o2b3o2bo4bo$2o8bo2bobo$2bo2b2o3b
+obo2bo$o2b2o3b4obo$4ob3ob3o$4b3o2bo3bobo$2ob2o3b8o$2bob3obob2obo!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~32 cells; never settles: aperiodic, or a period > 60), 1 in 1000 soups (vary it 3 [+S5c ])
+# soup seed 10575300747729086685 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B34ceknjy5k/S2-i34ejqz5c7e
+bobo2b2ob4o2bo$4obo4bo$ob4o2bob2o2bo$2o4b3o3bobo$o2bo2b2o3b3o$2ob5o2bo
+$bob2o2bobo3bo$b2o2bobob2o$2o2bo2b2ob2ob3o$4o4b4obo$ob4ob4o4bo$o6b2o2b
+ob3o$2b2ob5o2b2obo$ob4obo2bo4bo$3bo2bo3b3ob2o$2ob2obo2b3obo!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~64 cells; never settles: aperiodic, or a period > 60), 5 in 1000 soups (vary it 3 [+S5c ])
+# soup seed 9957682173528158168 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B34ceknjy5k/S2-i34ejqz5c7e
+4b7ob2o$9o2bob2o$bo2b2ob2obo2b3o$b2obo2bo3bo$o3bo2bo7bo$2b2o2bo4bobobo
+$bobo3bobob5o$2o3bob2ob2o2bo$ob4obobob5o$2obo2bo4bobo$2b4obob2ob2obo$
+2bo2bo3bo4b2o$3obo3bob2ob2o$2bobob2obob4o$o2b2ob4o2bobo$bobobob2ob2o!
+# NEW wick: fuse at 4c/5 along a diagonal wick (both ways), 1 setups (vary it 4 [+B5i +B6e ])
+x = 164, y = 164, rule = B34ceknjy5ik6e/S2-i34ejqz7e
+2o$bo$b3o$3bo$4b2o$5bo$5b3o$7bo$8b2o$9bo$9b3o$11bo$12b2o$13bo$13b3o$
+15bo$16b2o$17bo$17b3o$19bo$20b2o$21bo$21b3o$23bo$24b2o$25bo$25b3o$27bo
+$28b2o$29bo$29b3o$31bo$32b2o$33bo$33b3o$35bo$36b2o$37bo$37b3o$39bo$40b
+2o$41bo$41b3o$43bo$44b2o$45bo$45b3o$47bo$48b2o$49bo$49b3o$51bo$52b2o$
+53bo$53b3o$55bo$56b2o$57bo$57b3o$59bo$60b2o$61bo$61b3o$63bo$64b2o$65bo
+$65b3o$67bo$68b2o$69bo$69b3o$71bo$72b2o$73bo$73b3o$75bo$76b2o$77bo$77b
+3o$79bo$80b2o$81bo$81b3o$82b2o$84b2o$85bo$85b3o$87bo$88b2o$89bo$89b3o$
+91bo$92b2o$93bo$93b3o$95bo$96b2o$97bo$97b3o$99bo$100b2o$101bo$101b3o$
+103bo$104b2o$105bo$105b3o$107bo$108b2o$109bo$109b3o$111bo$112b2o$113bo
+$113b3o$115bo$116b2o$117bo$117b3o$119bo$120b2o$121bo$121b3o$123bo$124b
+2o$125bo$125b3o$127bo$128b2o$129bo$129b3o$131bo$132b2o$133bo$133b3o$
+135bo$136b2o$137bo$137b3o$139bo$140b2o$141bo$141b3o$143bo$144b2o$145bo
+$145b3o$147bo$148b2o$149bo$149b3o$151bo$152b2o$153bo$153b3o$155bo$156b
+2o$157bo$157b3o$159bo$160b2o$161bo$161b3o$163bo!
+# NEW wick: fuse at 5c/6 along a diagonal wick (both ways), 1 setups (vary it 4 [+B5i +B6e ])
+x = 164, y = 164, rule = B34ceknjy5ik6e/S2-i34ejqz7e
+2o$bo$b3o$3bo$4b2o$5bo$5b3o$7bo$8b2o$9bo$9b3o$11bo$12b2o$13bo$13b3o$
+15bo$16b2o$17bo$17b3o$19bo$20b2o$21bo$21b3o$23bo$24b2o$25bo$25b3o$27bo
+$28b2o$29bo$29b3o$31bo$32b2o$33bo$33b3o$35bo$36b2o$37bo$37b3o$39bo$40b
+2o$41bo$41b3o$43bo$44b2o$45bo$45b3o$47bo$48b2o$49bo$49b3o$51bo$52b2o$
+53bo$53b3o$55bo$56b2o$57bo$57b3o$59bo$60b2o$61bo$61b3o$63bo$64b2o$65bo
+$65b3o$67bo$68b2o$69bo$69b3o$71bo$72b2o$73bo$73b3o$75bo$76b2o$77bo$77b
+3o$79bo$80b2o$79bobo$81b3o$83bo$84b2o$85bo$85b3o$87bo$88b2o$89bo$89b3o
+$91bo$92b2o$93bo$93b3o$95bo$96b2o$97bo$97b3o$99bo$100b2o$101bo$101b3o$
+103bo$104b2o$105bo$105b3o$107bo$108b2o$109bo$109b3o$111bo$112b2o$113bo
+$113b3o$115bo$116b2o$117bo$117b3o$119bo$120b2o$121bo$121b3o$123bo$124b
+2o$125bo$125b3o$127bo$128b2o$129bo$129b3o$131bo$132b2o$133bo$133b3o$
+135bo$136b2o$137bo$137b3o$139bo$140b2o$141bo$141b3o$143bo$144b2o$145bo
+$145b3o$147bo$148b2o$149bo$149b3o$151bo$152b2o$153bo$153b3o$155bo$156b
+2o$157bo$157b3o$159bo$160b2o$161bo$161b3o$163bo!
+# NEW wick: fuse at 7c/9 along a orthogonal wick (one way), 2 setups (vary it 4 [+B5i +B6e ])
+x = 205, y = 3, rule = B34ceknjy5ik6e/S2-i34ejqz7e
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o2b3o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o!
+# NEW wick: fuse at 3c/4 along a diagonal wick (both ways), 1 setups (vary it 5 [+B4q ])
+x = 123, y = 123, rule = B34ceknjqy5k/S2-i34ejqz7e
+2o$obo$b2o$3b2o$3bobo$4b2o$6b2o$6bobo$7b2o$9b2o$9bobo$10b2o$12b2o$12bo
+bo$13b2o$15b2o$15bobo$16b2o$18b2o$18bobo$19b2o$21b2o$21bobo$22b2o$24b
+2o$24bobo$25b2o$27b2o$27bobo$28b2o$30b2o$30bobo$31b2o$33b2o$33bobo$34b
+2o$36b2o$36bobo$37b2o$39b2o$39bobo$40b2o$42b2o$42bobo$43b2o$45b2o$45bo
+bo$46b2o$48b2o$48bobo$49b2o$51b2o$51bobo$52b2o$54b2o$54bobo$55b2o$57b
+2o$57bobo$58b2o$60b2o$60b3o$61b2o$63b2o$63bobo$64b2o$66b2o$66bobo$67b
+2o$69b2o$69bobo$70b2o$72b2o$72bobo$73b2o$75b2o$75bobo$76b2o$78b2o$78bo
+bo$79b2o$81b2o$81bobo$82b2o$84b2o$84bobo$85b2o$87b2o$87bobo$88b2o$90b
+2o$90bobo$91b2o$93b2o$93bobo$94b2o$96b2o$96bobo$97b2o$99b2o$99bobo$
+100b2o$102b2o$102bobo$103b2o$105b2o$105bobo$106b2o$108b2o$108bobo$109b
+2o$111b2o$111bobo$112b2o$114b2o$114bobo$115b2o$117b2o$117bobo$118b2o$
+120b2o$120bobo$121b2o!
+# NEW wick: fuse at 5c/6 along a orthogonal wick (both ways), 1 setups (vary it 5 [+B4q ])
+x = 123, y = 3, rule = B34ceknjqy5k/S2-i34ejqz7e
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$61bo!
+# NEW BEHAVIOUR p12 oscillator, 10 cells, 2 in 1000 soups (vary it 6 [+S4w ])
+# first seen in soup seed 14486555234926140061
+x = 5, y = 6, rule = B34ceknjy5k/S2-i34ejqwz7e
+b3o$4bo$o$o$4bo$b3o!
+# NEW BEHAVIOUR c/3 orthogonal ship (p6), 6 cells, 51 in 1000 soups (vary it 11 [-S2k -S3q +B5r ])
+# first seen in soup seed 2387405944661051608
+x = 3, y = 3, rule = B34ceknjy5kr/S2-ik3-q4ejqz7e
+3o$obo$2bo!
+# NEW wick: fuse at 3c/5 along a orthogonal wick (both ways), 2 setups (vary it 12 [-B4n ])
+x = 123, y = 3, rule = B34cekjy5k/S2-i34ejqz7e
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$59bo!
+# NEW catalyst: catalysed reaction: c/5 orthogonal ship (p5) (5 cells) + still life (6 cells) -> still life restored + still life (4 cells) + still life (4 cells), 2 setups (vary it 19 [+B2i ])
+x = 5, y = 14, rule = B2i34ceknjy5k/S2-i34ejqz7e
+3bo$2bobo$2bobo$3bo6$bo$bo$obo2$bo!
+# NEW wick: signal at c/1 along a diagonal wick (one way), 4 setups (vary it 19 [+B2i ])
+x = 82, y = 82, rule = B2i34ceknjy5k/S2-i34ejqz7e
+2o$2o$2b2o$2b2o$4b2o$4b2o$6b2o$6b2o$8b2o$8b2o$10b2o$10b2o$12b2o$12b2o$
+14b2o$14b2o$16b2o$16b2o$18b2o$18b2o$20b2o$20b2o$22b2o$22b2o$24b2o$24b
+2o$26b2o$26b2o$28b2o$28b2o$30b2o$30b2o$32b2o$32b2o$34b2o$34b2o$36b2o$
+36b2o$38b2o$38bo$40b2o$40b2o$42b2o$42b2o$44b2o$44b2o$46b2o$46b2o$48b2o
+$48b2o$50b2o$50b2o$52b2o$52b2o$54b2o$54b2o$56b2o$56b2o$58b2o$58b2o$60b
+2o$60b2o$62b2o$62b2o$64b2o$64b2o$66b2o$66b2o$68b2o$68b2o$70b2o$70b2o$
+72b2o$72b2o$74b2o$74b2o$76b2o$76b2o$78b2o$78b2o$80b2o$80b2o!
+# NEW BEHAVIOUR c/4 orthogonal ship (p4), 10 cells, 8 in 1000 soups (vary it 19 [+B2i ])
+# first seen in soup seed 12447777446378748499
+x = 3, y = 5, rule = B2i34ceknjy5k/S2-i34ejqz7e
+3o$3o2$3o$bo!
+it 19 [+B2i ] variety 55.18 [ships 25.7 (5), oscillators 2.0 (1), shapes 0.2, still lifes 2.0, soup 2.0, catalysts 2.0, signals 5.0, 1D CA 0.0, replicators 0.0] {collisions 6.7 (104 outcomes), lifespan 2.6 (median 345 gens), ash 10.4 (36 species)} (bad soups: x0.94)
+       f=0.0000 bad=0.029 cost=0.866M feasible B2i34ceknjy5k/S2-i34ejqz7e
+# NEW BEHAVIOUR c/34 diagonal ship (p34), 10 cells, 3 in 1000 soups (vary it 21 [+B5r ])
+# first seen in soup seed 4460806943086534207
+x = 6, y = 7, rule = B2i34ceknjy5kr/S2-i34ejqz7e
+4b2o2$obob2o$4bo$2bo2$2b2o!
+# NEW BEHAVIOUR p74 oscillator, 18 cells, 1 in 1000 soups (vary it 21 [+B5r ])
+# first seen in soup seed 6561116626357243804
+x = 4, y = 16, rule = B2i34ceknjy5kr/S2-i34ejqz7e
+2o$obo$bobo$b2o$o7$o$b2o$bobo$obo$2o!
+# NEW BEHAVIOUR p8 oscillator, 10 cells, 1 in 1000 soups (vary it 21 [+B5r ])
+# first seen in soup seed 8141720846808343596
+x = 6, y = 5, rule = B2i34ceknjy5kr/S2-i34ejqz7e
+2b2o$bo2bo2$bo2bo$2o2b2o!
+it 21 [+B5r ] variety 61.48 [ships 29.6 (6), oscillators 2.0 (1), shapes 0.0, still lifes 2.0, soup 2.0, catalysts 1.5, signals 6.0, 1D CA 0.0, replicators 0.0] {collisions 7.0 (127 outcomes), lifespan 2.5 (median 307 gens), ash 10.1 (32 species)} (bad soups: x0.98)
+       f=0.0000 bad=0.010 cost=0.642M feasible B2i34ceknjy5kr/S2-i34ejqz7e
+# wick: fuse at 3c/5 along a orthogonal wick (one way), 4 setups (vary it 22 [-S2k +B6e ])
+x = 205, y = 3, rule = B2i34ceknjy5kr6e/S2-ik34ejqz7e
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3bo4b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o!
+# wick: fuse at 3c/4 along a orthogonal wick (both ways), 2 setups (vary it 23 [-S2k -B4n +S4n ])
+x = 205, y = 4, rule = B2i34cekjy5kr/S2-ik34enjqz7e
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o$99bo!
+# wick: fuse at c/2 along a orthogonal wick (both ways), 2 setups (vary it 23 [-S2k -B4n +S4n ])
+x = 205, y = 3, rule = B2i34cekjy5kr/S2-ik34enjqz7e
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o2b3o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o!
+# new shape c/4 diagonal ship (p4), 7 cells, 2 in 1000 soups (vary it 23 [-S2k -B4n +S4n ])
+# first seen in soup seed 15891111853470792569
+x = 5, y = 5, rule = B2i34cekjy5kr/S2-ik34enjqz7e
+bo$2o$obo$4bo$2bo!
+# NEW BEHAVIOUR p32 oscillator, 12 cells, 1 in 1000 soups (vary it 23 [-S2k -B4n +S4n ])
+# first seen in soup seed 4068142604202714574
+x = 7, y = 5, rule = B2i34cekjy5kr/S2-ik34enjqz7e
+2b3o$bo3bo$o5bo$bo3bo$2b3o!
+[it 25: 24 evals, 11 rejected early, current 61.48, best 61.48, 24s]
+# catalyst: eater: c/6 diagonal ship (p6) (6 cells) + still life (4 cells) -> still life restored, 2 setups (vary it 26 [-S4i -B4n ])
+x = 5, y = 11, rule = B2i34cekjy5kqr6c/S2-i34ejqz7e
+4bo$4bo$2b3o$3bo6$2o$2o!
+# NEW wick: fuse at 3c/8 along a diagonal wick (both ways), 1 setups (vary it 26 [-S4i -B4n ])
+x = 164, y = 163, rule = B2i34cekjy5kqr6c/S2-i34ejqz7e
+2b2o$o2bo$2o2$6b2o$4bo2bo$4b2o2$10b2o$8bo2bo$8b2o2$14b2o$12bo2bo$12b2o
+2$18b2o$16bo2bo$16b2o2$22b2o$20bo2bo$20b2o2$26b2o$24bo2bo$24b2o2$30b2o
+$28bo2bo$28b2o2$34b2o$32bo2bo$32b2o2$38b2o$36bo2bo$36b2o2$42b2o$40bo2b
+o$40b2o2$46b2o$44bo2bo$44b2o2$50b2o$48bo2bo$48b2o2$54b2o$52bo2bo$52b2o
+2$58b2o$56bo2bo$56b2o2$62b2o$60bo2bo$60b2o2$66b2o$64bo2bo$64b2o2$70b2o
+$68bo2bo$68b2o2$74b2o$72bo2bo$72b2o2$78b2o$76bo2bo$76b2o2$82b2o$80bo2b
+o$80b2o2$79bo6b2o$84bo2bo$84b2o2$90b2o$88bo2bo$88b2o2$94b2o$92bo2bo$
+92b2o2$98b2o$96bo2bo$96b2o2$102b2o$100bo2bo$100b2o2$106b2o$104bo2bo$
+104b2o2$110b2o$108bo2bo$108b2o2$114b2o$112bo2bo$112b2o2$118b2o$116bo2b
+o$116b2o2$122b2o$120bo2bo$120b2o2$126b2o$124bo2bo$124b2o2$130b2o$128bo
+2bo$128b2o2$134b2o$132bo2bo$132b2o2$138b2o$136bo2bo$136b2o2$142b2o$
+140bo2bo$140b2o2$146b2o$144bo2bo$144b2o2$150b2o$148bo2bo$148b2o2$154b
+2o$152bo2bo$152b2o2$158b2o$156bo2bo$156b2o2$162b2o$160bo2bo$160b2o!
+# NEW wick: fuse at 6c/7 along a orthogonal wick (both ways), 2 setups (vary it 26 [-S4i -B4n ])
+x = 123, y = 3, rule = B2i34cekjy5kqr6c/S2-i34ejqz7e
+bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bob2o2bo2bo2b
+o2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo$123o$o2bo2bo2bo2b
+o2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo!
+# wick: fuse at 7c/9 along a orthogonal wick (both ways), 3 setups (vary it 26 [-S4i -B4n ])
+x = 123, y = 2, rule = B2i34cekjy5kqr6c/S2-i34ejqz7e
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o2bob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# NEW BEHAVIOUR 5c/88 orthogonal ship (p176), 10 cells, 1 in 1000 soups (vary it 26 [-S4i -B4n ])
+# first seen in soup seed 15415050859612195534
+x = 4, y = 13, rule = B2i34cekjy5kqr6c/S2-i34ejqz7e
+2o$2o8$b2o$bobo$2bo$bo!
+# wick: fuse at c/1 along a diagonal wick (both ways), 6 setups (vary it 28 [-B3c ])
+x = 164, y = 164, rule = B2i3-c4ceknjy5kqr6c/S2-i34eijqz7e
+2o$obo$3bo$2b2o$4b2o$4bobo$7bo$6b2o$8b2o$8bobo$11bo$10b2o$12b2o$12bobo
+$15bo$14b2o$16b2o$16bobo$19bo$18b2o$20b2o$20bobo$23bo$22b2o$24b2o$24bo
+bo$27bo$26b2o$28b2o$28bobo$31bo$30b2o$32b2o$32bobo$35bo$34b2o$36b2o$
+36bobo$39bo$38b2o$40b2o$40bobo$43bo$42b2o$44b2o$44bobo$47bo$46b2o$48b
+2o$48bobo$51bo$50b2o$52b2o$52bobo$55bo$54b2o$56b2o$56bobo$59bo$58b2o$
+60b2o$60bobo$63bo$62b2o$64b2o$64bobo$67bo$66b2o$68b2o$68bobo$71bo$70b
+2o$72b2o$72bobo$75bo$74b2o$76b2o$76bobo$79bo$78b2o$80b3o$80bobo$83bo$
+82b2o$84b2o$84bobo$87bo$86b2o$88b2o$88bobo$91bo$90b2o$92b2o$92bobo$95b
+o$94b2o$96b2o$96bobo$99bo$98b2o$100b2o$100bobo$103bo$102b2o$104b2o$
+104bobo$107bo$106b2o$108b2o$108bobo$111bo$110b2o$112b2o$112bobo$115bo$
+114b2o$116b2o$116bobo$119bo$118b2o$120b2o$120bobo$123bo$122b2o$124b2o$
+124bobo$127bo$126b2o$128b2o$128bobo$131bo$130b2o$132b2o$132bobo$135bo$
+134b2o$136b2o$136bobo$139bo$138b2o$140b2o$140bobo$143bo$142b2o$144b2o$
+144bobo$147bo$146b2o$148b2o$148bobo$151bo$150b2o$152b2o$152bobo$155bo$
+154b2o$156b2o$156bobo$159bo$158b2o$160b2o$160bobo$163bo$162b2o!
+# NEW BEHAVIOUR c/2 orthogonal ship (p2), 10 cells, 1 in 1000 soups (vary it 28 [-B3c ])
+# first seen in soup seed 7528605457429867569
+x = 5, y = 6, rule = B2i3-c4ceknjy5kqr6c/S2-i34eijqz7e
+b3o$bobo2$2ob2o2$bo!
+# NEW BEHAVIOUR p7 oscillator, 7 cells, 179 in 1000 soups (vary it 31 [-S3c -B4j +B6i ])
+# first seen in soup seed 6013680642434924955
+x = 5, y = 4, rule = B2i34cekny5kqr6ci/S2-i3-c4eijqz7e
+2bo$b3o$o3bo$2bo!
+# NEW BEHAVIOUR c/6 orthogonal ship (p6), 7 cells, 18 in 1000 soups (vary it 31 [-S3c -B4j +B6i ])
+# first seen in soup seed 14099759840709164752
+x = 3, y = 4, rule = B2i34cekny5kqr6ci/S2-i3-c4eijqz7e
+bo$bo$obo$3o!
+# NEW BEHAVIOUR p5 oscillator, 10 cells, 1 in 1000 soups (vary it 31 [-S3c -B4j +B6i ])
+# first seen in soup seed 7368635052381614889
+x = 6, y = 6, rule = B2i34cekny5kqr6ci/S2-i3-c4eijqz7e
+3bo$3b2o$4b2o$2o$b2o$2bo!
+# wick: fuse at 2c/3 along a orthogonal wick (both ways), 1 setups (vary it 33 [-S4i ])
+x = 123, y = 3, rule = B2i34ceknjy5kqr6c/S2-i34ejqz7e
+ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$61bo!
+# wick: fuse at 4c/5 along a orthogonal wick (both ways), 2 setups (vary it 33 [-S4i ])
+x = 123, y = 3, rule = B2i34ceknjy5kqr6c/S2-i34ejqz7e
+59bo$ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o!
+# NEW wick: fuse at 7c/10 along a orthogonal wick (both ways), 2 setups (vary it 33 [-S4i ])
+x = 205, y = 4, rule = B2i34ceknjy5kqr6c/S2-i34ejqz7e
+99bo$3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o$b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o
+2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b
+3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o2b3o$2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o!
+# NEW BEHAVIOUR c/12 diagonal ship (p12), 11 cells, 1 in 1000 soups (vary it 33 [-S4i ])
+# first seen in soup seed 5865438968411993875
+x = 6, y = 4, rule = B2i34ceknjy5kqr6c/S2-i34ejqz7e
+b2o$o2b3o$b2o2bo$3b2o!
+# wick: fuse at 4c/5 along a diagonal wick (one way), 5 setups (vary it 34 [-B3q -B5q -B4e ])
+x = 164, y = 164, rule = B2i3-q4cknjy5kr6c/S2-i34eijqz7e
+2o$2o$2b2o$2bo$4b2o$4b2o$6b2o$6bo$8b2o$8b2o$10b2o$10bo$12b2o$12b2o$14b
+2o$14bo$16b2o$16b2o$18b2o$18bo$20b2o$20b2o$22b2o$22bo$24b2o$24b2o$26b
+2o$26bo$28b2o$28b2o$30b2o$30bo$32b2o$32b2o$34b2o$34bo$36b2o$36b2o$38b
+2o$38bo$40b2o$40b2o$42b2o$42bo$44b2o$44b2o$46b2o$46bo$48b2o$48b2o$50b
+2o$50bo$52b2o$52b2o$54b2o$54bo$56b2o$56b2o$58b2o$58bo$60b2o$60b2o$62b
+2o$62bo$64b2o$64b2o$66b2o$66bo$68b2o$68b2o$70b2o$70bo$72b2o$72b2o$74b
+2o$74bo$76b2o$76b2o$78b2o$78bobo$80b2o$80b2o$82b2o$82bo$84b2o$84b2o$
+86b2o$86bo$88b2o$88b2o$90b2o$90bo$92b2o$92b2o$94b2o$94bo$96b2o$96b2o$
+98b2o$98bo$100b2o$100b2o$102b2o$102bo$104b2o$104b2o$106b2o$106bo$108b
+2o$108b2o$110b2o$110bo$112b2o$112b2o$114b2o$114bo$116b2o$116b2o$118b2o
+$118bo$120b2o$120b2o$122b2o$122bo$124b2o$124b2o$126b2o$126bo$128b2o$
+128b2o$130b2o$130bo$132b2o$132b2o$134b2o$134bo$136b2o$136b2o$138b2o$
+138bo$140b2o$140b2o$142b2o$142bo$144b2o$144b2o$146b2o$146bo$148b2o$
+148b2o$150b2o$150bo$152b2o$152b2o$154b2o$154bo$156b2o$156b2o$158b2o$
+158bo$160b2o$160b2o$162b2o$162bo!
+# NEW wick: fuse at c/2 along a diagonal wick (one way), 4 setups (vary it 34 [-B3q -B5q -B4e ])
+x = 82, y = 82, rule = B2i3-q4cknjy5kr6c/S2-i34eijqz7e
+2o$o$2b2o$2bo$4b2o$4bo$6b2o$6bo$8b2o$8bo$10b2o$10bo$12b2o$12bo$14b2o$
+14bo$16b2o$16bo$18b2o$18bo$20b2o$20bo$22b2o$22bo$24b2o$24bo$26b2o$26bo
+$28b2o$28bo$30b2o$30bo$32b2o$32bo$34b2o$34bo$36b2o$36bo$38b2o$38bobo$
+40b2o$40bo$42b2o$42bo$44b2o$44bo$46b2o$46bo$48b2o$48bo$50b2o$50bo$52b
+2o$52bo$54b2o$54bo$56b2o$56bo$58b2o$58bo$60b2o$60bo$62b2o$62bo$64b2o$
+64bo$66b2o$66bo$68b2o$68bo$70b2o$70bo$72b2o$72bo$74b2o$74bo$76b2o$76bo
+$78b2o$78bo$80b2o$80bo!
+# NEW BEHAVIOUR c/5 orthogonal ship (p10), 8 cells, 1 in 1000 soups (vary it 37 [+B4q +B6e ])
+# first seen in soup seed 16821462532845318624
+x = 3, y = 6, rule = B2i34ceknjqy5kqr6ce/S2-i34eijqz7e
+bo$3o3$obo$2o!
+it 38 [-S3c +S8 ] variety 56.71 [ships 20.9 (4), oscillators 6.7 (3), shapes 0.0, still lifes 2.0, soup 2.0, catalysts 0.0, signals 5.0, 1D CA 0.0, replicators 0.0] {collisions 6.4 (85 outcomes), lifespan 2.5 (median 294 gens), ash 11.7 (57 species)} (bad soups: x0.99)
+       f=0.0000 bad=0.005 cost=0.395M feasible B2i34ceknjqy5kqr6ce/S2-i3-c4eijqz7e8
+# NEW BEHAVIOUR 5c/19 orthogonal ship (p19), 19 cells, 3 in 1000 soups (vary it 44 [-B4c ])
+# first seen in soup seed 10876486750465614830
+x = 9, y = 9, rule = B2i34eknjqy5kqr6ce/S2-i3-c4eijqz7e8
+2bo3bo$bob3obo2$3bobo2$o7bo$bo2bo2bo$2bo3bo$3b3o!
+# NEW catalyst: eater: 2c/41 orthogonal ship (p82) (11 cells) + still life (4 cells) -> still life restored, 2 setups (vary it 45 [+B4z ])
+x = 18, y = 11, rule = B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+2b2o$b2o$3b2o$o3bo$o$o2bo4$16b2o$16b2o!
+# catalyst: eater: 2c/41 orthogonal ship (p82) (11 cells) + still life (8 cells) -> still life restored, 2 setups (vary it 45 [+B4z ])
+x = 21, y = 10, rule = B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+18b2o$17bo2bo$17bo2bo$18b2o$2b2o$b2o$3b2o$o3bo$o$o2bo!
+# wick: fuse at 4c/5 along a orthogonal wick (both ways), 2 setups (vary it 45 [+B4z ])
+x = 123, y = 3, rule = B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bob2o2bo2bo2b
+o2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo$123o$o2bo2bo2bo2b
+o2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo!
+# NEW BEHAVIOUR 2c/41 orthogonal ship (p82), 6 cells, 121 in 1000 soups (vary it 45 [+B4z ])
+# first seen in soup seed 8594894399044796736
+x = 4, y = 4, rule = B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+2bo$bobo$o2bo$bo!
+# NEW BEHAVIOUR p3 oscillator, 10 cells, 1 in 1000 soups (vary it 45 [+B4z ])
+# first seen in soup seed 5202812263314486275
+x = 4, y = 6, rule = B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+2bo$bobo$obo$obo$bobo$2bo!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~16 cells; never settles: aperiodic, or a period > 60), 3 in 1000 soups (vary it 45 [+B4z ])
+# soup seed 8229686383059487258 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+o2bobobo2bobo2bo$2obobobo3bo2bo$2b3ob2o2bobob2o$2bob2obo4bo2bo$b2obobo
+bob5o$3o3bobobo3bo$3obo5b3obo$bobobobo4bob2o$3b2obobob2obo$bo5b2o3b3o$
+3b2ob4ob4o$obobo4bob3obo$b2obo6bob2o$3b4o2bo2bo2bo$bob2o2b2o2b2obo$o4b
+o2bo2bo2b2o!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~4 cells; never settles: aperiodic, or a period > 60), 1 in 1000 soups (vary it 45 [+B4z ])
+# soup seed 9764455529083184274 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+2b2ob3ob2o2b2o$2bob2o2bo2b2o2bo$o2b3obo2b4obo$2ob2obo4bob3o$2b2o5bo5bo
+$10ob2o2bo$2b4ob2ob5o$b5o2b2obo2bo$2b2ob2o3b2obo$bobo4bo3bobo$4obobobo
+b2o$o2bob3o2b6o$b6obo2bob2o$4o2b2o2bo2b2o$2obobob2obo$obobobo2bo2b2o!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~8 cells; never settles: aperiodic, or a period > 60), 9 in 1000 soups (vary it 45 [+B4z ])
+# soup seed 4460806943086534207 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+2ob2o2bo4bo$2b2ob2obo4b2o$3bo2b3o2b3o$o2b3ob2o3b2o$bo2b2obobo2bo$bo2b
+4ob2o2b3o$2o9bobobo$o5b4o5bo$b3o4bob2obo$o6bo3bo$ob4obo2bo4bo$ob2o2b2o
+3b2o2bo$b3ob3o2b3ob2o$obo2bobob2o2bo$obobob7o2bo$5b4o2bob3o!
+it 45 [+B4z ] variety 55.90 [ships 22.9 (4), oscillators 4.3 (2), shapes 0.0, still lifes 2.1, soup 2.0, catalysts 1.0, signals 6.0, 1D CA 0.0, replicators 0.0] {collisions 6.9 (116 outcomes), lifespan 2.2 (median 243 gens), ash 10.3 (34 species)} (bad soups: x0.97)
+       f=0.0000 bad=0.015 cost=0.544M feasible B2i34eknjqyz5kqr6ce/S2-i3-c4eijqz7e8
+# NEW BEHAVIOUR (4,3)c/29 oblique ship, 7 cells, 3 in 1000 soups (vary it 47 [-B4n ])
+# first seen in soup seed 10441784544822302125
+x = 3, y = 5, rule = B2i34ekjqyz5kqr6ce/S2-i3-c4eijqz7e8
+2o$obo2$obo$bo!
+# wick: fuse at 2c/3 along a orthogonal wick (both ways), 7 setups (vary it 48 [+B6i ])
+x = 123, y = 3, rule = B2i34eknjqyz5kqr6cei/S2-i3-c4eijqz7e8
+bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2b
+o2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo$123o$o2bo2bo2bo2b
+o2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo5bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo!
+# NEW BEHAVIOUR p38 oscillator, 13 cells, 3 in 1000 soups (vary it 48 [+B6i ])
+# first seen in soup seed 12491677507769179257
+x = 7, y = 7, rule = B2i34eknjqyz5kqr6cei/S2-i3-c4eijqz7e8
+3bo$3bo$2bobo$2obob2o$2bobo$3bo$3bo!
+it 48 [+B6i ] variety 56.11 [ships 23.3 (4), oscillators 5.6 (2), shapes 0.0, still lifes 2.0, soup 2.0, catalysts 1.0, signals 6.0, 1D CA 0.0, replicators 0.0] {collisions 6.7 (105 outcomes), lifespan 2.2 (median 250 gens), ash 9.5 (26 species)} (bad soups: x0.96)
+       f=0.0000 bad=0.020 cost=0.617M feasible B2i34eknjqyz5kqr6cei/S2-i3-c4eijqz7e8
+[it 50: 49 evals, 22 rejected early, current 56.11, best 61.48, 48s]
+# NEW SOUP BEHAVIOUR linear growth +1 cells per 42 gens (puffer, rake or gun), 1 in 1000 soups (reseed)
+# soup seed 8881260508823426122 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i34eknjqyz5kqr6cei/S2-i3-c4eijqz7e8
+2o2b8o2bo$obobo4bob4o$b4ob2ob3obo$5bo6b2o$2bobo2b2o2bo3bo$bobob4o4b3o$
+obo3b3o4bobo$ob4o5b2o$o5bo4bo3bo$2bobo5b2o2bo$obo6b3o3bo$3obo3bo6bo$2b
+2o2bob3ob3o$7ob4ob2o$6o3bobo3bo$b2obob3obob2o!
+reseed@50 variety 59.28 [ships 23.3 (4), oscillators 7.9 (3), shapes 0.0, still lifes 2.0, soup 3.0, catalysts 1.0, signals 6.0, 1D CA 0.0, replicators 0.0] {collisions 6.7 (101 outcomes), lifespan 2.3 (median 255 gens), ash 9.5 (26 species)} (bad soups: x0.96)
+# NEW BEHAVIOUR 3c/7 orthogonal ship (p7), 11 cells, 1 in 1000 soups (vary it 51 [-B3q +S4w ])
+# first seen in soup seed 14563316306268172136
+x = 5, y = 6, rule = B2i3-q4eknjqyz5kqr6cei/S2-i3-c4eijqwz7e8
+b3o$o3bo$2bo2$bobo$b3o!
+# NEW BEHAVIOUR 7c/33 orthogonal ship (p33), 11 cells, 6 in 1000 soups (vary it 52 [-B4k ])
+# first seen in soup seed 6610645686576647030
+x = 5, y = 6, rule = B2i34enjqyz5kqr6cei/S2-i3-c4eijqz7e8
+o3bo$2ob2o2$o3bo$bobo$2bo!
+# new shape c/5 orthogonal ship (p5), 14 cells, 2 in 1000 soups (vary it 52 [-B4k ])
+# first seen in soup seed 2874123492073205298
+x = 4, y = 6, rule = B2i34enjqyz5kqr6cei/S2-i3-c4eijqz7e8
+2b2o$bobo$2obo$2obo$bobo$2b2o!
+# catalyst: eater: c/4 diagonal ship (p4) (5 cells) + still life (6 cells) -> still life restored, 2 setups (vary it 53 [-S2n -B4j ])
+x = 10, y = 10, rule = B2i34eknqyz5kqr6cei/S2-in3-c4eijqz7e8
+8bo$7bobo$7bobo$8bo4$2o$b2o$o!
+# NEW BEHAVIOUR p16 oscillator, 10 cells, 1 in 1000 soups (vary it 53 [-S2n -B4j ])
+# first seen in soup seed 17944418788709872765
+x = 6, y = 4, rule = B2i34eknqyz5kqr6cei/S2-in3-c4eijqz7e8
+3b2o$bo2b2o$2o2bo$b2o!
+# NEW BEHAVIOUR p10 oscillator, 5 cells, 190 in 1000 soups (vary it 55 [-S4e +B7c ])
+# first seen in soup seed 1901491841094907930
+x = 3, y = 3, rule = B2i34eknjqyz5kqr6cei7c/S2-i3-c4ijqz7e8
+2o$b2o$2bo!
+# NEW catalyst: eater: 5c/18 orthogonal ship (p18) (11 cells) + still life (4 cells) -> still life restored, 2 setups (vary it 68 [-B3c ])
+x = 10, y = 19, rule = B2i3-c4eknjqyz5kqr6cei/S2-i3-c4eijqz7e8
+8b2o$8b2o13$2bo$bobo$2ob2o$b3o$2bo!
+# wick: fuse at 3c/4 along a diagonal wick (both ways), 2 setups (vary it 68 [-B3c ])
+x = 164, y = 164, rule = B2i3-c4eknjqyz5kqr6cei/S2-i3-c4eijqz7e8
+2o$obo$3bo$2b2o$4b2o$4bobo$7bo$6b2o$8b2o$8bobo$11bo$10b2o$12b2o$12bobo
+$15bo$14b2o$16b2o$16bobo$19bo$18b2o$20b2o$20bobo$23bo$22b2o$24b2o$24bo
+bo$27bo$26b2o$28b2o$28bobo$31bo$30b2o$32b2o$32bobo$35bo$34b2o$36b2o$
+36bobo$39bo$38b2o$40b2o$40bobo$43bo$42b2o$44b2o$44bobo$47bo$46b2o$48b
+2o$48bobo$51bo$50b2o$52b2o$52bobo$55bo$54b2o$56b2o$56bobo$59bo$58b2o$
+60b2o$60bobo$63bo$62b2o$64b2o$64bobo$67bo$66b2o$68b2o$68bobo$71bo$70b
+2o$72b2o$72bobo$75bo$74b2o$76b2o$76bobo$79bo$78b3o$80b2o$80bobo$83bo$
+82b2o$84b2o$84bobo$87bo$86b2o$88b2o$88bobo$91bo$90b2o$92b2o$92bobo$95b
+o$94b2o$96b2o$96bobo$99bo$98b2o$100b2o$100bobo$103bo$102b2o$104b2o$
+104bobo$107bo$106b2o$108b2o$108bobo$111bo$110b2o$112b2o$112bobo$115bo$
+114b2o$116b2o$116bobo$119bo$118b2o$120b2o$120bobo$123bo$122b2o$124b2o$
+124bobo$127bo$126b2o$128b2o$128bobo$131bo$130b2o$132b2o$132bobo$135bo$
+134b2o$136b2o$136bobo$139bo$138b2o$140b2o$140bobo$143bo$142b2o$144b2o$
+144bobo$147bo$146b2o$148b2o$148bobo$151bo$150b2o$152b2o$152bobo$155bo$
+154b2o$156b2o$156bobo$159bo$158b2o$160b2o$160bobo$163bo$162b2o!
+# wick: fuse at 4c/5 along a diagonal wick (one way), 4 setups (vary it 68 [-B3c ])
+x = 164, y = 164, rule = B2i3-c4eknjqyz5kqr6cei/S2-i3-c4eijqz7e8
+2o$obo$3bo$2b2o$4b2o$4bobo$7bo$6b2o$8b2o$8bobo$11bo$10b2o$12b2o$12bobo
+$15bo$14b2o$16b2o$16bobo$19bo$18b2o$20b2o$20bobo$23bo$22b2o$24b2o$24bo
+bo$27bo$26b2o$28b2o$28bobo$31bo$30b2o$32b2o$32bobo$35bo$34b2o$36b2o$
+36bobo$39bo$38b2o$40b2o$40bobo$43bo$42b2o$44b2o$44bobo$47bo$46b2o$48b
+2o$48bobo$51bo$50b2o$52b2o$52bobo$55bo$54b2o$56b2o$56bobo$59bo$58b2o$
+60b2o$60bobo$63bo$62b2o$64b2o$64bobo$67bo$66b2o$68b2o$68bobo$71bo$70b
+2o$72b2o$72bobo$75bo$74b2o$76b2o$76bobo$79bo$78b2o$80b2o$82bo$83bo$82b
+2o$84b2o$84bobo$87bo$86b2o$88b2o$88bobo$91bo$90b2o$92b2o$92bobo$95bo$
+94b2o$96b2o$96bobo$99bo$98b2o$100b2o$100bobo$103bo$102b2o$104b2o$104bo
+bo$107bo$106b2o$108b2o$108bobo$111bo$110b2o$112b2o$112bobo$115bo$114b
+2o$116b2o$116bobo$119bo$118b2o$120b2o$120bobo$123bo$122b2o$124b2o$124b
+obo$127bo$126b2o$128b2o$128bobo$131bo$130b2o$132b2o$132bobo$135bo$134b
+2o$136b2o$136bobo$139bo$138b2o$140b2o$140bobo$143bo$142b2o$144b2o$144b
+obo$147bo$146b2o$148b2o$148bobo$151bo$150b2o$152b2o$152bobo$155bo$154b
+2o$156b2o$156bobo$159bo$158b2o$160b2o$160bobo$163bo$162b2o!
+# NEW BEHAVIOUR 5c/18 orthogonal ship (p18), 7 cells, 11 in 1000 soups (vary it 68 [-B3c ])
+# first seen in soup seed 17605751727389085906
+x = 3, y = 5, rule = B2i3-c4eknjqyz5kqr6cei/S2-i3-c4eijqz7e8
+bo$bo$obo$obo$bo!
+# NEW BEHAVIOUR 2c/13 orthogonal ship (p26), 9 cells, 13 in 1000 soups (vary it 69 [-B3c +B6a ])
+# first seen in soup seed 15849321457033275239
+x = 6, y = 5, rule = B2i3-c4eknjqyz5kqr6-kn/S2-i3-c4eijqz7e8
+2ob2o$5bo$4bo$bobo$2bo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 6 setups (vary it 73 [+S3c +B5y +S5k ])
+x = 123, y = 3, rule = B2i34eknjqyz5kqry6cei/S2-i34eijqz5k7e8
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob5ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$ob2ob2ob2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2obo$2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o
+b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2o!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~512 cells; never settles: aperiodic, or a period > 60), 2 in 1000 soups (vary it 73 [+S3c +B5y +S5k ])
+# soup seed 3323712902279296519 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i34eknjqyz5kqry6cei/S2-i34eijqz5k7e8
+4ob8o$o2b3o3b2o2b2o$b6ob6obo$3o3b3o2bob3o$bo2b3o5b3o$2bo8b2o2bo$b2obo
+3bobo2bo$2b2o8b2obo$o3b2o2b3o3bo$b2o2bob3obob3o$2o2bo3bobo2bo$o3b6o2b
+3o$3b2obobo2b3obo$3ob4obo3bo$o2bo2bob5ob2o$3b2ob4ob2ob2o!
+[it 75: 74 evals, 35 rejected early, current 59.28, best 61.48, 70s]
+# NEW BEHAVIOUR p14 oscillator, 8 cells, 67 in 1000 soups (vary it 77 [-B2i +S5k ])
+# first seen in soup seed 4955938431317333085
+x = 2, y = 5, rule = B34eknjqyz5kqr6cei/S2-i3-c4eijqz5k7e8
+o$2o$2o$2o$o!
+# NEW BEHAVIOUR c/35 orthogonal ship (p35), 7 cells, 33 in 1000 soups (vary it 81 [-B4n +S4c +B7e ])
+# first seen in soup seed 14497990118431207333
+x = 2, y = 4, rule = B2i34ekjqyz5kqr6cei7e/S2-i3-c4ceijqz7e8
+o$2o$2o$2o!
+# NEW BEHAVIOUR c/35 diagonal ship (p35), 8 cells, 2 in 1000 soups (vary it 81 [-B4n +S4c +B7e ])
+# first seen in soup seed 13009468647289395713
+x = 6, y = 6, rule = B2i34ekjqyz5kqr6cei7e/S2-i3-c4ceijqz7e8
+4bo$4b2o$4bo2$3o$bo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 10 setups (vary it 82 [+S4w +S6i ])
+x = 82, y = 4, rule = B2i34eknjqyz5kqr6cei/S2-i3-c4eijqwz6i7e8
+39bo$obobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobo
+bobobobobobobobo$82o$obobobobobobobobobobobobobobobobobobobobobobobobo
+bobobobobobobobobobobobobobobobo!
+# new shape c/4 diagonal ship (p4), 10 cells, 1 in 1000 soups (vary it 82 [+S4w +S6i ])
+# first seen in soup seed 13867701250177076860
+x = 6, y = 6, rule = B2i34eknjqyz5kqr6cei/S2-i3-c4eijqwz6i7e8
+4bo$2bo2bo$3bo$o3bo$2o$b2o!
+# NEW catalyst: eater: c/5 orthogonal ship (p5) (7 cells) + still life (6 cells) -> still life restored, 2 setups (vary it 93 [+B5j ])
+x = 8, y = 11, rule = B2i34eknjqyz5kjqr6cei/S2-i3-c4eijqz7e8
+bo$3o$3o6$5b2o$4bo2bo$5b2o!
+# new shape c/5 orthogonal ship (p5), 12 cells, 1 in 1000 soups (vary it 93 [+B5j ])
+# first seen in soup seed 12604644271357195719
+x = 4, y = 7, rule = B2i34eknjqyz5kjqr6cei/S2-i3-c4eijqz7e8
+b2o$o$o2bo$b2o$o2bo$o$b2o!
+# wick: fuse at 3c/4 along a orthogonal wick (one way), 3 setups (vary it 95 [-S2k -B5r ])
+x = 123, y = 3, rule = B2i34eknjqyz5kq6cei/S2-ik3-c4eijqz7e8
+bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo5bo2bo2bo2b
+o2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo$123o$o2bo2bo2bo2bo2b
+o2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo!
+# NEW BEHAVIOUR p70 oscillator, 59 cells, 1 in 1000 soups (vary it 97 [-B2i -B4n +B7c ])
+# first seen in soup seed 13243470633880298616
+x = 45, y = 43, rule = B34ekjqyz5kqr6cei7c/S2-i3-c4eijqz7e8
+35b2o$35b2o3$34b2o$34b2o2$2b2o$2b2o26b2o$30b2o5$20b2o$2b2o15bo2bo$2b2o
+16b2o$2o$2o2$43b2o$35bo7b2o$34bobo$35bobo$34bobo$35bo3$19bo$18bobo$18b
+obo$19bo3$31bo$31b2o$32b2o3$26bo$25bobo$25bobo$26bo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 12 setups (vary it 98 [+S5y ])
+x = 82, y = 4, rule = B2i34eknjqyz5kqr6cei/S2-i3-c4eijqz5y7e8
+39bo$bobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobo$82o$obobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobobobobobobobobobo!
+[it 100: 99 evals, 46 rejected early, current 59.28, best 61.48, 93s]
+reseed@100 variety 55.44 [ships 23.0 (4), oscillators 4.3 (2), shapes 0.0, still lifes 2.0, soup 2.0, catalysts 1.0, signals 6.0, 1D CA 0.0, replicators 0.0] {collisions 6.8 (107 outcomes), lifespan 2.3 (median 247 gens), ash 9.6 (27 species)} (bad soups: x0.97)
+# NEW catalyst: eater: (4,3)c/29 oblique ship (8 cells) + still life (4 cells) -> still life restored, 1 setups (vary it 110 [-B4n ])
+x = 12, y = 13, rule = B2i34ekjqyz5kqr6cei/S2-i3-c4eijqz7e8
+7b2o$7bo2bo$7bo3bo$9b2o8$2o$2o!
+it 110 [-B4n ] variety 59.08 [ships 23.5 (4), oscillators 7.9 (3), shapes 0.0, still lifes 1.9, soup 0.0, catalysts 1.0, signals 6.0, 1D CA 0.0, replicators 0.0] {collisions 7.5 (185 outcomes), lifespan 1.6 (median 133 gens), ash 9.6 (27 species)}
+       f=0.0000 bad=0.000 cost=0.082M feasible B2i34ekjqyz5kqr6cei/S2-i3-c4eijqz7e8
+# NEW catalyst: catalysed reaction: c/3 orthogonal ship (p6) (8 cells) + still life (4 cells) -> still life restored + still life (4 cells), 2 setups (vary it 112 [+B6n ])
+x = 11, y = 4, rule = B2i34ekjqyz5kqr6-ak/S2-i3-c4eijqz7e8
+9b2o$2o6bobo$2o6b2o$9b2o!
+# NEW catalyst: eater: c/3 orthogonal ship (p6) (8 cells) + still life (8 cells) -> still life restored, 2 setups (vary it 112 [+B6n ])
+x = 13, y = 8, rule = B2i34ekjqyz5kqr6-ak/S2-i3-c4eijqz7e8
+11b2o$10bobo$10b2o$11b2o$2o$2o$2b2o$2b2o!
+# new shape c/3 orthogonal ship (p6), 8 cells, 10 in 1000 soups (vary it 112 [+B6n ])
+# first seen in soup seed 8770653767126080473
+x = 3, y = 4, rule = B2i34ekjqyz5kqr6-ak/S2-i3-c4eijqz7e8
+b2o$obo$2o$b2o!
+# wick: fuse at 3c/4 along a diagonal wick (both ways), 2 setups (vary it 113 [+B5i ])
+x = 164, y = 164, rule = B2i34ekjqyz5ikqr6cei/S2-i3-c4eijqz7e8
+2o$bo$b3o$3bo$4b2o$5bo$5b3o$7bo$8b2o$9bo$9b3o$11bo$12b2o$13bo$13b3o$
+15bo$16b2o$17bo$17b3o$19bo$20b2o$21bo$21b3o$23bo$24b2o$25bo$25b3o$27bo
+$28b2o$29bo$29b3o$31bo$32b2o$33bo$33b3o$35bo$36b2o$37bo$37b3o$39bo$40b
+2o$41bo$41b3o$43bo$44b2o$45bo$45b3o$47bo$48b2o$49bo$49b3o$51bo$52b2o$
+53bo$53b3o$55bo$56b2o$57bo$57b3o$59bo$60b2o$61bo$61b3o$63bo$64b2o$65bo
+$65b3o$67bo$68b2o$69bo$69b3o$71bo$72b2o$73bo$73b3o$75bo$76b2o$77bo$77b
+3o$79bo$80b2o$81bo$81b3o$83bo$80bo3b2o$85bo$85b3o$87bo$88b2o$89bo$89b
+3o$91bo$92b2o$93bo$93b3o$95bo$96b2o$97bo$97b3o$99bo$100b2o$101bo$101b
+3o$103bo$104b2o$105bo$105b3o$107bo$108b2o$109bo$109b3o$111bo$112b2o$
+113bo$113b3o$115bo$116b2o$117bo$117b3o$119bo$120b2o$121bo$121b3o$123bo
+$124b2o$125bo$125b3o$127bo$128b2o$129bo$129b3o$131bo$132b2o$133bo$133b
+3o$135bo$136b2o$137bo$137b3o$139bo$140b2o$141bo$141b3o$143bo$144b2o$
+145bo$145b3o$147bo$148b2o$149bo$149b3o$151bo$152b2o$153bo$153b3o$155bo
+$156b2o$157bo$157b3o$159bo$160b2o$161bo$161b3o$163bo!
+# NEW SOUP BEHAVIOUR linear growth +1 cells per 105 gens (puffer, rake or gun), 1 in 1000 soups (vary it 118 [-B4k ])
+# soup seed 18061527227051874897 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i34enjqyz5kqr6cei/S2-i3-c4eijqz7e8
+2obobob3ob3o$bobobobobo3bo$4b4obo3bo$b5o3bobo2bo$bo7bo2bo$2bo2b3o2bo2b
+o$4ob3ob2ob4o$2bob5o4bobo$3b2ob5ob2o$2bobo3bo2bobobo$2b2o3b2o2b2ob2o$
+3obo2bo5bobo$7bob2o2b2o$o2b8obo$2obo3b3ob2ob2o$2obo2b2o4b4o!
+it 118 [-B4k ] variety 59.00 [ships 26.1 (5), oscillators 4.3 (2), shapes 0.0, still lifes 2.0, soup 3.0, catalysts 1.0, signals 7.0, 1D CA 0.0, replicators 0.0] {collisions 6.7 (105 outcomes), lifespan 2.4 (median 280 gens), ash 9.7 (28 species)} (bad soups: x0.94)
+       f=0.0000 bad=0.026 cost=0.670M feasible B2i34enjqyz5kqr6cei/S2-i3-c4eijqz7e8
+# NEW BEHAVIOUR p13 oscillator, 10 cells, 5 in 1000 soups (vary it 122 [-B2i ])
+# first seen in soup seed 5565862241344948856
+x = 5, y = 7, rule = B34enjqyz5kqr6cei/S2-i3-c4eijqz7e8
+2bo$bobo$2bo$o3bo$2bo$bobo$2bo!
+[it 125: 124 evals, 59 rejected early, current 59.00, best 61.48, 114s]
+# NEW BEHAVIOUR c/4 orthogonal ship (p8), 5 cells, 106 in 1000 soups (vary it 130 [-S2k -B4j +B6a ])
+# first seen in soup seed 17015155731826239131
+x = 3, y = 3, rule = B2i34enqyz5kqr6-kn/S2-ik3-c4eijqz7e8
+obo$b2o$2bo!
+# NEW BEHAVIOUR p17 oscillator, 10 cells, 3 in 1000 soups (vary it 131 [+S4y +B5y ])
+# first seen in soup seed 12410262904592652377
+x = 5, y = 7, rule = B2i34enjqyz5kqry6cei/S2-i3-c4eijqyz7e8
+o3bo$2bo$o3bo2$o3bo$2bo$o3bo!
+# NEW catalyst: catalysed reaction: c/49 diagonal ship (p98) (14 cells) + still life (4 cells) -> still life restored + still life (4 cells), 2 setups (vary it 138 [-B4j ])
+x = 16, y = 17, rule = B2i34enqyz5kqr6cei/S2-i3-c4eijqz7e8
+10bo2bobo$11b3obo$9bob2obo$8b3o12$2o$2o!
+# NEW BEHAVIOUR c/49 diagonal ship (p98), 8 cells, 11 in 1000 soups (vary it 138 [-B4j ])
+# first seen in soup seed 11815957432290881105
+x = 5, y = 5, rule = B2i34enqyz5kqr6cei/S2-i3-c4eijqz7e8
+o$b3o2$bo2bo$bobo!
+# NEW BEHAVIOUR p40 oscillator, 16 cells, 4 in 1000 soups (vary it 138 [-B4j ])
+# first seen in soup seed 13716060475864977872
+x = 13, y = 13, rule = B2i34enqyz5kqr6cei/S2-i3-c4eijqz7e8
+5b3o$6bo4$o11bo$2o9b2o$o11bo4$6bo$5b3o!
+# NEW wick: fuse at 3c/5 along a diagonal wick (both ways), 2 setups (vary it 143 [-B3k +B6a +B5y ])
+x = 123, y = 123, rule = B2i3-k4enjqyz5kqry6-kn/S2-i3-c4eijqz7e8
+2o$obo$b2o$3b2o$3bobo$4b2o$6b2o$6bobo$7b2o$9b2o$9bobo$10b2o$12b2o$12bo
+bo$13b2o$15b2o$15bobo$16b2o$18b2o$18bobo$19b2o$21b2o$21bobo$22b2o$24b
+2o$24bobo$25b2o$27b2o$27bobo$28b2o$30b2o$30bobo$31b2o$33b2o$33bobo$34b
+2o$36b2o$36bobo$37b2o$39b2o$39bobo$40b2o$42b2o$42bobo$43b2o$45b2o$45bo
+bo$46b2o$48b2o$48bobo$49b2o$51b2o$51bobo$52b2o$54b2o$54bobo$55b2o$57b
+2o$57bobo$58b2o$60bo$60bobo$61b2o$63b2o$63bobo$64b2o$66b2o$66bobo$67b
+2o$69b2o$69bobo$70b2o$72b2o$72bobo$73b2o$75b2o$75bobo$76b2o$78b2o$78bo
+bo$79b2o$81b2o$81bobo$82b2o$84b2o$84bobo$85b2o$87b2o$87bobo$88b2o$90b
+2o$90bobo$91b2o$93b2o$93bobo$94b2o$96b2o$96bobo$97b2o$99b2o$99bobo$
+100b2o$102b2o$102bobo$103b2o$105b2o$105bobo$106b2o$108b2o$108bobo$109b
+2o$111b2o$111bobo$112b2o$114b2o$114bobo$115b2o$117b2o$117bobo$118b2o$
+120b2o$120bobo$121b2o!
+# NEW BEHAVIOUR c/53 diagonal ship (p53), 10 cells, 1 in 1000 soups (vary it 147 [-B4q ])
+# first seen in soup seed 1695673663980378607
+x = 11, y = 6, rule = B2i34enjyz5kqr6cei/S2-i3-c4eijqz7e8
+2o$2o$7bobo$8bo$8bo$6bo3bo!
+# NEW BEHAVIOUR p18 oscillator, 9 cells, 11 in 1000 soups (vary it 148 [-B4n -B4j +B5y ])
+# first seen in soup seed 13307641050525390625
+x = 5, y = 4, rule = B2i34eqyz5kqry6cei/S2-i3-c4eijqz7e8
+5o$bobo$2bo$2bo!
+[it 150: 149 evals, 69 rejected early, current 59.00, best 61.48, 138s]
+reseed@150 variety 57.28 [ships 26.8 (5), oscillators 2.0 (1), shapes 0.0, still lifes 2.0, soup 2.0, catalysts 1.0, signals 7.0, 1D CA 0.0, replicators 0.0] {collisions 7.0 (124 outcomes), lifespan 2.4 (median 276 gens), ash 9.3 (24 species)} (bad soups: x0.96)
+# NEW SOUP BEHAVIOUR linear growth +14 cells per 16 gens (puffer, rake or gun), 1 in 1000 soups (vary it 150 [-B4z ])
+# soup seed 4207910892961545356 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2i34enjqy5kqr6cei/S2-i3-c4eijqz7e8
+2obob5o3bo$o2b4obobobo$4obobo3b3o$5o3bobo3b2o$ob5o2bobo2bo$b2obo2b2ob
+2obo$8obo3bobo$b8o3b4o$3o4bo2bo2bo$bo2bo2b9o$9bo2b2obo$b3obob3o2b4o$4o
+2b2ob2ob4o$o2bob2obo4b3o$ob3obobo3bob2o$o2b2obo2bob3o!
+# catalyst: eater: c/5 orthogonal ship (p5) (5 cells) + still life (8 cells) -> still life restored, 2 setups (vary it 171 [-S4q ])
+x = 14, y = 4, rule = B2i34enjqyz5kqr6cei/S2-i3-c4eijz7e8
+b2o8bo$o2bo5b2o2bo$o2bo7bo$b2o!
+# NEW BEHAVIOUR p156 oscillator, 8 cells, 9 in 1000 soups (vary it 171 [-S4q ])
+# first seen in soup seed 13475987148782396615
+x = 4, y = 5, rule = B2i34enjqyz5kqr6cei/S2-i3-c4eijz7e8
+bo$obo$o2bo$bobo$2bo!
+# NEW BEHAVIOUR p58 oscillator, 6 cells, 6 in 1000 soups (vary it 173 [+B4c ])
+# first seen in soup seed 16243890637253409143
+x = 3, y = 4, rule = B2i34cenjqyz5kqr6cei/S2-i3-c4eijqz7e8
+bo$3o2$obo!
+it 173 [+B4c ] variety 59.16 [ships 22.8 (4), oscillators 8.2 (3), shapes 0.0, still lifes 1.7, soup 2.0, catalysts 1.0, signals 7.0, 1D CA 0.0, replicators 0.0] {collisions 6.5 (92 outcomes), lifespan 2.3 (median 253 gens), ash 9.4 (25 species)} (bad soups: x0.97)
+       f=0.0000 bad=0.015 cost=0.575M feasible B2i34cenjqyz5kqr6cei/S2-i3-c4eijqz7e8
+[it 175: 174 evals, 83 rejected early, current 59.16, best 61.48, 159s]
+# NEW wick: fuse at 13c/16 along a diagonal wick (both ways), 1 setups (vary it 176 [-B3c -B5r -S4j ])
+x = 164, y = 164, rule = B2i3-c4cenjqyz5kq6cei/S2-i3-c4eiqz7e8
+2o$obo$3bo$2b2o$4b2o$4bobo$7bo$6b2o$8b2o$8bobo$11bo$10b2o$12b2o$12bobo
+$15bo$14b2o$16b2o$16bobo$19bo$18b2o$20b2o$20bobo$23bo$22b2o$24b2o$24bo
+bo$27bo$26b2o$28b2o$28bobo$31bo$30b2o$32b2o$32bobo$35bo$34b2o$36b2o$
+36bobo$39bo$38b2o$40b2o$40bobo$43bo$42b2o$44b2o$44bobo$47bo$46b2o$48b
+2o$48bobo$51bo$50b2o$52b2o$52bobo$55bo$54b2o$56b2o$56bobo$59bo$58b2o$
+60b2o$60bobo$63bo$62b2o$64b2o$64bobo$67bo$66b2o$68b2o$68bobo$71bo$70b
+2o$72b2o$72bobo$75bo$74b2o$76b2o$76bobo$79bo$78b2o$80b2o$80b3o$83bo$
+82b2o$84b2o$84bobo$87bo$86b2o$88b2o$88bobo$91bo$90b2o$92b2o$92bobo$95b
+o$94b2o$96b2o$96bobo$99bo$98b2o$100b2o$100bobo$103bo$102b2o$104b2o$
+104bobo$107bo$106b2o$108b2o$108bobo$111bo$110b2o$112b2o$112bobo$115bo$
+114b2o$116b2o$116bobo$119bo$118b2o$120b2o$120bobo$123bo$122b2o$124b2o$
+124bobo$127bo$126b2o$128b2o$128bobo$131bo$130b2o$132b2o$132bobo$135bo$
+134b2o$136b2o$136bobo$139bo$138b2o$140b2o$140bobo$143bo$142b2o$144b2o$
+144bobo$147bo$146b2o$148b2o$148bobo$151bo$150b2o$152b2o$152bobo$155bo$
+154b2o$156b2o$156bobo$159bo$158b2o$160b2o$160bobo$163bo$162b2o!
+# NEW BEHAVIOUR p80 oscillator, 8 cells, 4 in 1000 soups (vary it 180 [+B4k +B6k ])
+# first seen in soup seed 3777064840087614486
+x = 3, y = 4, rule = B2i34-airtw5kqr6-an/S2-i3-c4eijqz7e8
+2bo$2o$2o$3o!
+# NEW BEHAVIOUR p112 oscillator, 7 cells, 126 in 1000 soups (vary it 181 [-S8 ])
+# first seen in soup seed 7229673135955872688
+x = 4, y = 6, rule = B2i34cenjqyz5kqr6cei/S2-i3-c4eijqz7e
+bo$3o2$3bo$2bo$2bo!
+# NEW wick: fuse at 2c/3 along a diagonal wick (one way), 4 setups (vary it 185 [-B3c +S4w +S5r ])
+x = 164, y = 164, rule = B2i3-c4cenjqyz5kqr6cei/S2-i3-c4eijqwz5r7e8
+2o$obo$3bo$2b2o$4b2o$4bobo$7bo$6b2o$8b2o$8bobo$11bo$10b2o$12b2o$12bobo
+$15bo$14b2o$16b2o$16bobo$19bo$18b2o$20b2o$20bobo$23bo$22b2o$24b2o$24bo
+bo$27bo$26b2o$28b2o$28bobo$31bo$30b2o$32b2o$32bobo$35bo$34b2o$36b2o$
+36bobo$39bo$38b2o$40b2o$40bobo$43bo$42b2o$44b2o$44bobo$47bo$46b2o$48b
+2o$48bobo$51bo$50b2o$52b2o$52bobo$55bo$54b2o$56b2o$56bobo$59bo$58b2o$
+60b2o$60bobo$63bo$62b2o$64b2o$64bobo$67bo$66b2o$68b2o$68bobo$71bo$70b
+2o$72b2o$72bobo$75bo$74b2o$76b2o$76bobo$79bo$78bo$80b2o$80bobo$83bo$
+82b2o$84b2o$84bobo$87bo$86b2o$88b2o$88bobo$91bo$90b2o$92b2o$92bobo$95b
+o$94b2o$96b2o$96bobo$99bo$98b2o$100b2o$100bobo$103bo$102b2o$104b2o$
+104bobo$107bo$106b2o$108b2o$108bobo$111bo$110b2o$112b2o$112bobo$115bo$
+114b2o$116b2o$116bobo$119bo$118b2o$120b2o$120bobo$123bo$122b2o$124b2o$
+124bobo$127bo$126b2o$128b2o$128bobo$131bo$130b2o$132b2o$132bobo$135bo$
+134b2o$136b2o$136bobo$139bo$138b2o$140b2o$140bobo$143bo$142b2o$144b2o$
+144bobo$147bo$146b2o$148b2o$148bobo$151bo$150b2o$152b2o$152bobo$155bo$
+154b2o$156b2o$156bobo$159bo$158b2o$160b2o$160bobo$163bo$162b2o!
+# wick: fuse at c/2 along a diagonal wick (both ways), 7 setups (vary it 185 [-B3c +S4w +S5r ])
+x = 164, y = 164, rule = B2i3-c4cenjqyz5kqr6cei/S2-i3-c4eijqwz5r7e8
+2o$bo$b3o$3bo$4b2o$5bo$5b3o$7bo$8b2o$9bo$9b3o$11bo$12b2o$13bo$13b3o$
+15bo$16b2o$17bo$17b3o$19bo$20b2o$21bo$21b3o$23bo$24b2o$25bo$25b3o$27bo
+$28b2o$29bo$29b3o$31bo$32b2o$33bo$33b3o$35bo$36b2o$37bo$37b3o$39bo$40b
+2o$41bo$41b3o$43bo$44b2o$45bo$45b3o$47bo$48b2o$49bo$49b3o$51bo$52b2o$
+53bo$53b3o$55bo$56b2o$57bo$57b3o$59bo$60b2o$61bo$61b3o$63bo$64b2o$65bo
+$65b3o$67bo$68b2o$69bo$69b3o$71bo$72b2o$73bo$73b3o$75bo$76b2o$77bo$77b
+3o$79bo$80b2o$81bo$79bob3o$83bo$84b2o$85bo$85b3o$87bo$88b2o$89bo$89b3o
+$91bo$92b2o$93bo$93b3o$95bo$96b2o$97bo$97b3o$99bo$100b2o$101bo$101b3o$
+103bo$104b2o$105bo$105b3o$107bo$108b2o$109bo$109b3o$111bo$112b2o$113bo
+$113b3o$115bo$116b2o$117bo$117b3o$119bo$120b2o$121bo$121b3o$123bo$124b
+2o$125bo$125b3o$127bo$128b2o$129bo$129b3o$131bo$132b2o$133bo$133b3o$
+135bo$136b2o$137bo$137b3o$139bo$140b2o$141bo$141b3o$143bo$144b2o$145bo
+$145b3o$147bo$148b2o$149bo$149b3o$151bo$152b2o$153bo$153b3o$155bo$156b
+2o$157bo$157b3o$159bo$160b2o$161bo$161b3o$163bo!
+# NEW BEHAVIOUR p56 oscillator, 8 cells, 2 in 1000 soups (vary it 186 [+S4w +B6n ])
+# first seen in soup seed 4273234089160233104
+x = 3, y = 7, rule = B2i34cenjqyz5kqr6-ak/S2-i3-c4eijqwz7e8
+3o$bo4$bo$3o!
+# NEW catalyst: converter to c/4 diagonal ship (p4) (5 cells): c/4 diagonal ship (p8) (17 cells) + still life (4 cells) -> still life restored + c/4 diagonal ship (p4) (5 cells), 1 setups (vary it 197 [+B4w +B5y -B6c ])
+x = 15, y = 14, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+13b2o$13b2o6$2bo$bobo$5o$2o2b2o$5b2o$4b2o$4bo!
+# NEW catalyst: catalysed reaction: c/4 diagonal ship (p8) (17 cells) + still life (4 cells) -> still life restored + still life (4 cells), 1 setups (vary it 197 [+B4w +B5y -B6c ])
+x = 15, y = 13, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+13b2o$13b2o5$2bo$bobo$5o$2o2b2o$5b2o$4b2o$4bo!
+# catalyst: catalysed reaction: c/4 diagonal ship (p8) (17 cells) + still life (5 cells) -> still life restored + still life (4 cells), 2 setups (vary it 197 [+B4w +B5y -B6c ])
+x = 12, y = 16, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+10b2o$10bo$9b2o7$2bo$bobo$5o$2o2b2o$5b2o$4b2o$4bo!
+# catalyst: catalysed reaction: c/4 diagonal ship (p8) (17 cells) + still life (7 cells) -> still life restored + still life (4 cells), 2 setups (vary it 197 [+B4w +B5y -B6c ])
+x = 16, y = 11, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+14b2o$14bo$12b3o$12bo$2bo$bobo$5o$2o2b2o$5b2o$4b2o$4bo!
+# NEW catalyst: eater: c/4 diagonal ship (p8) (17 cells) + still life (4 cells) -> still life restored, 1 setups (vary it 197 [+B4w +B5y -B6c ])
+x = 14, y = 14, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+12b2o$12b2o6$2bo$bobo$5o$2o2b2o$5b2o$4b2o$4bo!
+# catalyst: eater: c/4 diagonal ship (p8) (17 cells) + still life (5 cells) -> still life restored, 1 setups (vary it 197 [+B4w +B5y -B6c ])
+x = 8, y = 16, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+5b2o$6bo$6b2o7$2bo$bobo$5o$2o2b2o$5b2o$4b2o$4bo!
+# catalyst: eater: c/4 diagonal ship (p8) (17 cells) + still life (7 cells) -> still life restored, 1 setups (vary it 197 [+B4w +B5y -B6c ])
+x = 8, y = 17, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+4bo$4b3o$6bo$6b2o7$2bo$bobo$5o$2o2b2o$5b2o$4b2o$4bo!
+# NEW BEHAVIOUR p48 oscillator, 9 cells, 60 in 1000 soups (vary it 197 [+B4w +B5y -B6c ])
+# first seen in soup seed 9216152115829186902
+x = 3, y = 5, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+2o$obo$2bo$obo$2o!
+# NEW BEHAVIOUR c/4 diagonal ship (p8), 9 cells, 19 in 1000 soups (vary it 197 [+B4w +B5y -B6c ])
+# first seen in soup seed 10507098648996156733
+x = 4, y = 4, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+b3o$3bo$o2bo$3o!
+# new shape c/4 diagonal ship (p4), 8 cells, 2 in 1000 soups (vary it 197 [+B4w +B5y -B6c ])
+# first seen in soup seed 14490227183119897918
+x = 5, y = 3, rule = B2i34-aikrt5kqry6ei/S2-i3-c4eijqz7e8
+b4o$o$3o!
+[it 200: 199 evals, 91 rejected early, current 59.16, best 61.48, 186s]
+reseed@200 variety 57.61 [ships 22.9 (4), oscillators 5.9 (2), shapes 0.0, still lifes 2.0, soup 2.0, catalysts 1.0, signals 7.0, 1D CA 0.0, replicators 0.0] {collisions 6.6 (96 outcomes), lifespan 2.2 (median 244 gens), ash 9.5 (26 species)} (bad soups: x0.97)
+# NEW catalyst: catalysed reaction: 2c/9 orthogonal ship (p18) (14 cells) + still life (4 cells) -> still life restored + still life (4 cells), 1 setups (vary it 200 [-B2i -B3c -B4n ])
+x = 8, y = 16, rule = B3-c4cejqyz5kqr6cei/S2-i3-c4eijqz7e8
+b4o$5o$b4o$2bo11$6b2o$6b2o!
+# catalyst: catalysed reaction: 2c/9 orthogonal ship (p18) (14 cells) + still life (4 cells) -> still life restored + still life (6 cells), 1 setups (vary it 200 [-B2i -B3c -B4n ])
+x = 5, y = 15, rule = B3-c4cejqyz5kqr6cei/S2-i3-c4eijqz7e8
+b4o$5o$b4o$2bo10$b2o$b2o!
+# catalyst: catalysed reaction: 2c/9 orthogonal ship (p18) (14 cells) + still life (4 cells) -> still life restored + still life (8 cells), 1 setups (vary it 200 [-B2i -B3c -B4n ])
+x = 5, y = 16, rule = B3-c4cejqyz5kqr6cei/S2-i3-c4eijqz7e8
+b4o$5o$b4o$2bo11$2o$2o!
+# NEW catalyst: eater: 2c/9 orthogonal ship (p18) (14 cells) + still life (5 cells) -> still life restored, 1 setups (vary it 200 [-B2i -B3c -B4n ])
+x = 9, y = 17, rule = B3-c4cejqyz5kqr6cei/S2-i3-c4eijqz7e8
+5b4o$4b5o$5b4o$6bo11$2bo$3o$o!
+# NEW BEHAVIOUR 2c/9 orthogonal ship (p18), 8 cells, 6 in 1000 soups (vary it 200 [-B2i -B3c -B4n ])
+# first seen in soup seed 16479550025121470232
+x = 3, y = 4, rule = B3-c4cejqyz5kqr6cei/S2-i3-c4eijqz7e8
+3o$o$b2o$b2o!
+# NEW SOUP BEHAVIOUR c/5 orthogonal ship (p5) emitter (gun?): the soup keeps producing it (3 copies seen); without ship deletion the population grows by 105 from gen 300 to 600 (consistent with a gun), 4 in 1000 soups (vary it 200 [-B2i -B3c -B4n ])
+# soup seed 16034425478365541130 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B3-c4cejqyz5kqr6cei/S2-i3-c4eijqz7e8
+ob2o3bo2bo2b3o$2o4bob3o2bobo$2bo4bobo$b2o4b2o2b4o$5bo2bob6o$2o2bobob2o
+b2o$2o2bo4b3o$ob4o2b2ob2o2bo$o5b4obobo$2ob5o3b2ob2o$b3ob2o3b2o2b2o$2o
+3bobo2b2o2b2o$o2b2o2b2ob6o$7o2b7o$2o2bo6bob2o$ob2obo7bobo!
+# NEW wick: fuse at 13c/18 along a diagonal wick (both ways), 5 setups (vary it 202 [-B3c -S4q +S6e ])
+x = 164, y = 164, rule = B2i3-c4cenjqyz5kqr6cei/S2-i3-c4eijz6e7e8
+2o$obo$3bo$2b2o$4b2o$4bobo$7bo$6b2o$8b2o$8bobo$11bo$10b2o$12b2o$12bobo
+$15bo$14b2o$16b2o$16bobo$19bo$18b2o$20b2o$20bobo$23bo$22b2o$24b2o$24bo
+bo$27bo$26b2o$28b2o$28bobo$31bo$30b2o$32b2o$32bobo$35bo$34b2o$36b2o$
+36bobo$39bo$38b2o$40b2o$40bobo$43bo$42b2o$44b2o$44bobo$47bo$46b2o$48b
+2o$48bobo$51bo$50b2o$52b2o$52bobo$55bo$54b2o$56b2o$56bobo$59bo$58b2o$
+60b2o$60bobo$63bo$62b2o$64b2o$64bobo$67bo$66b2o$68b2o$68bobo$71bo$70b
+2o$72b2o$72bobo$75bo$74b2o$76b2o$76bobo$79bo$78bo$80b2o$80bobo$83bo$
+82b2o$84b2o$84bobo$87bo$86b2o$88b2o$88bobo$91bo$90b2o$92b2o$92bobo$95b
+o$94b2o$96b2o$96bobo$99bo$98b2o$100b2o$100bobo$103bo$102b2o$104b2o$
+104bobo$107bo$106b2o$108b2o$108bobo$111bo$110b2o$112b2o$112bobo$115bo$
+114b2o$116b2o$116bobo$119bo$118b2o$120b2o$120bobo$123bo$122b2o$124b2o$
+124bobo$127bo$126b2o$128b2o$128bobo$131bo$130b2o$132b2o$132bobo$135bo$
+134b2o$136b2o$136bobo$139bo$138b2o$140b2o$140bobo$143bo$142b2o$144b2o$
+144bobo$147bo$146b2o$148b2o$148bobo$151bo$150b2o$152b2o$152bobo$155bo$
+154b2o$156b2o$156bobo$159bo$158b2o$160b2o$160bobo$163bo$162b2o!
+# NEW wick: fuse at c/10 along a diagonal wick (both ways), 2 setups (vary it 202 [-B3c -S4q +S6e ])
+x = 164, y = 164, rule = B2i3-c4cenjqyz5kqr6cei/S2-i3-c4eijz6e7e8
+2o$obo$3bo$2b2o$4b2o$4bobo$7bo$6b2o$8b2o$8bobo$11bo$10b2o$12b2o$12bobo
+$15bo$14b2o$16b2o$16bobo$19bo$18b2o$20b2o$20bobo$23bo$22b2o$24b2o$24bo
+bo$27bo$26b2o$28b2o$28bobo$31bo$30b2o$32b2o$32bobo$35bo$34b2o$36b2o$
+36bobo$39bo$38b2o$40b2o$40bobo$43bo$42b2o$44b2o$44bobo$47bo$46b2o$48b
+2o$48bobo$51bo$50b2o$52b2o$52bobo$55bo$54b2o$56b2o$56bobo$59bo$58b2o$
+60b2o$60bobo$63bo$62b2o$64b2o$64bobo$67bo$66b2o$68b2o$68bobo$71bo$70b
+2o$72b2o$72bobo$75bo$74b2o$76b2o$76bobo$79bo$78b2o$81bo$80bobo$83bo$
+82b2o$84b2o$84bobo$87bo$86b2o$88b2o$88bobo$91bo$90b2o$92b2o$92bobo$95b
+o$94b2o$96b2o$96bobo$99bo$98b2o$100b2o$100bobo$103bo$102b2o$104b2o$
+104bobo$107bo$106b2o$108b2o$108bobo$111bo$110b2o$112b2o$112bobo$115bo$
+114b2o$116b2o$116bobo$119bo$118b2o$120b2o$120bobo$123bo$122b2o$124b2o$
+124bobo$127bo$126b2o$128b2o$128bobo$131bo$130b2o$132b2o$132bobo$135bo$
+134b2o$136b2o$136bobo$139bo$138b2o$140b2o$140bobo$143bo$142b2o$144b2o$
+144bobo$147bo$146b2o$148b2o$148bobo$151bo$150b2o$152b2o$152bobo$155bo$
+154b2o$156b2o$156bobo$159bo$158b2o$160b2o$160bobo$163bo$162b2o!
+# NEW catalyst: catalysed reaction: c/6 diagonal ship (p6) (8 cells) + still life (4 cells) -> still life restored + still life (4 cells) + still life (4 cells), 2 setups (vary it 208 [+B6n ])
+x = 11, y = 10, rule = B2i34cenjqyz5kqr6-ak/S2-i3-c4eijqz7e8
+9b2o$9b2o6$b3o$b3o$2o!
+# NEW wick: fuse at 5c/8 along a diagonal wick (both ways), 2 setups (vary it 214 [-S2k -B3c ])
+x = 164, y = 164, rule = B2i3-c4cenjqyz5kqr6cei/S2-ik3-c4eijqz7e8
+2o$obo$3bo$2b2o$4b2o$4bobo$7bo$6b2o$8b2o$8bobo$11bo$10b2o$12b2o$12bobo
+$15bo$14b2o$16b2o$16bobo$19bo$18b2o$20b2o$20bobo$23bo$22b2o$24b2o$24bo
+bo$27bo$26b2o$28b2o$28bobo$31bo$30b2o$32b2o$32bobo$35bo$34b2o$36b2o$
+36bobo$39bo$38b2o$40b2o$40bobo$43bo$42b2o$44b2o$44bobo$47bo$46b2o$48b
+2o$48bobo$51bo$50b2o$52b2o$52bobo$55bo$54b2o$56b2o$56bobo$59bo$58b2o$
+60b2o$60bobo$63bo$62b2o$64b2o$64bobo$67bo$66b2o$68b2o$68bobo$71bo$70b
+2o$72b2o$72bobo$75bo$74b2o$76b2o$76bobo$79bo$78b2o$79b3o$80bobo$83bo$
+82b2o$84b2o$84bobo$87bo$86b2o$88b2o$88bobo$91bo$90b2o$92b2o$92bobo$95b
+o$94b2o$96b2o$96bobo$99bo$98b2o$100b2o$100bobo$103bo$102b2o$104b2o$
+104bobo$107bo$106b2o$108b2o$108bobo$111bo$110b2o$112b2o$112bobo$115bo$
+114b2o$116b2o$116bobo$119bo$118b2o$120b2o$120bobo$123bo$122b2o$124b2o$
+124bobo$127bo$126b2o$128b2o$128bobo$131bo$130b2o$132b2o$132bobo$135bo$
+134b2o$136b2o$136bobo$139bo$138b2o$140b2o$140bobo$143bo$142b2o$144b2o$
+144bobo$147bo$146b2o$148b2o$148bobo$151bo$150b2o$152b2o$152bobo$155bo$
+154b2o$156b2o$156bobo$159bo$158b2o$160b2o$160bobo$163bo$162b2o!
+# catalyst: eater: c/4 diagonal ship (p4) (5 cells) + still life (4 cells) -> still life restored, 2 setups (vary it 218 [-B3q ])
+x = 10, y = 9, rule = B2i3-q4cenjqyz5kqr6cei/S2-i3-c4eijqz7e8
+8b2o$8b2o5$bo$b2o$obo!
+# catalyst: eater: c/6 diagonal ship (p6) (6 cells) + still life (6 cells) -> still life restored, 2 setups (vary it 218 [-B3q ])
+x = 11, y = 12, rule = B2i3-q4cenjqyz5kqr6cei/S2-i3-c4eijqz7e8
+o$o$3o$bo6$9b2o$8bobo$8b2o!
+# NEW BEHAVIOUR p28 oscillator, 6 cells, 35 in 1000 soups (vary it 224 [-S4i -B3k ])
+# first seen in soup seed 9151714035941115295
+x = 3, y = 5, rule = B2i3-k4cenjqyz5kqr6cei/S2-i3-c4ejqz7e8
+bo$bo2$3o$bo!
+[it 225: 224 evals, 101 rejected early, current 57.61, best 61.48, 211s]
+# NEW BEHAVIOUR p116 oscillator, 71 cells, 1 in 1000 soups (vary it 231 [-B4z ])
+# first seen in soup seed 17609755239625363570
+x = 69, y = 58, rule = B2i34cenjqy5kqr6cei/S2-i3-c4eijqz7e8
+25bo$24bobo$24bobo$25bo3$50b2o$50b2o3$17b2o$16bo2bo23b2o$17b2o24b2o3$
+45bo$44bobo$44bobo$4b2o39bo$3bo2bo$4b2o2$19bo$18b3o$19bo3$6bobo$8b2o$
+6bobo2$2o$2o10$67b2o$67b2o2$57b2o$57b2o7b2o$23b2o41b2o$12b2o9b2o$12b2o
+7$48b2o$48b2o!
+# NEW BEHAVIOUR p174 oscillator, 39 cells, 1 in 1000 soups (vary it 241 [+B4w ])
+# first seen in soup seed 6058490445438755993
+x = 44, y = 39, rule = B2i34-aikrt5kqr6cei/S2-i3-c4eijqz7e8
+30b2o$30b2o12$41bobo$12bo27b2o$11bobo27bobo$11bobo$12bo9$12b3o$12b3o$
+12b3o4$bo$obo$obo19bo$bo20bo$20b2ob2o$22bo$22bo!
+# new shape c/5 orthogonal ship (p5), 6 cells, 250 in 1000 soups (vary it 246 [-B3q -S4z +S5q ])
+# first seen in soup seed 7146275281735793934
+x = 4, y = 5, rule = B2i3-q4cenjqyz5kqr6cei/S2-i3-c4eijq5q7e8
+bobo2$obo2$bobo!
+# NEW BEHAVIOUR p27 oscillator, 8 cells, 11 in 1000 soups (vary it 246 [-B3q -S4z +S5q ])
+# first seen in soup seed 16291010150753437879
+x = 3, y = 3, rule = B2i3-q4cenjqyz5kqr6cei/S2-i3-c4eijq5q7e8
+3o$obo$3o!
+# NEW BEHAVIOUR 3c/47 orthogonal ship (p94), 7 cells, 3 in 1000 soups (vary it 246 [-B3q -S4z +S5q ])
+# first seen in soup seed 11881249190496843696
+x = 5, y = 4, rule = B2i3-q4cenjqyz5kqr6cei/S2-i3-c4eijq5q7e8
+bobo$o$bo2bo$3b2o!
+# NEW BEHAVIOUR p26 oscillator, 8 cells, 56 in 1000 soups (vary it 247 [+B5i -B4n ])
+# first seen in soup seed 5587749882663816260
+x = 4, y = 5, rule = B2i34cejqyz5ikqr6cei/S2-i3-c4eijqz7e8
+2b2o$o$o2bo$o$2b2o!
+# NEW BEHAVIOUR p78 oscillator, 58 cells, 1 in 1000 soups (vary it 247 [+B5i -B4n ])
+# first seen in soup seed 5572192662645195861
+x = 49, y = 37, rule = B2i34cejqyz5ikqr6cei/S2-i3-c4eijqz7e8
+3b2o$3b2o5$2o$2o4$15b2o$15b2o2$b2o$b2o20bo13b3o$22bo12bobo$23b2o12b3o$
+25bo$25bobo$18b2o6bo$18b2o3$15b2o$15b2o25b2o$41bo2bo$42b2o4$39bo$38bob
+o$38bobo$39bo6b2o$45bo2bo$46b2o!
+[it 250: 249 evals, 111 rejected early, current 57.61, best 61.48, 236s]
+reseed@250 variety 59.38 [ships 23.2 (4), oscillators 8.2 (3), shapes 0.0, still lifes 1.9, soup 2.0, catalysts 1.0, signals 7.0, 1D CA 0.0, replicators 0.0] {collisions 6.6 (96 outcomes), lifespan 2.3 (median 254 gens), ash 9.5 (26 species)} (bad soups: x0.96)
+best variety 61.48 [ships 29.6 (6), oscillators 2.0 (1), shapes 0.0, still lifes 2.0, soup 2.0, catalysts 1.5, signals 6.0, 1D CA 0.0, replicators 0.0] {collisions 7.0 (127 outcomes), lifespan 2.5 (median 307 gens), ash 10.1 (32 species)} (bad soups: x0.98)
+      f=0.0000 bad=0.010 cost=0.642M feasible B2i34ceknjy5kr/S2-i34ejqz7e

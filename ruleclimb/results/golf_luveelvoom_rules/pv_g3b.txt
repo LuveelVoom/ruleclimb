@@ -1,0 +1,68 @@
+census f=0.0000 bad=0.010 cost=0.058M feasible B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+# NEW BEHAVIOUR p7 oscillator, 8 cells, 302 in 1000 soups (census)
+# first seen in soup seed 6485274418266381604
+x = 3, y = 3, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+3o$obo$3o!
+# NEW BEHAVIOUR c/2 orthogonal ship (p2), 5 cells, 105 in 1000 soups (census)
+# first seen in soup seed 9224576012460548753
+x = 2, y = 3, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+2o$o$2o!
+# NEW BEHAVIOUR p56 oscillator, 5 cells, 102 in 1000 soups (census)
+# first seen in soup seed 3613296196491888353
+x = 4, y = 3, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+o$o2bo$b2o!
+# NEW BEHAVIOUR p116 oscillator, 12 cells, 66 in 1000 soups (census)
+# first seen in soup seed 12847529282287841109
+x = 10, y = 10, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+2bo$3bo$o$bo4bo$5bo$4bo$3bo4bo$9bo$6bo$7bo!
+# NEW BEHAVIOUR p4 oscillator, 5 cells, 51 in 1000 soups (census)
+# first seen in soup seed 1730121921792382045
+x = 3, y = 3, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+b2o$2o$2bo!
+# NEW BEHAVIOUR c/4 diagonal ship (p4), 6 cells, 49 in 1000 soups (census)
+# first seen in soup seed 13970695893788866300
+x = 3, y = 4, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+bo$3o$2bo$bo!
+# new shape c/4 diagonal ship (p4), 5 cells, 37 in 1000 soups (census)
+# first seen in soup seed 3325870899671831680
+x = 3, y = 3, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+2o$obo$o!
+# NEW BEHAVIOUR 3c/14 diagonal ship (p14), 7 cells, 16 in 1000 soups (census)
+# first seen in soup seed 14054459429455093525
+x = 3, y = 4, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+b2o$obo$2o$o!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~16 cells; never settles: aperiodic, or a period > 60), 2 in 1000 soups (census)
+# soup seed 2270027719829018541 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+2o4bobob3obo$2obob2o2bo$4obo4bo$4bo2bobo4b2o$2obo2b2ob3o2b2o$b3obo2bob
+2obobo$o3b2obob2ob3o$b3obo2b2obobobo$2o2b5obob4o$2bobob3o2b2o$8bo3b2ob
+o$3ob3ob4ob2o$5ob3o2b3obo$ob2obo3bobob2o$3bo3b2o4b2o$4obobo5bo!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~32 cells; never settles: aperiodic, or a period > 60), 8 in 1000 soups (census)
+# soup seed 17834230256202803450 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+3obo2bo5b3o$2ob7ob2obo$bo4b4ob3o$ob6ob5o$obo2b2ob3o2bobo$ob5obobo3b2o$
+o2b8o4bo$2b5o2bo2b2o$b3o2bob2ob3o$2bobo2bobo4bo$5o3bo4b2o$7o2bo3bo$2ob
+5o3b3o$2obo2b2o2bo2b3o$4ob2obobo2bo$2bobo4bob3obo!
+probe library: 4 ships, 0 still lifes
+  ship     105  c/2 orthogonal ship (p2) (5 cells)
+  ship      49  c/4 diagonal ship (p4) (6 cells)
+  ship      37  c/4 diagonal ship (p4) (5 cells)
+  ship      16  3c/14 diagonal ship (p14) (12 cells)
+# NEW wick: fuse at c/1 along a orthogonal wick (both ways), 16 setups (probe)
+x = 163, y = 4, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+79bo$obobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobo
+bobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobo
+bobobobobobobobobobobobobobo$3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3o
+b3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob3ob
+3ob3ob3ob3o$obobobobobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobobobobobobobobobobo!
+# NEW fossil: p116 oscillator (33 cells) in the ash, first in soup seed 5981013388779603395, 1 in 1000 soups (probe)
+x = 10, y = 23, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+2bo3bobo$2bo2bobobo$2o6bo$3bo2bo2bo$4bo3bo$bo3bo$o2bo2bo$bo6b2o$obobo
+2bo$bobo3bo11$3bo$3bo$3bo!
+# fossil: p116 oscillator (32 cells) in the ash, first in soup seed 16453902731370878348, 1 in 1000 soups (probe)
+x = 12, y = 22, rule = B2e3-ckqy4ajq5c6n7c/S2-n3cery4kjqy5akjry6-ea7e8
+bo$2bo9$3bo$bo2bo$2bo$o3bo2bo$bobo2b3o$5b3o$4b3o$3b3o2bobo$4bo2bo3bo$
+9bo$7bo2bo$8bo!
+probe: 0 catalytic reactions, 1 wicks tested -> 1 signals/fuses, 2 fossils, 0 replicators; 2.4s

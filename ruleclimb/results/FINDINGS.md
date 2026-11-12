@@ -101,6 +101,11 @@ See forum_variety/README.md. Reply counts are barely predictable from soup behav
 v1 → v4 removes one-off oscillators, debris-pile collisions, per-shape catalyst kinds, confined rules, bad-soup
 rules, fluke soup behaviours and rare library objects; top rules now all have several soup-common ships.
 
+## Golfing LuveelVoom's rules (2026-11-11)
+See golf_luveelvoom_rules/README.md. From B34cejkny5k/S2-i34ejqz7e: B2i3-kq4ikjqywz5ikjqr6k/S2-i34ijqwz5ny6i7e8 with a
+soup-common c/23 diagonal ship, and B2i34ceknjy5kr/S2-i34ejqz7e with a reusable c diagonal signal. From B2e3-k4a/S23r4a8:
+a common c/5 diagonal ship, and a rule with common p56 and p116 oscillators.
+
 ## Checks
 
 1. All knightships in "Common small knightships" were also checked with the original engine.

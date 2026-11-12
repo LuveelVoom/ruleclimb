@@ -1,0 +1,148 @@
+census f=0.0000 bad=0.061 cost=1.596M feasible B2e3-k4a/S23r4a8
+# NEW BEHAVIOUR c/2 orthogonal ship (p2), 5 cells, 2344 in 1000 soups (census)
+# first seen in soup seed 6485274418266381604
+x = 2, y = 3, rule = B2e3-k4a/S23r4a8
+2o$o$2o!
+# NEW BEHAVIOUR c/4 diagonal ship (p4), 5 cells, 1005 in 1000 soups (census)
+# first seen in soup seed 16569280729344520590
+x = 3, y = 3, rule = B2e3-k4a/S23r4a8
+b2o$obo$2bo!
+# NEW BEHAVIOUR p33 oscillator, 16 cells, 165 in 1000 soups (census)
+# first seen in soup seed 16242836318811581865
+x = 6, y = 6, rule = B2e3-k4a/S23r4a8
+b4o$o4bo$o4bo$o4bo$o4bo$b4o!
+# NEW BEHAVIOUR c/2 orthogonal ship (p6), 8 cells, 145 in 1000 soups (census)
+# first seen in soup seed 15299294531567101911
+x = 5, y = 6, rule = B2e3-k4a/S23r4a8
+3bo$o3bo$4bo$4bo$o3bo$3bo!
+# NEW BEHAVIOUR p10 oscillator, 4 cells, 56 in 1000 soups (census)
+# first seen in soup seed 8096942114238918328
+x = 4, y = 4, rule = B2e3-k4a/S23r4a8
+bo$o$3bo$2bo!
+# NEW BEHAVIOUR c/2 orthogonal ship (p4), 9 cells, 22 in 1000 soups (census)
+# first seen in soup seed 4705121051053584697
+x = 4, y = 6, rule = B2e3-k4a/S23r4a8
+b2o$o$obo$o$o$bobo!
+# NEW BEHAVIOUR p4 oscillator, 8 cells, 4 in 1000 soups (census)
+# first seen in soup seed 468260062404780085
+x = 4, y = 4, rule = B2e3-k4a/S23r4a8
+o2bo$o2bo$o2bo$o2bo!
+# NEW BEHAVIOUR p48 oscillator, 12 cells, 2 in 1000 soups (census)
+# first seen in soup seed 16841885379046078447
+x = 6, y = 6, rule = B2e3-k4a/S23r4a8
+2b4o$bo3bo$o$o2bo$o$2o!
+# NEW BEHAVIOUR p66 oscillator, 34 cells, 1 in 1000 soups (census)
+# first seen in soup seed 9090136908565544647
+x = 90, y = 57, rule = B2e3-k4a/S23r4a8
+55bo$54bo3$15bo$14bo15bo$29bo9$b4o$o4bo$o4bo$o4bo$o4bo$b4o2$88bo$89bo
+2$82bo$81bo3$16bo$15bo8$11bo$10bo2$72bo$73bo13$bo$o!
+# new shape c/2 orthogonal ship (p4), 12 cells, 1 in 1000 soups (census)
+# first seen in soup seed 12707370253976334063
+x = 8, y = 5, rule = B2e3-k4a/S23r4a8
+3b2o$b2o2b2o$o6bo$4b2obo$o!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~128 cells; never settles: aperiodic, or a period > 60), 7 in 1000 soups (census)
+# soup seed 3080963983334996679 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2e3-k4a/S23r4a8
+2b2obo2b2obo2b2o$2b2obob3o3b3o$b6obo2bobobo$5bob2o2b2o2bo$4b3ob2o3bobo
+$2bo2bo2b2o2bobo$bo2bo2bobob3o$b4obob2o2b4o$ob2obob2ob3obo$2bo2bob4o2b
+obo$obo3b2o2b3o2bo$o2b2o5b2ob2o$ob4o6bob2o$obo2bo5bo3bo$4obob5obobo$2b
+3obo2bobob3o!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~256 cells; never settles: aperiodic, or a period > 60), 2 in 1000 soups (census)
+# soup seed 3748041170171934518 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2e3-k4a/S23r4a8
+2b2ob7o2b2o$b5ob2ob4o$ob4o3bo2b3o$2o3bobo2b2o$bo3b2o2b4o$2bobobobo4b3o
+$4o2b2obo2b4o$6obo4b2obo$2obobob3o2bob2o$bobo2bobo5bo$bob2ob2o4b3o$2o
+2b5o2b2o$2b2obob2o4bo$2bo2b3obob3o$b2obob2o2bobo$3ob2obo2b4obo!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~32 cells; never settles: aperiodic, or a period > 60), 11 in 1000 soups (census)
+# soup seed 15354303344209105916 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2e3-k4a/S23r4a8
+2o2bob3o2b3o$3b2o4bo3bobo$5obo6bobo$o2bob3o5b3o$2o2b2obo3b3o$2ob3o2bob
+obo2bo$2bo5bo$b4o3b3obobo$bo3bo4b2ob3o$bo4bo3bobo2bo$2ob2obobo2b3obo$
+2ob4obo2b3obo$3obo2b3ob3obo$4ob7ob2o$6o2b2o4b2o$2obobob2o4b3o!
+# NEW SOUP BEHAVIOUR persistent bounded active region (~64 cells; never settles: aperiodic, or a period > 60), 10 in 1000 soups (census)
+# soup seed 9016151524459764997 (the soup is below; run it in Golly)
+x = 16, y = 16, rule = B2e3-k4a/S23r4a8
+b2obobo2bo3bobo$2obobobob5obo$bobo3bo2bobo$bob5o2bobob2o$bo3bo2bobo3b
+2o$o3bob3o2b2obo$4o2bo3bo4bo$3bob2o3b2ob3o$b4o5b4obo$obo3b2obo3bo$2o4b
+o2bob5o$5o2b4o2b2o$3ob3ob2o2b2obo$2obo2b5o$b3ob3o2b2o2bo$bobo2b2o7bo!
+probe library: 4 ships, 1 still lifes
+  ship    2344  c/2 orthogonal ship (p2) (5 cells)
+  ship    1005  c/4 diagonal ship (p4) (5 cells)
+  ship     145  c/2 orthogonal ship (p6) (14 cells)
+  ship      22  c/2 orthogonal ship (p4) (9 cells)
+  still     10  still life (6 cells)
+# NEW fossil: p66 oscillator (152 cells) in the ash, first in soup seed 12763538205667368130, 1 in 1000 soups (probe)
+x = 120, y = 116, rule = B2e3-k4a/S23r4a8
+74bo$73bo18$92bo$91bo2$95bo23bo$94bo23bo5$27bo$26bo3$69bo$68bo4$66bo
+27bo$65bo29bo$101bo$102bo4$116b2o$31bo86bo$30bo85bo$117b2o$93bo$93bo$
+93bo3$9bo$8bo33bo32bo$43bo7bo24bo$50bo$63bo$64bo3$24bo2bo21bo$20b3o6b
+3o18bo$19bo2bo6bo2bo$19bo2bo6bo2bo$13bo5b3o3b2o3b3o$12bo10b2o2b2o$18bo
+4bo4bo4bo$22bo6bo$22bo6bo$18bo4bo4bo4bo$23b2o2b2o44bo$19b3o3b2o3b3o6bo
+34bo$19bo2bo6bo2bo5bo$19bo2bo6bo2bo17bo$20b3o6b3o19bo$24bo2bo7$3b2o35b
+o$2bo2bo18bo14bo$bo4bo17bo$o6bo16bo$o6bo$bo4bo58bo$2bo2bo58bo$3b2o15$
+43bo45bo$44bo43bo2$57bo$56bo4bo$62bo2$96bo$95bo$63bo$62bo!
+# fossil: p66 oscillator (113 cells) in the ash, first in soup seed 17808313077067578627, 1 in 1000 soups (probe)
+x = 102, y = 98, rule = B2e3-k4a/S23r4a8
+50bo$51bo2$55bo$56bo24bo$82bo3$95b4o$93b8o$93bob4obo$92b10o$92b4o2b4o$
+92b4o2b4o$92b10o$93bob4obo$93b8o$95b4o9$62bo$61bo10$66bo$65bo3$63bo$
+18bo43bo$17bo5$83bo$84bo6$65bo$64bo2$30bo$29bo11$17bobo55bo$17bo2bo53b
+o$18bobo14$3bo$4bo4$38bo$bo35bo$o22bobo$22bo3bo3$3b3o!
+# fossil: p33 oscillator (112 cells) in the ash, first in soup seed 17303919613019286344, 1 in 1000 soups (probe)
+x = 44, y = 46, rule = B2e3-k4a/S23r4a8
+6bo2bo$2b3o6b3o$bo2bo6bo2bo$bo2bo6bo2bo$b3o3b2o3b3o$5b2o2b2o$o4bo4bo4b
+o$4bo6bo$4bo6bo$o4bo4bo4bo$5b2o2b2o$b3o3b2o3b3o$bo2bo6bo2bo$bo2bo6bo2b
+o$2b3o6b3o$6bo2bo17$36b2o$36b2o$32bo3b2o3bo$33bo6bo2$35b4o$30b3o2bo2bo
+2b3o$30b3o2bo2bo2b3o$35b4o2$33bo6bo$32bo3b2o3bo$36b2o$36b2o!
+# fossil: p66 oscillator (103 cells) in the ash, first in soup seed 12692607375543001925, 1 in 1000 soups (probe)
+x = 76, y = 82, rule = B2e3-k4a/S23r4a8
+23bo$22bo11$46bo$45bo2$48bo$49bo$17b4o$15b8o$15bob4obo$14b10o$14b4o2b
+4o$14b4o2b4o31bo$14b10o32bo$15bob4obo$15b8o$17b4o32bo$54bo4$7b2o$7bo$
+9bo$8b2o2$54bo$54bo$54bo7$16bo$15bo9$74bo$75bo7$3o9$23b3o8$9bo$10bo!
+# fossil: p66 oscillator (92 cells) in the ash, first in soup seed 11766040172284468773, 1 in 1000 soups (probe)
+x = 68, y = 74, rule = B2e3-k4a/S23r4a8
+35b2o$33b6o$31b2o2b2o2b2o$31bobo4bobo$30bob2o4b2obo$30bo10bo$29b3o8b3o
+$29b3o8b3o$30bo10bo$30bob2o4b2obo$31bobo4bobo$31b2o2b2o2b2o$33b6o$35b
+2o15$57bo$56bo2$25bo41bo$24bo41bo6$43bo3bo12bo$42bo5bo10bo9$43bo$44bo
+4$37bo$38bo8$26bo$25bo$bo$o4bo$4bo20bo7bo$26bo5bo5$12bo$11bo!
+# fossil: p66 oscillator (89 cells) in the ash, first in soup seed 3501772840815214914, 1 in 1000 soups (probe)
+x = 53, y = 100, rule = B2e3-k4a/S23r4a8
+51bo$50bo25$9bo$10bo6$bo$o5$25bo$26bo3$42bo2bo$38b3o6b3o$37bo2bo6bo2bo
+$37bo2bo6bo2bo$37b3o3b2o3b3o$16bo14bo9b2o2b2o$17bo12bo5bo4bo4bo4bo$40b
+o6bo$40bo6bo$36bo4bo4bo4bo$19bo21b2o2b2o$20bo16b3o3b2o3b3o$37bo2bo6bo
+2bo$37bo2bo6bo2bo$38b3o6b3o$42bo2bo2$4bo$3bo4$52bo$52bo$52bo31$49bo$
+50bo!
+# fossil: p66 oscillator (86 cells) in the ash, first in soup seed 9090136908565544647, 1 in 1000 soups (probe)
+x = 95, y = 57, rule = B2e3-k4a/S23r4a8
+59bo$60bo3$19bo$20bo13bo$35bo4$6bo2bo$2b3o6b3o$bo2bo6bo2bo$bo2bo6bo2bo
+$b3o3b2o3b3o$5b2o2b2o$o4bo4bo4bo$4bo6bo$4bo6bo$o4bo4bo4bo$5b2o2b2o$b3o
+3b2o3b3o$bo2bo6bo2bo79bo$bo2bo6bo2bo78bo$2b3o6b3o$6bo2bo76bo$87bo3$20b
+o$21bo8$15bo$16bo2$78bo$77bo13$5bo$6bo!
+# fossil: p66 oscillator (85 cells) in the ash, first in soup seed 9197332285200165027, 1 in 1000 soups (probe)
+x = 59, y = 56, rule = B2e3-k4a/S23r4a8
+27b2o$25b6o$24bob4obo$23bobo4bobo$23b2ob4ob2o$22b3obo2bob3o$22b3obo2bo
+b3o$23b2ob4ob2o$23bobo4bobo$24bob4obo$25b6o$27b2o8$14bo$15bo3$58bo$57b
+o9$14bo$13bo6$17bo$16bo3$25bo$26bo3$6bo$7bo2$o$bo3$40b3o!
+# fossil: p66 oscillator (84 cells) in the ash, first in soup seed 10335824086993891335, 1 in 1000 soups (probe)
+x = 58, y = 96, rule = B2e3-k4a/S23r4a8
+2bo$bo6$bo$o19$46bo$45bo20$42bo13bo$31bo11bo13bo$30bo11$15bo$14bo2$57b
+o$56bo6$50bo$49bo2$56bo$55bo7$41b2o$39b6o$37b2o2b2o2b2o$37bobo4bobo$
+36bob2o4b2obo$36bo10bo$35b3o8b3o$35b3o8b3o$36bo10bo$36bob2o4b2obo$37bo
+bo4bobo$37b2o2b2o2b2o$39b6o$41b2o!
+# fossil: p66 oscillator (82 cells) in the ash, first in soup seed 17198193209021074278, 1 in 1000 soups (probe)
+x = 110, y = 104, rule = B2e3-k4a/S23r4a8
+45b2o$47bo$45bo$46b2o13$67b2o2$67b2o$65bo4bo$64bo6bo$66b4o$61bobo2bo2b
+o2bobo$61bobo2bo2bo2bobo$66b4o$64bo6bo$65bo4bo$67b2o2$67b2o17$66bo$67b
+o11$105b3o2$23b3o2$108bo$109bo8$83bo$84bo2$o52b3o$bo7$8bo$9bo28bobo15b
+o$37bo2bo16bo$37bobo2$68bobo$68bo2bo$12bo56bobo$11bo9$36bo$35bo$49bo$
+49bo$49bo!
+# fossil: p66 oscillator (78 cells) in the ash, first in soup seed 12388598865060486309, 1 in 1000 soups (probe)
+x = 38, y = 49, rule = B2e3-k4a/S23r4a8
+31bo$32bo5$36bo$37bo16$37bo$36bo3$bo$o5$29bo2b2o2bo$10bo17b10o$9bo19bo
+b4obo$29b2o4b2o$28b3o4b3o$28b3o4b3o$29b2o4b2o$29bob4obo$18bo9b10o$19bo
+9bo2b2o2bo3$o$obo$obo$2bo!
+# fossil: p66 oscillator (72 cells) in the ash, first in soup seed 2947324127977840379, 1 in 1000 soups (probe)
+x = 27, y = 31, rule = B2e3-k4a/S23r4a8
+17bo2bo$13b3o6b3o$12bo2bo6bo2bo$12bo2bo6bo2bo$12b3o3b2o3b3o$16b2o2b2o$
+11bo4bo4bo4bo$15bo6bo$15bo6bo$11bo4bo4bo4bo$16b2o2b2o$12b3o3b2o3b3o$
+12bo2bo6bo2bo$12bo2bo6bo2bo$13b3o6b3o$17bo2bo6$bo$o7$15bo$14bo!
+probe: 0 catalytic reactions, 1 wicks tested -> 0 signals/fuses, 12 fossils, 0 replicators; 1.7s

@@ -1,0 +1,115 @@
+census f=0.0000 bad=0.000 cost=0.074M feasible B3ai4-z5-n7e/S2-a3-e4n
+# NEW BEHAVIOUR c/2 orthogonal ship (p4), 7 cells, 581 in 1000 soups (census)
+# first seen in soup seed 16242836318811581865
+x = 3, y = 4, rule = B3ai4-z5-n7e/S2-a3-e4n
+bo$3o$b2o$2bo!
+# NEW BEHAVIOUR c/4 diagonal ship (p4), 5 cells, 321 in 1000 soups (census)
+# first seen in soup seed 14849590096423648672
+x = 3, y = 3, rule = B3ai4-z5-n7e/S2-a3-e4n
+2o$b2o$2bo!
+# NEW BEHAVIOUR p16 oscillator, 24 cells, 49 in 1000 soups (census)
+# first seen in soup seed 2194783575121869367
+x = 12, y = 12, rule = B3ai4-z5-n7e/S2-a3-e4n
+5bo$4bobo$3bo3bo$2bo4bo$bo6b2o$o9bo$bo9bo$2b2o6bo$4bo4bo$4bo3bo$5bobo$
+6bo!
+# NEW BEHAVIOUR c/5 orthogonal ship (p5), 6 cells, 40 in 1000 soups (census)
+# first seen in soup seed 15156078056928238632
+x = 3, y = 5, rule = B3ai4-z5-n7e/S2-a3-e4n
+bo$obo$bo$bo$bo!
+probe library: 3 ships, 4 still lifes
+  ship     581  c/2 orthogonal ship (p4) (7 cells)
+  ship     321  c/4 diagonal ship (p4) (6 cells)
+  ship      40  c/5 orthogonal ship (p5) (8 cells)
+  still    218  still life (24 cells)
+  still    149  still life (10 cells)
+  still     25  still life (4 cells)
+  still      6  still life (6 cells)
+# NEW wick: fuse at c/1 along a diagonal wick (both ways), 7 setups (probe)
+x = 41, y = 41, rule = B3ai4-z5-n7e/S2-a3-e4n
+o$bo$2bo$3bo$4bo$5bo$6bo$7bo$8bo$9bo$10bo$11bo$12bo$13bo$14bo$15bo$16b
+o$17bo$18bo2$20bo$21bo$22bo$23bo$24bo$25bo$26bo$27bo$28bo$29bo$30bo$
+31bo$32bo$33bo$34bo$35bo$36bo$37bo$38bo$39bo$40bo!
+# NEW wick: fuse at c/1 along a orthogonal wick (both ways), 12 setups (probe)
+x = 205, y = 3, rule = B3ai4-z5-n7e/S2-a3-e4n
+101bo$bob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob
+2o$obo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bob
+o2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bob
+o2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 15 setups (probe)
+x = 123, y = 3, rule = B3ai4-z5-n7e/S2-a3-e4n
+59bo$b2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob
+2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2ob2o$o2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo
+2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo2bo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 14 setups (probe)
+x = 246, y = 3, rule = B3ai4-z5-n7e/S2-a3-e4n
+119bo$2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob
+2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2b
+ob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o
+2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o2bob2o$2obo2b2obo2b2obo2b2obo2b2ob
+o2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b
+2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo
+2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2obo2b2o
+bo2b2obo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 18 setups (probe)
+x = 164, y = 3, rule = B3ai4-z5-n7e/S2-a3-e4n
+79bo$2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o
+2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b
+2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o$2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o
+2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b
+2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o2b2o!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 8 setups (probe)
+x = 82, y = 3, rule = B3ai4-z5-n7e/S2-a3-e4n
+39bo$bobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobo$obobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobobobobobobobo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 9 setups (probe)
+x = 164, y = 3, rule = B3ai4-z5-n7e/S2-a3-e4n
+2bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bobobo3bo3bo
+3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo$bobobobobobobob
+obobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobob
+obobobobo$o3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3b
+o3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo3bo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 12 setups (probe)
+x = 205, y = 3, rule = B3ai4-z5-n7e/S2-a3-e4n
+2b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b
+2o3b2o3b2o4bo3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o3b2o
+3b2o3b2o3b2o3b2o3b2o3b2o$bo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bo
+bo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bo
+bo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bobo2bo
+bo2bobo2bobo2bobo2bo$o4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo
+4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo
+4bo!
+# wick: fuse at c/1 along a orthogonal wick (both ways), 22 setups (probe)
+x = 205, y = 4, rule = B3ai4-z5-n7e/S2-a3-e4n
+101bo$3bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo
+4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo$b2obob2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2ob
+ob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obob2obo$o4bo4bo4bo4bo
+4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo
+4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo4bo!
+# NEW fossil: p16 oscillator (37 cells) in the ash, first in soup seed 16277055497979985246, 1 in 1000 soups (probe)
+x = 16, y = 20, rule = B3ai4-z5-n7e/S2-a3-e4n
+5bo$5bo$5bo2$7bo$6bo2bo$8bo$7bo2$7b3o$bo4bo3bo3bo$o2bobo4bo2bo$2bo2bo
+4bobo2bo$bo3bo3bo4bo$6b3o2$8bo$7bo$6bo2bo$8bo!
+# fossil: p16 oscillator (37 cells) in the ash, first in soup seed 8403109336781209423, 1 in 1000 soups (probe)
+x = 16, y = 17, rule = B3ai4-z5-n7e/S2-a3-e4n
+7bo$6bo2bo$8bo$7bo2$7b3o$bo4bo3bo3bo$o2bobo4bo2bo$2bo2bo4bobo2bo$bo3bo
+3bo4bo$6b3o2$8bo$7bo$6bo2bo$8bo$2b3o!
+# NEW fossil: still life (23 cells) in the ash, first in soup seed 11674984302012988003, 1 in 1000 soups (probe)
+x = 11, y = 11, rule = B3ai4-z5-n7e/S2-a3-e4n
+5bo$3b2obo$2bo4bo$bo6bo$bo7bo$o9bo$bo7bo$bo7bo$2bo5bo$3b2ob2o$5bo!
+# fossil: still life (20 cells) in the ash, first in soup seed 7180861308914664129, 1 in 1000 soups (probe)
+x = 12, y = 5, rule = B3ai4-z5-n7e/S2-a3-e4n
+2b2o4b2o$bo2bo2bo2bo$o4b2o4bo$bo2bo2bo2bo$2b2o4b2o!
+# fossil: still life (16 cells) in the ash, first in soup seed 12631014413129591029, 2 in 1000 soups (probe)
+x = 9, y = 7, rule = B3ai4-z5-n7e/S2-a3-e4n
+4bo$2b2ob2o$bo5bo$o7bo$bo5bo$2b2ob2o$4bo!
+# fossil: still life (14 cells) in the ash, first in soup seed 16924143928408705650, 2 in 1000 soups (probe)
+x = 8, y = 8, rule = B3ai4-z5-n7e/S2-a3-e4n
+5bo$4bobo$3bo3bo$2bo3bo$bo3bo$o3bo$bobo$2bo!
+probe: 0 catalytic reactions, 10 wicks tested -> 9 signals/fuses, 6 fossils, 0 replicators; 2.5s
