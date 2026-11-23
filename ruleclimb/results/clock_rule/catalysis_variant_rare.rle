@@ -1,0 +1,187 @@
+#N rarefind B2i3-cqry4aikrt5ckr6can7e8/S2cei3-n4-eajq5akn6can8
+#C 20000 soups, seed 1; rare = seen in at most 100 soups
+#C census f=0.0000 bad=0.001 cost=0.307M feasible B2i3-cqry4aikrt5ckr6can7e8/S2cei3-n4-eajq5akn6can8
+#C (x,y) = top-left corner of each object, x right, y down from the top-left of the pattern
+#C ===== Rare ships (and all oblique ships): 2 =====
+#C (0,0) c/3 diagonal ship (p3), 10 cells, in 1 of 20000 soups
+#C (29,0) c/5 diagonal ship (p5), 10 cells, in 70 of 20000 soups
+#C ===== Rare oscillators (p3+): 8 =====
+#C (0,54) p10 oscillator, 11 cells, in 1 of 20000 soups
+#C (33,54) p4 oscillator, 12 cells, in 1 of 20000 soups
+#C (64,54) p4 oscillator, 13 cells, in 1 of 20000 soups
+#C (95,54) p4 oscillator, 12 cells, in 1 of 20000 soups
+#C (126,54) p8 oscillator, 27 cells, in 1 of 20000 soups
+#C (166,54) p10 oscillator, 9 cells, in 5 of 20000 soups
+#C (195,54) p16 oscillator, 8 cells, in 6 of 20000 soups
+#C (222,54) p8 oscillator, 12 cells, in 6 of 20000 soups
+#C ===== Catalysts (ship + still life, still life restored): 77 =====
+#C (0,112) eater: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (12 cells) -> oscillator restored (38 setups)
+#C (53,112) eater: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (5 cells) -> oscillator restored (26 setups)
+#C (104,112) eater: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored (22 setups)
+#C (152,112) eater: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored (18 setups)
+#C (204,112) eater: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored (12 setups)
+#C (249,112) eater: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (3 cells) -> oscillator restored (10 setups)
+#C (300,112) pass-through: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (13 cells) -> oscillator restored + c/6 diagonal ship (p12) (7 cells) (6 setups)
+#C (341,112) catalysed reaction: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (12 cells) -> oscillator restored + p2 oscillator (5 cells) (6 setups)
+#C (391,112) eater: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (13 cells) -> oscillator restored (6 setups)
+#C (433,112) eater: c/3 diagonal ship (p3) (6 cells) + p2 oscillator (6 cells) -> oscillator restored (6 setups)
+#C (468,112) eater: c/3 diagonal ship (p3) (6 cells) + p2 oscillator (12 cells) -> oscillator restored (5 setups)
+#C (505,112) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (5 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (8 cells) (4 setups)
+#C (552,112) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (8 cells) (4 setups)
+#C (0,158) pass-through: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (4 cells) -> oscillator restored + c/6 diagonal ship (p12) (7 cells) (4 setups)
+#C (38,158) pass-through: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (4 cells) -> oscillator restored + c/6 diagonal ship (p12) (7 cells) (4 setups)
+#C (76,158) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (12 cells) (4 setups)
+#C (124,158) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (12 cells) (4 setups)
+#C (172,158) catalysed reaction: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (13 cells) -> oscillator restored + p2 oscillator (5 cells) (4 setups)
+#C (214,158) catalysed reaction: 4c/19 diagonal ship (p38) (9 cells) + still life (6 cells) -> still life restored + p2 oscillator (5 cells) (4 setups)
+#C (262,158) eater: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (5 cells) -> oscillator restored (4 setups)
+#C (301,158) eater: c/3 diagonal ship (p3) (6 cells) + p2 oscillator (5 cells) -> oscillator restored (4 setups)
+#C (336,158) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (8 cells) (3 setups)
+#C (382,158) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (13 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (8 cells) (3 setups)
+#C (430,158) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (12 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (3 setups)
+#C (482,158) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (7 cells) (3 setups)
+#C (525,158) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (3 setups)
+#C (574,158) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (12 cells) (3 setups)
+#C (0,207) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (7 cells) (3 setups)
+#C (44,207) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (13 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (12 cells) (3 setups)
+#C (82,207) eater: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (4 cells) -> oscillator restored (3 setups)
+#C (120,207) eater: c/3 diagonal ship (p3) (6 cells) + p2 oscillator (4 cells) -> oscillator restored (3 setups)
+#C (155,207) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (3 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (8 cells) (2 setups)
+#C (200,207) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (2 setups)
+#C (249,207) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (5 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (13 cells) (2 setups)
+#C (298,207) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (5 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (2 setups)
+#C (347,207) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (13 cells) (2 setups)
+#C (396,207) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (2 setups)
+#C (446,207) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (12 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (13 cells) (2 setups)
+#C (497,207) pass-through: c/6 diagonal ship (p12) (10 cells) + still life (4 cells) -> still life restored + c/6 diagonal ship (p12) (7 cells) (2 setups)
+#C (535,207) pass-through: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (6 cells) -> oscillator restored + c/6 diagonal ship (p12) (10 cells) (2 setups)
+#C (575,207) pass-through: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (6 cells) -> oscillator restored + c/6 diagonal ship (p12) (7 cells) (2 setups)
+#C (0,257) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (11 cells) (2 setups)
+#C (51,257) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (2 setups)
+#C (93,257) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (7 cells) (2 setups)
+#C (138,257) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (12 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (7 cells) (2 setups)
+#C (182,257) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (13 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (2 setups)
+#C (233,257) catalysed reaction: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (4 cells) -> oscillator restored + p2 oscillator (4 cells) (2 setups)
+#C (272,257) catalysed reaction: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (6 cells) -> oscillator restored + p2 oscillator (4 cells) (2 setups)
+#C (309,257) catalysed reaction: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (12 cells) -> oscillator restored + p2 oscillator (4 cells) (2 setups)
+#C (351,257) catalysed reaction: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (3 cells) -> oscillator restored + p2 oscillator (5 cells) (2 setups)
+#C (398,257) catalysed reaction: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + p2 oscillator (5 cells) (2 setups)
+#C (440,257) catalysed reaction: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (5 cells) -> oscillator restored + p2 oscillator (4 cells) (2 setups)
+#C (492,257) catalysed reaction: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (5 cells) -> oscillator restored + p2 oscillator (5 cells) (2 setups)
+#C (539,257) catalysed reaction: 4c/19 diagonal ship (p38) (9 cells) + still life (4 cells) -> still life restored + p2 oscillator (5 cells) (2 setups)
+#C (0,309) catalysed reaction: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored + p2 oscillator (5 cells) (2 setups)
+#C (52,309) eater: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (3 cells) -> oscillator restored (2 setups)
+#C (83,309) eater: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (4 cells) -> oscillator restored (2 setups)
+#C (113,309) eater: c/6 diagonal ship (p12) (10 cells) + p2 oscillator (6 cells) -> oscillator restored (2 setups)
+#C (144,309) eater: c/3 diagonal ship (p3) (6 cells) + p2 oscillator (3 cells) -> oscillator restored (2 setups)
+#C (179,309) eater: c/3 diagonal ship (p3) (6 cells) + p2 oscillator (4 cells) -> oscillator restored (2 setups)
+#C (213,309) eater: c/3 diagonal ship (p3) (6 cells) + still life (4 cells) -> still life restored (2 setups)
+#C (248,309) eater: 4c/19 diagonal ship (p38) (9 cells) + still life (4 cells) -> still life restored (2 setups)
+#C (294,309) reflector 180deg: c/3 diagonal ship (p3) (6 cells) + still life (4 cells) -> still life restored + c/3 diagonal ship (p3) (6 cells) (1 setups)
+#C (329,309) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (3 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (13 cells) (1 setups)
+#C (376,309) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (3 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (1 setups)
+#C (425,309) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (8 cells) (1 setups)
+#C (470,309) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (1 setups)
+#C (519,309) reflector 90deg: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (13 cells) (1 setups)
+#C (567,309) converter to c/6 diagonal ship (p12) (13 cells): 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (5 cells) -> oscillator restored + c/6 diagonal ship (p12) (13 cells) (1 setups)
+#C (0,355) converter to c/6 diagonal ship (p12) (7 cells): 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (5 cells) -> oscillator restored + c/6 diagonal ship (p12) (7 cells) (1 setups)
+#C (47,355) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (3 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (12 cells) (1 setups)
+#C (95,355) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (3 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (7 cells) (1 setups)
+#C (140,355) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (13 cells) (1 setups)
+#C (178,355) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (4 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (11 cells) (1 setups)
+#C (230,355) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (11 cells) (1 setups)
+#C (282,355) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (6 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (9 cells) (1 setups)
+#C (332,355) pass-through: 4c/19 diagonal ship (p38) (9 cells) + p2 oscillator (12 cells) -> oscillator restored + 4c/19 diagonal ship (p38) (11 cells) (1 setups)
+#C ===== Rare large objects in the ash: 12 =====
+#C (0,430) p8 oscillator (36 cells) in the ash, first in soup seed 12111378832236407619; in 1 of 20000 soups
+#C (40,430) p10 oscillator (27 cells) in the ash, first in soup seed 8540624632644035081; in 1 of 20000 soups
+#C (74,430) p2 oscillator (17 cells) in the ash, first in soup seed 14997390616905012277; in 1 of 20000 soups
+#C (106,430) p2 oscillator (16 cells) in the ash, first in soup seed 2395692950326380839; in 1 of 20000 soups
+#C (137,430) p2 oscillator (16 cells) in the ash, first in soup seed 18218938594739605115; in 1 of 20000 soups
+#C (170,430) p2 oscillator (16 cells) in the ash, first in soup seed 14928077792370968922; in 1 of 20000 soups
+#C (202,430) p2 oscillator (15 cells) in the ash, first in soup seed 8475782558378169810; in 1 of 20000 soups
+#C (235,430) p2 oscillator (14 cells) in the ash, first in soup seed 17795829804704908255; in 1 of 20000 soups
+#C (264,430) p2 oscillator (14 cells) in the ash, first in soup seed 14215911444249414643; in 1 of 20000 soups
+#C (296,430) p2 oscillator (14 cells) in the ash, first in soup seed 17935875605273451695; in 1 of 20000 soups
+#C (328,430) p2 oscillator (15 cells) in the ash, first in soup seed 3401322650153322671; in 2 of 20000 soups
+#C (358,430) p8 oscillator (29 cells) in the ash, first in soup seed 4910743936036579961; in 6 of 20000 soups
+#C ===== Soups with puffers, rakes, guns or never-settling regions (RLE = the soup): 5 =====
+#C (0,489) persistent bounded active region (~256 cells; never settles: aperiodic, or a period > 60); in 1 of 20000 soups; soup seed 715919970433680887 (the soup is below; run it in Golly)
+#C (40,489) linear growth +17 cells per 240 gens (puffer, rake or gun); in 1 of 20000 soups; soup seed 12679493406729535505 (the soup is below; run it in Golly)
+#C (80,489) persistent bounded active region (~128 cells; never settles: aperiodic, or a period > 60); in 2 of 20000 soups; soup seed 3078838135942114891 (the soup is below; run it in Golly)
+#C (120,489) c/3 diagonal ship (p3) emitter (gun?): the soup keeps producing it (16 copies seen); without ship deletion the population grows by 140 from gen 300 to 600 (consistent with a gun); in 4 of 20000 soups; soup seed 10675608082356904178 (the soup is below; run it in Golly)
+#C (160,489) linear growth +17 cells per 260 gens (puffer, rake or gun); in 15 of 20000 soups; soup seed 5726353377200539991 (the soup is below; run it in Golly)
+x = 599, y = 505, rule = B2i3-cqry4aikrt5ckr6can7e8/S2cei3-n4-eajq5akn6can8
+2b2o25bo$3b2o24b2o$o3bo25b2o$o31bo$3o29b2o$33b2o49$2bo31b5o27b3o29bo
+32bo7b3o25bo28bo26bobo$obo30bo5bo24b2obob2o27b2o31bo8bo25b2o28bo25b2ob
+2o$bobobobo26b5o26bobobo28bobo27bob3o7bo27bo27bo$bo4bobo57bobo26bo3bob
+o24b3o38bo27bobo24b2ob2o$7bo87b2o2bo28bo66b3o25bobo$95bo39bobo30bo$
+134b2ob2o30b2o$169bo$134b2ob2o$135bobo49$obo50bobo48bobo45bobo49bobo
+42bobo51bo37bobo50bo47bo35bo26bobo44bobo$4o49b4o47b4o44b4o48b4o41b4o
+48bobo9b3o25b4o47bobo45b2o34bo3bo24b4o43b4o$obo50bobo48bobo45bobo49bob
+o42bobo51b2o7b5o24bobo50b2o46b2o33b3o25bobo44bobo$2bo52bo50bo47bo51bo
+44bo48b4o8b2o29bo47b4o10b3o33bo33bobobo27bo46bo$302bo9b2o79bo10b5o68b
+2o$313bo90b2o70bo$364bo39b2o$362bo3bo38bo$363b3o$361bobobo67b3o$26bo
+336b2o70bo$24bo3bo333bo70bobo32b3o$25b3o196bo245bo$23bobobo195b2o243bo
+bo54bo$25b2o196bo301b3o44bo$24bo248b3o249bo44b2o$77bo494b2o$77b3o491bo
+$77bo48bo51bo$124b2o51b2o$126b2o51bo$125bo25$3bo37bo34bobo45bobo48bo
+38bobo48bo43bo26bobo43bobo45bobo49bobo40bobo46bobo$bobo35bobo34b4o44b
+4o45bobo38b4o45bobo43b3o24b4o42b4o44b4o48b4o39b4o45b4o$3b2o36b2o7bo25b
+obo45bobo48b2o37bobo48b2o42bo26bobo43bobo45bobo49bobo40bobo46bobo$4o8b
+o25b4o8b2o26bo47bo45b4o40bo45b4o72bo45bo47bo51bo42bo48bo$2bo9b2o26bo8b
+o124bo89bo9bo$13bo260b3o$274bo$146bo89bo360bo$146b2o87bobo63b3o291b2o$
+98bo46bo40b3o45bobo66bo293b2o$98b2o85b5o45bo65bobo244bo47bo$99bo85b2o
+361b2o$185b2o360bo$186bo$356bo45b3o$355b2o44b5o$357bo43b2o$401b2o$402b
+o51bo$452bo3bo$453b3o$453bobobo$454b2o44bo$456bo42b2o$499bo25$obo41bob
+o38bo43bo25bobo42bobo46bobo46bobo46bobo46bobo47bobo51bo37bo39bo$4o40b
+4o35bobo42b2o25b4o41b4o45b4o45b4o45b4o45b4o46b4o48bobo35bobo37bobo$obo
+41bobo38b2o43bo24bobo42bobo46bobo46bobo46bobo46bobo47bobo51b2o36b2o38b
+2o$2bo43bo35b4o71bo44bo48bo48bo48bo48bo49bo48b4o34b4o10bo25b4o$84bo
+414bo9b2o26bo9b2o28bo$509b2o38b2o$548bo$120b3o$122bo$120bobo2$94bo484b
+o$93b2o482b2o$95bo483b2o$578bo$173b3o2$54b3o$53b5o264bo97bo49bo$53b2o
+167bo48bo48b3o46bo48b2o48bo3bo$53b2o168b2o46b3o48bo46bobo48b2o47b3o$
+54bo168bo47bo96bobo48bo47bobobo$18bo351bo98b2o$16b2o450bo$18b2o$17bo
+25$obo48bobo39bobo42bobo41bobo51bo38bo36bo38bobo44bobo39bobo49bobo44bo
+bo$4o47b4o38b4o41b4o40b4o48bobo36bobo34bobo38b4o43b4o38b4o48b4o43b4o$o
+bo48bobo39bobo42bobo41bobo51b2o37b2o35b2o37bobo44bobo39bobo49bobo44bob
+o$2bo50bo41bo44bo43bo48b4o35b4o33b4o40bo46bo41bo51bo46bo$235bo38bo36bo
+2$207bo$207b2o$207b2o305bo45bo$204b5o114bo47b3o138b3o44bobo$205b3o37bo
+75bo3bo188bo45bo$26bo219b2o74b3o$25b2o219bo35bo39bobobo$25bo257b2o38b
+2o$281b2o42bo$283bo$465bo$465b3o$465bo2$414bo$67bo346b2o$67b2o43bo43bo
+258bo$68bo43b2o40b2o$111bo41bobobo$153b3o$152bo3bo$154bo25$obo52bo30bo
+29bo35b3o33bo33bo25bobo52bo25bobo44bobo46bobo42bobo46bobo45bobo$4o49bo
+bo28bobo27bobo70b2o32bobo24b4o50bobo24b4o43b4o45b4o41b4o45b4o44b4o$obo
+52b2o29b2o28b2o69bo34bo25bobo52bo25bobo44bobo46bobo42bobo46bobo45bobo$
+2bo49b4o27b4o26b4o133bo80bo46bo48bo44bo48bo47bo$54bo30bo29bo2$144b3o$
+146bo66b3o$144bobo32b3o33bo78b3o$181bo31bobo80bo$179bobo112bobo$26bo
+60bo29bo$24bobo29b3o28b2o29b2o472bo$25bobo60bo27b2o472b3o$25bo92bo326b
+o146bo$444b2o$444bo3$268b2o81bo46b3o91b2o47bo$268b2o81bo141b2o46b2o$
+351bo188bo25$obo44bobo45bobo42bobo35bobo49bobo49bobo47bobo$4o43b4o44b
+4o41b4o34b4o48b4o48b4o46b4o$obo44bobo45bobo42bobo35bobo49bobo49bobo47b
+obo$2bo46bo47bo44bo37bo51bo51bo49bo5$306bo52bo$304b2o51bo3bo$256bo49b
+2o50b3o$68b3o133bo49b2o49bo50bobobo$204b2o50b2o100b2o$203bo51bo101bo3$
+152b2o$151b2o5$113b3o2$20b3o$21bo$21bo49$5bo7b3o25bo36b3o30bo32bo28b3o
+32bo28bo28b2o33bo30bo29bo$5bo8bo27b2o2b3o28b5o29b2o29b2o30bo31bo3bo25b
+2o26b5o33b2o26b2o28bo3bo$2bob3o7bo25b2o3b5o27b2o31bo30bobobo24b2o4bo
+30b3o28bo27b2o30bob2o27bobobo25b2obob2o$3o39bo2b5o27b2o62b3o27bo4bo27b
+o2bobo59bo26b3o3bo26b3o29b3o$2bo4bo2bo2bo31b5o28bo31bo29bo3bo26bo4b2o
+24b2o3b2o27bo32b3o56bo3bo25bob5obo$8bobobo33b3o25b2o32b2o29bo2bo30bo
+29bo2bo28b3o31bo30bo60b3o$10bo64bo31bobobo25b2o35b2o123b3o28bo28b2obob
+2o$7b7o61bo31b3o28bo35bo62bo91b2o29bo3bo$10bo95bo3bo127b2o91bo30bo$8bo
+bobo95bo127b2o$7bo2bo2bo224bo49$3o2bo4bo3bo27b2o2b5ob4o24b7obob2o2bo
+26bo2bo6b2o27b2ob2obo4b5o$5b2o2bo2b4o24b2o4b2o2b2o3bo24b5obobo2bobo28b
+obo2b2obo4bo25bo2bob2o2b2o$3bobobo6bo25b3obobo4bobo26b2o2bob2o2bo2bobo
+24b3o2b2o5b2o26bobob2ob2obo3b2o$3b6ob2o28b2o2bo2b2o2b2obo25b2ob2o2bob
+2obob2o25b2o2bo2bo2b3o26b2o2bo2bob3obobo$bobo4b4obobo24bobo5b2o2bo2bo
+24bo3bob3o3b2obo24b3o5bob2o2bo26bobob3ob2obob2o$ob3o3b2ob3obo25bo3b4ob
+o2bobo27bo4bo3bobo26b4obo2b2ob2obo26b5ob3o3b2o$o3b2o3b3o2b2o25b6o3bo4b
+o25b2o2bobo2b3ob2o25b6o2bo2bob2o24b2o10b2o$ob3obo3b3o30b5o2bo2bobo24bo
+bobo2b3obo2b2o24b2obo2bob3o4bo24bo2b2o2b2o3bo$b3o2bobobobob2o24bo2bob
+2obobo2bo32bob2obobobo24b3o3b3o2bobo26b2o5bo4bo$3bo2bo3bo4bo24b3ob3ob
+3ob3o26b7o7bo24bo5bob4o28bo2b4obobob4o$2o2b4obobobobo26bobo4bob2o2bo
+25b2o3bob4o3bo25bo3bo2bo3bob2o24bob2o3b5obobo$2bo9b3o28bob3ob6o26bo2b
+2o2b2ob2o2bo27b4obo2bobo26bo3bob4ob3o$4b2ob2ob2o2b2o26bo3bo2bob5o26bob
+2ob2o2b4o30bo5b3o26b2obo3b2ob3o2bo$2b2o2b2ob3o3bo24b2o5b2ob6o24bo7b3o
+31bob3o2bob5o24bob4obobo2bo$3o4b2ob5o25bo2b2o3bo3bo28bo4b2o3b3o28bo2bo
+bo2bo3b2o24b3o3b2o3bo2bo$bo3b4o5b2o24bo2b3obob2o2bobo24b2o3bo2b5o27b5o
+2b7o26b2ob4o2b2o2b3o!
