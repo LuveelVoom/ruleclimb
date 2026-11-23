@@ -9,6 +9,7 @@ new objects while keeping targets common (`explore`).
     make nomp CXX=clang++                     # single-threaded build with any C++17 compiler
     ./rulesearch CONFIG check [RULE...]       # forced transitions, pattern periods, test rules
     ./rulesearch CONFIG census RULE [N] [SEED]
+    ./rulesearch CONFIG ash RULE [N] [TOP]    # most common ash objects (still lifes, oscillators) with counts; phoenixes flagged
     ./rulesearch CONFIG climb ITERS
     ./rulesearch CONFIG explore ITERS [POPCAP]
     ./rulesearch CONFIG dump RULE SEED        # soup as RLE
@@ -89,6 +90,13 @@ as usual (a second Ctrl-C quits at once). Example configs are in `examples/`.
 | `vary_signal w` `vary_wick w` | vary: credit per signal speed (a signal leaves its wick intact, so it is reusable) (default 8; old 4); multiplier for one-use wick behaviour, fuses and 1D CA (default 0.2; 1 = old) |
 | `collision_max N` | at most N ship-ship collision runs per rule (2000) |
 | `vary_replicators 0\|1` | vary: also search for replicators and score the best one 2 + 5·controllability, +1 for a further kind; default 0 (it adds ~8 CPU-s per chaotic rule) |
+| `probe_oscs N` | probe: the N most common p2 oscillators from the ash also serve as catalysts; both phases are tested and the catalyst may come back in either phase (default 0 = still lifes only) |
+| `vary_catalysis w` | vary: w·log2(1 + n), n = distinct catalytic reactions found by the probe (catalyst object × ship × outcome; catalysed reactions count 0.5). Not capped, unlike the catalyst-kind term (default 0 = off) |
+| `vary_phoenix w` | vary: penalty w·log2(1 + phoenixes per soup); a phoenix is an oscillator in which no cell is alive in two consecutive generations (default 0 = off) |
+| `vary_still_rate w` | vary: w·log2(1 + still lifes per soup) (default 0 = off) |
+| `avoid RLE w` | vary: penalty w·log2(1 + rate) for one ash object, matched in every phase and orientation; several allowed (default none) |
+| `vary_rate NAME w` | vary: w·log2(rate + 0.01) of a target, so the climb can trade its rate against variety instead of only meeting `min_rate` (default none) |
+| `vary_infeasible P` | vary: score penalty for an infeasible rule (default 10). With a large value (1000) `min_rate`/`max_bad` act as hard limits; at 10 a climb can give up a target for enough variety |
 | `replicator_seeds N` `replicator_soups N` `replicator_max N` `replicator_gens G` `replicator_add RLE` | replicator probe: random 3×3–6×6 seeds (1000) and census soups (200) searched for candidates, at most 64 tested alone for G gens (192); `replicator_add` always tests the given pattern |
 | `coll_weight W` `coll_count distinct\|lanes` `coll_ships K` | climb: add `W·log2(1+N)`, N = ship collisions with the first target (a still life) whose settled result is exactly that still life (any position/orientation) plus any escaping ships. Ships fired: every ship among the `pattern` constraints plus the parent's K (2) most common soup ships; every SL orientation and lane within 2 cells. N counts distinct outcomes (ship, product placement, outgoing ships) or, with `lanes`, qualifying setups. The difference enters racing as a constant, so mutants trading target rate for collisions are not dropped early (default W 0 = off) |
 | `gun_ships N` | a soup that never settles and emitted ≥ N copies of one ship is reported as a gun candidate (10) |
