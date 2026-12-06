@@ -5,7 +5,7 @@ Constraints are *exact*: patterns must evolve exactly as in a reference rule. Wi
 constraints it either climbs toward making target objects common (`climb`) or looks for
 new objects while keeping targets common (`explore`).
 
-    make                                      # OpenMP build (macOS: picks Homebrew g++-N automatically)
+    make                                      # OpenMP build (macOS: Homebrew g++-N, else clang + libomp, else single-threaded)
     make nomp CXX=clang++                     # single-threaded build with any C++17 compiler
     ./rulesearch CONFIG check [RULE...]       # forced transitions, pattern periods, test rules
     ./rulesearch CONFIG census RULE [N] [SEED]
