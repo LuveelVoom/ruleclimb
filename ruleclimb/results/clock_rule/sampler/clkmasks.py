@@ -1,5 +1,5 @@
-import sys
-sys.path.insert(0, "/Users/leo/Desktop/Life tools/Vibecoded life tools/casim")
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../lib"))
 import casim as C
 p = C.parse_rle("x=0,y=0,rule=B3/S23\n2bo$obo$bobo$bo!")
 masks = set()

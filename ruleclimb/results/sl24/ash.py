@@ -1,5 +1,5 @@
 # rough ash census: 16x16 d=0.5 soups, run G gens, split into clusters (gap<=2), canonicalise, count soups containing each
-import sys, random, collections; import os; sys.path.insert(0,os.environ.get("CASIM_DIR",os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../../casim")))
+import sys, random, collections; import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../lib"))
 import casim as C, numpy as np
 
 def clusters(cs):

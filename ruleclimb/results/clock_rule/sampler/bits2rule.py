@@ -1,6 +1,6 @@
 # 102-char class bitstring (tsample order) -> Golly-canonical Hensel rule via casim
-import sys, re, base64
-sys.path.insert(0, "/Users/leo/Desktop/Life tools/Vibecoded life tools/casim")
+import os, sys, re, base64
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../lib"))
 import casim as C
 cmap = list(map(int, re.search(r'CMAP\[512\]=\{([^}]*)\}', open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'tables.h')).read()).group(1).split(',')))
 def rule(bits):

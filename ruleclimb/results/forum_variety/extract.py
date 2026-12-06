@@ -1,6 +1,6 @@
 # threads.xlsx -> threads.json (all threads) and rules.txt (distinct 2-state INT rules without B0, casim-parsed)
 import openpyxl, json, sys
-import os; sys.path.insert(0,os.environ.get("CASIM_DIR",os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../../casim"))); import casim as C
+import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../lib")); import casim as C
 wb=openpyxl.load_workbook("threads.xlsx",read_only=True,data_only=True)
 rows=list(wb["Threads"].iter_rows(values_only=True)); h=rows[0]
 T=[]; rules={}; skip={'gen':0,'b0':0,'bad':0}

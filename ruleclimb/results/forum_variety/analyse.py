@@ -1,5 +1,5 @@
 import json, re, math, collections, numpy as np, sys
-import os; sys.path.insert(0,os.environ.get("CASIM_DIR",os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../../casim"))); import casim as C
+import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../lib")); import casim as C
 rng=np.random.default_rng(1)
 T=json.load(open("threads_adj.json"))
 F={}

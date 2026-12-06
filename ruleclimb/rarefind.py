@@ -13,7 +13,7 @@ first; a #C line per object gives what it is and its top-left position, x right,
   fossils       large rare objects left in the ash
   replicators   patterns that make exact copies of themselves, most controllable first
 
-Ships and oscillators are re-simulated with casim (an independent simulator) when it can be imported; it is optional. Objects are
+Ships and oscillators are re-simulated with casim, an independent simulator (--no-recheck skips it). Objects are
 spaced --gap cells apart, but ships fly off and soups grow when the collection is run, so look before you run.
 
 Example:
@@ -23,7 +23,7 @@ Example:
 import argparse, os, re, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CASIM = os.path.join(HERE, '..', '..', 'casim')
+CASIM = os.path.join(HERE, 'lib')
 
 
 def parse_log(text):

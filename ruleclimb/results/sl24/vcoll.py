@@ -1,4 +1,4 @@
-import sys,re; import os; sys.path.insert(0,os.environ.get("CASIM_DIR",os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../../casim")))
+import sys,re; import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../lib"))
 import casim as C
 exec(open('ash.py').read().split('random.seed')[0].split('import casim as C, numpy as np')[1])  # clusters()
 txt=open(sys.argv[1]).read()

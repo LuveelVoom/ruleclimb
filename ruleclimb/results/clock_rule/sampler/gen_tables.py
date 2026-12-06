@@ -1,5 +1,5 @@
-import sys
-sys.path.insert(0, "/Users/leo/Desktop/Life tools/Vibecoded life tools/casim")
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../lib"))
 import casim as C
 # 512-index, MAP order: bit (8 - (3*r + c)) for row r, col c (NW=256 ... SE=1)
 def grid(i): return [[(i >> (8 - (3*r + c))) & 1 for c in range(3)] for r in range(3)]
