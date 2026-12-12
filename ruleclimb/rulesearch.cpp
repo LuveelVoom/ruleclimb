@@ -286,7 +286,7 @@ struct Cfg {
     map<string,double> reward;
     string soupSym="C1"; int gunShips=10; bool growth=true;
     double varyMin=0.002; int varyProbe=1; int varyStrict=0; double varyDecay=1.0, varyCommonShip=1, varyCommonRate=0.1, varyConfined=0.2;
-    int probe=0, probeGrid=512, probeShips=4, probeStills=16, probeGens=600, wickK=6, wickCells=8, wickMax=400, fossilCells=12, fossilMax=12; double fossilRate=0.002; int repSeeds=1000, repSoups=200, repMax=64, repGens=192, varyRep=0, collMax=2000; double varyColl=0, varyLife=0, varyAsh=0; vector<string> repAdd; double collW=0; int collLanes=0, collShips=2; int varyRecur=2, varyCollClean=3, varyCatVel=1, varyFuseC=0, activeOsc=1; vector<pair<string,double>> avoid; map<string,double> varyRate; double varyInfeasible=10; int probeOscs=0; double varyCatalysis=0, varyPhoenix=0, varyStillRate=0; double varyCatCap=15, varyBad=2, probeMin=0.005, varyWick=0.2, varySignal=8; int varySoupPres=1; // explore: novelty-credit multipliers by kind (ship, oblique, diagonal, orthogonal, osc)
+    int probe=0, probeGrid=512, probeShips=4, probeStills=16, probeGens=600, wickK=6, wickCells=8, wickMax=400, fossilCells=12, fossilMax=12; double fossilRate=0.002; int repSeeds=1000, repSoups=200, repMax=64, repGens=192, varyRep=0, collMax=2000; double varyColl=0, varyLife=0, varyAsh=0; vector<string> repAdd; double collW=0; int collLanes=0, collShips=2; int varyRecur=2, varyCollClean=3, varyCatVel=1, varyFuseC=0, activeOsc=1; vector<pair<string,double>> avoid; map<string,double> varyRate; double varyInfeasible=10; int probeOscs=0; double varyCatalysis=0, varyPhoenix=0, varyStillRate=0; double varyCatCap=15, varyBad=2, probeMin=0.005, varyWick=0.2, varySignal=8; int probeWicks=0; int varySoupPres=1; // explore: novelty-credit multipliers by kind (ship, oblique, diagonal, orthogonal, osc)
 } C;
 static vector<int> forcedV; // per class: -1 free, 0/1 forced
 
@@ -345,7 +345,7 @@ static void loadCfg(const string&fn,const vector<string>&overrides){
         else if(k=="probe_gens") is>>C.probeGens; else if(k=="wick_period") is>>C.wickK; else if(k=="wick_cells") is>>C.wickCells; else if(k=="wick_max") is>>C.wickMax;
         else if(k=="fossil_cells") is>>C.fossilCells; else if(k=="fossil_rate") is>>C.fossilRate; else if(k=="fossil_max") is>>C.fossilMax;
         else if(k=="growth"){ int v; is>>v; C.growth=v; }
-        else if(k=="vary_wick") is>>C.varyWick; else if(k=="vary_signal") is>>C.varySignal; else if(k=="probe_min") is>>C.probeMin; else if(k=="vary_soup_pres") is>>C.varySoupPres;
+        else if(k=="vary_wick") is>>C.varyWick; else if(k=="vary_signal") is>>C.varySignal; else if(k=="probe_wicks") is>>C.probeWicks; else if(k=="probe_min") is>>C.probeMin; else if(k=="vary_soup_pres") is>>C.varySoupPres;
         else if(k=="vary_cat_cap") is>>C.varyCatCap; else if(k=="vary_bad") is>>C.varyBad; else if(k=="vary_fuse_c") is>>C.varyFuseC; else if(k=="active_osc") is>>C.activeOsc;
         else if(k=="vary_recur") is>>C.varyRecur; else if(k=="vary_coll_clean") is>>C.varyCollClean; else if(k=="vary_cat_velocity") is>>C.varyCatVel;
         else if(k=="coll_weight") is>>C.collW; else if(k=="coll_ships") is>>C.collShips;
@@ -1020,7 +1020,7 @@ static vector<ProbeHit> probeWicks(const Eval&E,int*nWicks){
           Cells L=line(w,n); set<pair<int,int>> Ls(L.begin(),L.end());
           Cells init=L; auto pc=runs[q].cell; if(Ls.count(pc)) init.erase(find(init.begin(),init.end(),pc)); else init.push_back(pc);
           int qlo=INT_MAX,qhi=INT_MIN; for(auto&p:L){ int v=proj(w,p.first,p.second); qlo=min(qlo,v); qhi=max(qhi,v); }
-          int q0=proj(w,pc.first,pc.second), sp=w.sy?2:1; int ox,oy; vector<int> lo(G+1,INT_MAX),hi(G+1,INT_MIN),cnt(G+1,0),wire(G+1,0);
+          int q0=proj(w,pc.first,pc.second), sp=w.sy?2:1; int ox,oy; vector<int> lo(G+1,INT_MAX),hi(G+1,INT_MIN),cnt(G+1,0),wire(G+1,0),wlo(G+1,INT_MAX),whi(G+1,INT_MIN);
           // last TL gens: damage positions along the wick, and damage outside the wick's band of rows
           const int TL=8; vector<vector<pair<int,int>>> dv(TL+1); vector<int> outBand(TL+1,0);
           auto perp=[&](int x,int y){ return w.sy? x-y : y; }; int pmin=INT_MAX,pmax=INT_MIN; for(auto&p:L){ int u=perp(p.first,p.second); pmin=min(pmin,u); pmax=max(pmax,u); }
@@ -1030,13 +1030,20 @@ static vector<ProbeHit> probeWicks(const Eval&E,int*nWicks){
               int a=qlo+sp*t+4, b=qhi-sp*t-4; if(a>=b) return false;
               for(int y=my-20;y<My+20;y++) for(int x=mx-20;x<Mx+20;x++){ int v=proj(w,x,y); if(v<a||v>b) continue;
                   int gx=x+ox, gy=y+oy; if(gx<0||gy<0||gx>=Gn.W||gy>=Gn.H) continue; uint8_t is=Gn.a[gy*Gn.W+gx], id=ideal[(y-my+20)*IW+x-mx+20];
-                  if(is!=id){ cnt[t]++; if(id) wire[t]++; lo[t]=min(lo[t],v); hi[t]=max(hi[t],v);
+                  if(is!=id){ cnt[t]++; if(id){ wire[t]++; wlo[t]=min(wlo[t],v); whi[t]=max(whi[t],v); } lo[t]=min(lo[t],v); hi[t]=max(hi[t],v);
                       if(t>=G-TL){ dv[t-(G-TL)].push_back({x,y}); int u=perp(x,y); if(u<pmin||u>pmax) outBand[t-(G-TL)]++; } } }
               return true; });
           auto ok=[&](int t){ return t<=G && cnt[t]>0; };
           if(!ok(G)||!ok(G/2)||!ok(3*G/4)) continue;
           int R1=hi[3*G/4]-hi[G/2], R2=hi[G]-hi[3*G/4], L1=lo[G/2]-lo[3*G/4], L2=lo[3*G/4]-lo[G];
-          bool right=R1>0&&abs(R1-R2)<=1, left=L1>0&&abs(L1-L2)<=1; if(!right&&!left) continue;
+          bool right=R1>0&&abs(R1-R2)<=1, left=L1>0&&abs(L1-L2)<=1;
+          // the front must run on the wick: the outermost altered wick cell (over TL-gen windows, for the phases)
+          // advances at least half as far as the damage edge from G/2 to G. Otherwise the front is e.g. a ship
+          // flying beside the wick, with the wick only altered by debris left at the start.
+          auto wf=[&](int t1,bool r){ int m= r? INT_MIN:INT_MAX; for(int t=max(0,t1-TL);t<=t1;t++) m= r? max(m,whi[t]) : min(m,wlo[t]); return m; };
+          if(right){ int a=wf(G/2,true), b=wf(G,true); right= a>INT_MIN&&b>INT_MIN&&b-a>=max(1,(hi[G]-hi[G/2])/2); }
+          if(left){ int a=wf(G/2,false), b=wf(G,false); left= a<INT_MAX&&b<INT_MAX&&a-b>=max(1,(lo[G/2]-lo[G])/2); }
+          if(!right&&!left) continue;
           int c1=cnt[G/2],c2=cnt[3*G/4],c3=cnt[G]; bool bounded=c3<=c1+max(4,c1/5)&&c2<=c1+max(4,c1/5);
           bool growing=c2-c1>0&&c3-c2>0&&abs((c3-c2)-(c2-c1))<=max(2,(c2-c1)/5);
           if(wire[G]==0) continue;                                          // must actually alter the wick
@@ -1211,7 +1218,7 @@ static double probeRule(const Eval&E,const string&ctx,bool printAll){
         for(auto&s:ships) printf("  ship  %6ld  %s\n",s.count,objName(s.I,s.c.size()).c_str());
         for(auto&s:stills) printf("  still %6ld  %s\n",s.count,objName(s.I,s.c.size()).c_str()); }
     double cr=0; auto cat=probeCatalysts(E,ships,stills); cr+=recordProbe(E,cat,"catalyst",ctx,printAll);
-    int nw=0; auto sig=probeWicks(E,&nw); cr+=recordProbe(E,sig,"wick",ctx,printAll);
+    int nw=0; vector<ProbeHit> sig; if(C.probeWicks||printAll){ sig=probeWicks(E,&nw); cr+=recordProbe(E,sig,"wick",ctx,printAll); } // probe_wicks: opt-in in explore
     auto fos=probeFossils(E); cr+=recordProbe(E,fos,"fossil",ctx,printAll);
     auto rep=probeReplicators(E); cr+=recordProbe(E,rep,"replicator",ctx,printAll);
     if(printAll) printf("probe: %zu catalytic reactions, %d wicks tested -> %zu signals/fuses, %zu fossils, %zu replicators; %.1fs\n",cat.size(),nw,sig.size(),fos.size(),rep.size(),nowS()-t0);
@@ -1484,8 +1491,9 @@ static Variety varietyOf(const Eval&E,bool probe,const string&ctx,bool log){
         if(C.varyCatCap>0) V.cat=min(V.cat,C.varyCatCap); // vary_cat_cap
         if(C.varyCatalysis>0){ double n=0; for(auto&h:cat){ string k=h.id.substr(1,h.id.find('_')-1); n+= (k=="catalysed_reaction")? 0.5 : 1; } // vary_catalysis: distinct catalytic reactions (catalyst object x ship x outcome)
             V.nCatx=cat.size(); V.catx=C.varyCatalysis*log2(1+n); }
-        auto sig=probeWicks(E,nullptr); set<string> sg,fu,ca; for(auto&h:sig){ string d=descOf(h.id); if(d[1]=='f'&&!C.varyFuseC&&d.find("_c/1_")!=string::npos) continue; // vary_fuse_c 0: light-speed fuses (a wick burning at c) are everywhere
+        vector<ProbeHit> sig; if(C.probeWicks) sig=probeWicks(E,nullptr); set<string> sg,fu,ca; for(auto&h:sig){ string d=descOf(h.id); if(d[1]=='f'&&!C.varyFuseC&&d.find("_c/1_")!=string::npos) continue; // vary_fuse_c 0: light-speed fuses (a wick burning at c) are everywhere
             (d[1]=='s'?sg:d[1]=='1'?ca:fu).insert(d); }
+        // probe_wicks 1: signals / fuses / 1D CA on wicks (opt-in).
         // vary_signal: a signal leaves its wick intact behind it, so it is reusable (a wire) and worth a lot;
         // vary_wick: fuses and 1D CA destroy or change the wick (one-use) and count little
         V.sig=C.varySignal*sg.size()+C.varyWick*min<size_t>(3,fu.size()); V.ca= ca.empty()? 0 : C.varyWick*(4+min<size_t>(2,ca.size()-1)); // a 1D CA wick usually shows several speeds

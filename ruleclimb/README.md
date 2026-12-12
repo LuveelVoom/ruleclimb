@@ -62,7 +62,7 @@ as usual (a second Ctrl-C quits at once). Example configs are in `examples/`.
 | `reward KIND W` | explore: multiply novelty credit of discoveries of KIND (`ship`, `oblique`, `diagonal`, `orthogonal`, `osc`, `growth`, `gun`, `active`, `catalyst`, `signal`) by W; several allowed, they multiply |
 | `soup_symmetry S` | `C1` (default, original soups), `D2` (mirror, 2W×H), `C2` (180°, W×2H), `C4`, `D4`, `D8` (2n×2n, n=max(W,H)). Symmetric soups favour symmetric oscillators/ships that C1 soups rarely make |
 | `growth 0\|1` | detect puffers/rakes/guns in soups (default 1). `growth 0` reproduces the old engine exactly |
-| `probe 0\|1` | explore: run the probe on every feasible child and give novelty credit for new catalysts / signals / fossils (slower: ~1–2 s per rule) |
+| `probe 0\|1` | explore: run the probe on every feasible child and give novelty credit for new catalysts / fossils, and signals / fuses / 1D CA with `probe_wicks 1` (slower: ~1–2 s per rule) |
 | `probe_ships N` `probe_stills N` | probe library size: most common ships / still lifes (4 / 16) |
 | `probe_gens G` `probe_grid G` | generation limit of one collision (600), grid for probe runs (512) |
 | `wick_period K` `wick_cells N` `wick_max N` | wick tiles: period ≤ K (6), ≤ N cells per tile (8), at most N wicks probed (400) |
@@ -87,7 +87,8 @@ as usual (a second Ctrl-C quits at once). Example configs are in `examples/`.
 | `active_osc 0\|1` | a soup that never settled but stays bounded is checked as a whole for an oscillator up to `maxp` (period > 60 escapes the soup stability test, and its parts may lie > 2 cells apart); the interacting components are recorded as one oscillator and the soup counts as settled (default 1; 0 = old: persistent active region, counted bad) |
 | `vary_soup_pres 0\|1` | vary: soup behaviours (linear-growth periods, guns, active regions) count by presence like ships and oscillators instead of fully from one soup (default 1) |
 | `probe_min r` | probe library: ships and still lifes must be seen r·soups times (default 0.005, at least 2; 0 = old: 2). Rare objects flipping in and out of the library were the largest source of score noise between soup sets |
-| `vary_signal w` `vary_wick w` | vary: credit per signal speed (a signal leaves its wick intact, so it is reusable) (default 8; old 4); multiplier for one-use wick behaviour, fuses and 1D CA (default 0.2; 1 = old) |
+| `vary_signal w` `vary_wick w` | vary: credit per signal speed (a signal leaves its wick intact, so it is reusable) (default 8; old 4); multiplier for one-use wick behaviour, fuses and 1D CA (default 0.2; 1 = old). Need `probe_wicks 1` |
+| `probe_wicks 0\|1` | explore (`probe 1`) and vary (`vary_probe 1`): run the wick probe and credit signals, fuses and 1D CA (default 0; before 2026-12-11 always on). The `probe` command always runs it |
 | `collision_max N` | at most N ship-ship collision runs per rule (2000) |
 | `vary_replicators 0\|1` | vary: also search for replicators and score the best one 2 + 5·controllability, +1 for a further kind; default 0 (it adds ~8 CPU-s per chaotic rule) |
 | `probe_oscs N` | probe: the N most common p2 oscillators from the ash also serve as catalysts; both phases are tested and the catalyst may come back in either phase (default 0 = still lifes only) |
@@ -172,7 +173,8 @@ setup.
 - **Wicks, signals, fuses.** Wicks are stable periodic lines made of a small tile repeated along (k,0) or (k,k), whose
   pieces are not still lifes on their own (rows of independent still lifes are rejected). Each cell of the tile in
   the middle of a long wick is toggled and the damage (cells differing from the intact wick) is followed for 64
-  gens inside the light cone of the wick's ends. The damage front must move with an exact period and change wick cells.
+  gens inside the light cone of the wick's ends. The damage front must move with an exact period, and the altered wick cells must advance with it (at least half
+  as far from gen 32 to 64), so a ship thrown off along the wick is not taken for a signal. In explore and vary only with `probe_wicks 1`.
   - **signal**: the damage stays bounded and localized at the front(s), with the wick intact behind. Candidates are
     followed to gen 128 (or until the ends' light cone closes in) and must keep the same speed; slow damage often
     creeps and then stops.
@@ -181,7 +183,8 @@ setup.
   - **fuse**: the damaged part keeps growing (spilling out of the wick, or leaving static/short-period remains).
 
   Credit: signal 6, 1D CA 5, fuse 2 (× `reward signal`) [2]. (Before 2026-10-22, 1D CA behaviour and slow stalling damage were labelled signals, and diagonal
-  speeds with an odd step were printed wrongly, e.g. 3c/4 as c/2.)
+  speeds with an odd step were printed wrongly, e.g. 3c/4 as c/2. Before 2026-12-11, a ship flying beside the wick,
+  with debris left at the start, counted as a signal at the ship's speed.)
 - **Replicators.** Random small seeds and some census soups are run; any cluster shape that occurs twice at once and,
   on its own, copies itself within G/4 gens is tested alone for G gens. It counts if it never comes back alone as itself
   (no oscillator or ship), reaches ≥ 3 exact copies (any orientation of the symmetry group), and at least half of all
