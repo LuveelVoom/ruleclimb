@@ -1622,6 +1622,7 @@ int main(int argc,char**argv){
     signal(SIGINT,onSigint);
     int nt=omp_get_max_threads(); for(int i=0;i<nt;i++) engines.push_back(new Engine(C.grid));
     loadArchive(); if(!C.logFile.empty()) logFp=fopen(C.logFile.c_str(),"a");
+    if((mode=="census"||mode=="ash"||mode=="coll"||mode=="probe"||mode=="dump")&&argc>3&&parseRule(argv[3]).t[0]) die("B0 rules are not supported");
     if(mode=="check"){ vector<string> r; for(int i=3;i<argc;i++) r.push_back(argv[i]); modeCheck(r); }
     else if(mode=="ash"){ modeAsh(argv[3],argc>4?atoi(argv[4]):C.N,1,argc>5?atoi(argv[5]):25); }
     else if(mode=="census"){ if(argc<4) die("census RULE [N] [SEED]"); modeCensus(argv[3],argc>4?atoi(argv[4]):C.N,argc>5?strtoull(argv[5],0,10):1); }

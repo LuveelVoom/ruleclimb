@@ -209,12 +209,17 @@ sparkers, signals on oscillating wicks, catalysts for soup reactions other than 
 - Escaping-ship test is a heuristic: a ship counted as escaping can in principle be caught by a faster one.
 - Pseudo-object test: some partition (≤ 7 8-connected components) into groups that each evolve independently AND are each periodic; components that are mere sparks do not make an object pseudo.
 - `split` checks for interaction only up to the longest component's repeat time.
-- B0 rules are not supported (B0 is always forced off).
+- B0 rules are not supported: `climb`, `explore` and `vary` force B0 off, the other modes reject such rules.
 
 ## Speed
 Results never depend on the thread count. On an M4 Pro, a census of 2000 soups takes about 0.4 s on one thread,
 and 60 `climb` iterations about 21 s on one thread or 3.4 s on 14 (rule of `examples/diag_ship_explore.cfg`).
 What was optimised, and what was tried and rejected, is in `speedups.txt`.
+
+## Tests
+
+`sh tests/run.sh` (5 s) compares short fixed-seed runs (Life-like, isotropic, MAP) with `tests/expected.txt`, on all
+threads and on one. `--update` rewrites the expected output.
 
 ## Checks
 

@@ -1,0 +1,100 @@
+== life.cfg check
+symmetry totalistic: 18 classes, 10 forced, 8 free
+pattern glider       5 cells: gen 4 repeats gen 0: period 4, shift (1,1)
+target glider: ship period 4 shift (1,1), 16 phase keys, weight 1.00, min_rate 0.100
+forced: B0=0 B1=0 B2=0 B3=1 B4=0 S1=0 S2=1 S3=1 S4=0 B5=0
+== life.cfg census B3/S23 400
+census f=0.1075 glider=1.113 bad=0.048 cost=2.195M feasible B3/S23
+bad soups: 0 exploded (pop>pmax), 19 unsettled at gmax, 0 over soup_cost_limit
+     2  persistent bounded active region (~256 cells; never settles: aperiodic, or a period > 60)  first in soup seed 8075481873263002265 (dump RULE SEED shows it)
+     2  persistent bounded active region (~512 cells; never settles: aperiodic, or a period > 60)  first in soup seed 16417944882513306402 (dump RULE SEED shows it)
+== life.cfg census B36/S23 200
+census f=-0.7423 glider=0.475 bad=0.000 cost=0.582M feasible B36/S23
+bad soups: 0 exploded (pop>pmax), 0 unsettled at gmax, 0 over soup_cost_limit
+     1  p10 oscillator                       8 cells  (not in archive) 
+x = 6, y = 2, rule = B36/S23
+2obobo$b2ob2o!
+== life.cfg ash B3/S23 200 8
+census f=0.0545 glider=1.055 bad=0.050 cost=2.254M feasible B3/S23
+ash objects: 2602 in 200 soups, 15 species
+   1102  5.510/soup  p1     4 cells          x = 2, y = 2, rule = B3/S23
+2o$2o!
+    548  2.740/soup  p1     6 cells          x = 3, y = 4, rule = B3/S23
+bo$obo$obo$bo!
+    395  1.975/soup  p2     3 cells          x = 1, y = 3, rule = B3/S23
+o$o$o!
+    180  0.900/soup  p1     7 cells          x = 4, y = 4, rule = B3/S23
+b2o$o2bo$obo$bo!
+    157  0.785/soup  p1     5 cells          x = 3, y = 3, rule = B3/S23
+b2o$obo$bo!
+    117  0.585/soup  p1     6 cells          x = 3, y = 3, rule = B3/S23
+b2o$obo$2o!
+     35  0.175/soup  p1     8 cells          x = 4, y = 4, rule = B3/S23
+b2o$o2bo$o2bo$b2o!
+     33  0.165/soup  p1     4 cells          x = 3, y = 3, rule = B3/S23
+bo$obo$bo!
+== map.cfg check
+symmetry none: 512 classes, 17 forced, 495 free
+pattern block        4 cells: gen 1 repeats gen 0: period 1, shift (0,0)
+target block: oscillator period 1 shift (0,0), 1 phase keys, weight 1.00, min_rate 0.010
+forced: 17 of 512 indices
+== map.cfg census MAPARYXfhZofugWaH7oaIDogBZofuhogOiAaIDogIAAgAAWaH7oaIDogGiA6ICAAIAAaIDogIAAgAAAAIAAAAAAAA 200
+census f=0.3478 block=1.415 bad=0.000 cost=0.030M feasible MAPARYXfhZofugWaH7oaIDogBZofuhogOiAaIDogIAAgAAWaH7oaIDogGiA6ICAAIAAaIDogIAAgAAAAIAAAAAAAA
+bad soups: 0 exploded (pop>pmax), 0 unsettled at gmax, 0 over soup_cost_limit
+     9  c/4 orthogonal ship (p4)             4 cells  (not in archive) 
+x = 3, y = 2, rule = MAPARYXfhZofugWaH7oaIDogBZofuhogOiAaIDogIAAgAAWaH7oaIDogGiA6ICAAIAAaIDogIAAgAAAAIAAAAAAAA
+3o$bo!
+     6  c/4 diagonal ship (p4)               5 cells  (not in archive) 
+x = 3, y = 3, rule = MAPARYXfhZofugWaH7oaIDogBZofuhogOiAaIDogIAAgAAWaH7oaIDogGiA6ICAAIAAaIDogIAAgAAAAIAAAAAAAA
+bo$b2o$obo!
+     3  c/4 diagonal ship (p4)               5 cells  (not in archive) 
+x = 3, y = 3, rule = MAPARYXfhZofugWaH7oaIDogBZofuhogOiAaIDogIAAgAAWaH7oaIDogGiA6ICAAIAAaIDogIAAgAAAAIAAAAAAAA
+2o$obo$o!
+== diag_ship_explore.cfg check
+symmetry isotropic: 102 classes, 13 forced, 89 free
+pattern ship         3 cells: gen 4 repeats gen 0: period 4, shift (1,1)
+target ship: ship period 4 shift (1,1), 16 phase keys, weight 1.00, min_rate 1.000
+forced: B0=0 B1c=0 B1e=0 B2a=0 B2c=1 B2e=1 B3n=0 B3j=0 S0=0 S1c=1 S1e=1 S2k=0 B3r=0
+== diag_ship_explore.cfg census B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8 300
+census f=0.7069 ship=2.027 bad=0.000 cost=0.137M feasible B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+bad soups: 0 exploded (pop>pmax), 0 unsettled at gmax, 0 over soup_cost_limit
+   150  p10 oscillator                       5 cells  (not in archive) 
+x = 3, y = 3, rule = B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+bo$obo$obo!
+    32  (3,2)c/19 oblique ship               5 cells  (not in archive) 
+x = 2, y = 5, rule = B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+2o$bo$o2$o!
+     1  p6 oscillator                        6 cells  (not in archive) 
+x = 8, y = 5, rule = B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+7bo2$7bo2$obobobo!
+== diag_ship_explore.cfg climb 6 soups=300
+start f=0.6459 ship=1.907 bad=0.000 cost=0.202M feasible B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+# NEW BEHAVIOUR p10 oscillator, 5 cells, 151 in 300 soups (start)
+# first seen in soup seed 7607957190899018689
+x = 3, y = 3, rule = B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+bo$obo$obo!
+# NEW BEHAVIOUR (3,2)c/19 oblique ship, 5 cells, 33 in 300 soups (start)
+# first seen in soup seed 10095590880052918301
+x = 3, y = 3, rule = B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+2bo$2o$obo!
+# NEW BEHAVIOUR p6 oscillator, 4 cells, 3 in 300 soups (start)
+# first seen in soup seed 12873675498585810007
+x = 1, y = 7, rule = B2ce3akqy4ejytw5cknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+o2$o2$o2$o!
+it 4 [+B5e ] f=0.7019 ship=2.017 bad=0.000 cost=0.133M feasible B2ce3akqy4ejytw5ceknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+# NEW BEHAVIOUR c/2 orthogonal ship (p6), 4 cells, 260 in 300 soups (climb it 4)
+# first seen in soup seed 13760542488170938602
+x = 3, y = 4, rule = B2ce3akqy4ejytw5ceknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+bo2$obo$bo!
+# NEW BEHAVIOUR c/2 orthogonal ship (p12), 8 cells, 17 in 300 soups (climb it 4)
+# first seen in soup seed 17401780541226478066
+x = 3, y = 8, rule = B2ce3akqy4ejytw5ceknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+bo$obo$obo4$obo$bo!
+# new shape c/2 orthogonal ship (p12), 12 cells, 1 in 300 soups (climb it 4)
+# first seen in soup seed 447745003914636559
+x = 13, y = 3, rule = B2ce3akqy4ejytw5ceknq6ak8/S12in3ajq4ejywz5cajqr6-an7e8
+bo3b2o3bo$o6bobo2bo$bo3b2o3bo!
+it 5 [+S6n ] f=0.7767 ship=2.173 bad=0.000 cost=0.177M feasible B2ce3akqy4ejytw5ceknq6ak8/S12in3ajq4ejywz5cajqr6-a7e8
+best f=0.7767 ship=2.173 bad=0.000 cost=0.177M feasible B2ce3akqy4ejytw5ceknq6ak8/S12in3ajq4ejywz5cajqr6-a7e8
+== life.cfg census B03/S23 50
+error: B0 rules are not supported
